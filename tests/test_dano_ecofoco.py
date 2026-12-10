@@ -60,7 +60,7 @@ def test_nivel_isolado_nao_da_bonus_e_requisitos_soco_e_pesado_preservados(cena)
     for nivel in (1, 10, 20):
         p.nivel = nivel
         assert p.calcular_dano("normal") == p.calcular_dano("pesado") == 25
-    p.destreza = 9
+    p.destreza = 8
     assert p.calcular_dano("normal") == 10  # penalidade existente por requisitos
     p.inventario["mao_direita"] = None
     assert p.calcular_dano("normal") == 5

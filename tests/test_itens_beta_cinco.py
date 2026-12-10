@@ -87,7 +87,7 @@ def _carregar_sem_ids_duplicados():
 def test_ids_unicos_e_sequenciais_sem_reaproveitar_ids_existentes():
     banco = _carregar_sem_ids_duplicados()
     ids = sorted(int(chave) for chave in banco)
-    assert ids == list(range(1, 11))
+    assert ids[:10] == list(range(1, 11))  # IDs históricos preservados; novos usam IDs posteriores.
     assert sorted(Registro_Itens) == ids
     assert set(ESPERADOS) == {6, 7, 8, 9, 10}
 

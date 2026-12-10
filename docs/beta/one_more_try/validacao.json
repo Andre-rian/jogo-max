@@ -1,0 +1,178 @@
+{
+  "testes_baseline": 444,
+  "testes_atuais": 462,
+  "perdas": [],
+  "novos": [
+    [
+      "tests.test_one_more_try",
+      "test_bau_coleta_uma_vez_sem_bonus_e_sem_duplicacao[11]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_bau_coleta_uma_vez_sem_bonus_e_sem_duplicacao[12]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_bau_coleta_uma_vez_sem_bonus_e_sem_duplicacao[13]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[11-1.0]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[11-1.5]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[12-1.0]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[12-1.5]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[13-1.0]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_descricao_inteira_e_nome_aparecem_no_inventario[13-1.5]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_icones_transparentes_legiveis_carregam_no_pipeline[11]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_icones_transparentes_legiveis_carregam_no_pipeline[12]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_icones_transparentes_legiveis_carregam_no_pipeline[13]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_ids_sem_duplicatas_e_registro_estavel"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_mapas_preservam_camadas_objetos_e_transicoes_anteriores"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_percurso_alcanca_tres_reliquias_sem_teleporte_e_finaliza_chefe"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_save_antigo_coleta_load_morte_e_respawn_preservam_reliquia[11]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_save_antigo_coleta_load_morte_e_respawn_preservam_reliquia[12]"
+    ],
+    [
+      "tests.test_one_more_try",
+      "test_save_antigo_coleta_load_morte_e_respawn_preservam_reliquia[13]"
+    ]
+  ],
+  "mapas": {
+    "antigo_arsenal_guardas.tmx": [],
+    "arena_chefe.tmx": [],
+    "bloco_celas_esquecidas.tmx": [],
+    "calabouco_1.tmx": [
+      "[AVISO] calabouco_1.tmx: Camada opcional oficial 'plataformas' ausente"
+    ],
+    "calabouco_2.tmx": [
+      "[AVISO] calabouco_2.tmx: Camada opcional oficial 'escadas' ausente",
+      "[AVISO] calabouco_2.tmx: Camada opcional oficial 'plataformas' ausente",
+      "[AVISO] calabouco_2.tmx: Camada opcional oficial 'decoracao' ausente"
+    ],
+    "corredores_profundos.tmx": [],
+    "_template.tmx": []
+  },
+  "sintaxe_python": 140,
+  "diff_check": 0,
+  "campanhas": {
+    "principal": {
+      "frames": 7649,
+      "inimigos_derrotados": [
+        "Skeleton",
+        "Globin",
+        "Globin",
+        "Skeleton",
+        "Mushroom",
+        "FlyingEye",
+        "EsqueletoBoss"
+      ],
+      "marco_final": "05_fim_beta",
+      "reliquias": {}
+    },
+    "expansao": {
+      "frames": 10048,
+      "inimigos_derrotados": [
+        "Skeleton",
+        "Globin",
+        "Skeleton",
+        "Globin",
+        "Skeleton",
+        "FlyingEye",
+        "Mushroom",
+        "Mushroom",
+        "FlyingEye",
+        "EsqueletoBoss"
+      ],
+      "marco_final": "05_fim_beta",
+      "reliquias": {}
+    },
+    "percurso": {
+      "frames": 11909,
+      "inimigos_derrotados": [
+        "Skeleton",
+        "Globin",
+        "Skeleton",
+        "Globin",
+        "Skeleton",
+        "FlyingEye",
+        "Mushroom",
+        "Mushroom",
+        "FlyingEye",
+        "EsqueletoBoss"
+      ],
+      "marco_final": "05_fim_beta",
+      "reliquias": {
+        "11": 1,
+        "12": 1,
+        "13": 1
+      }
+    }
+  },
+  "pacote": {
+    "bytes": 69400800,
+    "sha256": "bb7ea968c756094db4044a0f0f751d985fe90a93ae71ed648fe8b49c7cfa3003",
+    "arquivos_zip": 731,
+    "assets_verificados": 577,
+    "referencias_tmx_tsx": 21,
+    "crc": "ok",
+    "dados_pessoais": "ausentes",
+    "modulos_conferidos": 75,
+    "exe": {
+      "executavel_abriu": false,
+      "icones_no_exe_verificados": false,
+      "persistencia_no_exe_verificada": false,
+      "codigo": "WinError 4551",
+      "mensagem": "Uma politica de Controle de Aplicativo bloqueou este arquivo",
+      "acao": "Nenhuma politica de seguranca foi alterada; teste do binario interrompido.",
+      "alternativa_validada": "Campanha completa e tres icones com codigo-fonte e recursos extraidos; bytecode do EXE comparado ao fonte."
+    },
+    "campanha_com_recursos_extraidos": "aprovada"
+  },
+  "arvore_git_isolada": {
+    "arvore_testada": "11832685db6535bf148ecb79774bb7d5ce367e0e",
+    "coletados": 462,
+    "aprovados": 461,
+    "pulados": 1,
+    "motivo_skip": "Pack restrito opcional lygame nao instalado",
+    "percurso_reliquias": "aprovado"
+  }
+}

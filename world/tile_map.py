@@ -2,6 +2,7 @@ import pygame
 import os
 import logging
 import xml.etree.ElementTree as ET
+from functools import lru_cache
 from settings import Tile_size
 from world.tiles import Registro_ID, Tile_vazio, PLATAFORMA_GIDS
 from core.recursos import carregar_imagem, criar_placeholder
@@ -22,6 +23,31 @@ def _carregar_folha(path):
             folha = criar_placeholder((Tile_size, Tile_size))
         _cache_folhas[path] = folha
     return _cache_folhas[path]
+
+
+@lru_cache(maxsize=1024)
+def _superficie_tile(path, col, linha, spacing, margin, flip_h, flip_v, flip_d, tint):
+    """Recortes de 32px compartilhados; limite de ~4MiB para tiles transformados.
+
+    As superfícies retornadas são somente para leitura. A chave inclui todas as
+    transformações para não compartilhar tinturas/flips entre camadas distintas.
+    """
+    folha = _carregar_folha(path)
+    x = margin + col * (Tile_size + spacing)
+    y = margin + linha * (Tile_size + spacing)
+    if x + Tile_size > folha.get_width() or y + Tile_size > folha.get_height():
+        logger.warning(f"[MAPA] tile ({col},{linha}) fora do tileset '{path}' "
+                       f"({folha.get_width()}x{folha.get_height()})")
+        return folha
+    surf = folha.subsurface((x, y, Tile_size, Tile_size))
+    if flip_d:
+        surf = pygame.transform.rotate(surf, 90)
+    if flip_h or flip_v:
+        surf = pygame.transform.flip(surf, flip_h, flip_v)
+    if tint:
+        surf = surf.copy()
+        surf.fill(tint, special_flags=pygame.BLEND_RGBA_MULT)
+    return surf
 
 
 class TileRef:
@@ -47,25 +73,9 @@ class TileRef:
 
 
     def get_surface(self):
-        folha = _carregar_folha(self.imagem_path)
-        x = self.margin + self.col * (Tile_size + self.spacing)
-        y = self.margin + self.linha * (Tile_size + self.spacing)
-        if x + Tile_size > folha.get_width() or y + Tile_size > folha.get_height():
-            logger.warning(
-                f"[MAPA] tile ({self.col},{self.linha}) fora do tileset '{self.imagem_path}' "
-                f"({folha.get_width()}x{folha.get_height()})"
-            )
-            return _carregar_folha(self.imagem_path)
-        surf = folha.subsurface((x, y, Tile_size, Tile_size))
-        #aplica os flips que o Tiled guardou no gid
-        if self.flip_d:
-            surf = pygame.transform.rotate(surf, 90)
-        if self.flip_h or self.flip_v:
-            surf = pygame.transform.flip(surf, self.flip_h, self.flip_v)
-        if self.tintcolor:
-            surf = surf.copy()
-            surf.fill(self.tintcolor, special_flags=pygame.BLEND_RGBA_MULT)
-        return surf
+        return _superficie_tile(self.imagem_path, self.col, self.linha, self.spacing,
+                                self.margin, self.flip_h, self.flip_v, self.flip_d,
+                                tuple(self.tintcolor) if self.tintcolor else None)
 
 
 class TileMap:

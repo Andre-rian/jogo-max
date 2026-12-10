@@ -50,6 +50,8 @@ from ui.prompts_teclas import PromptTeclaMundo
 from core.interacoes import GerenciadorInteracoes
 from core.tutorial_contextual import TutorialContextual
 from ui.fim_beta import TelaFimBeta
+from ui.atmosfera import Atmosfera
+from core.preferencias import normalizar
 
 
 
@@ -84,8 +86,9 @@ MUSICA_POR_SALA = {
 class Gamescene:
     #centraliza toda a logica do jogo, mapa, inimigo e etc, para alivar e organiza o arquivo main.py
     
-    def __init__(self, tela, modo_teste_combate=False, sala_teste=None):
+    def __init__(self, tela, modo_teste_combate=False, sala_teste=None, preferencias=None):
         self.tela = tela 
+        self.efeitos_visuais = normalizar(preferencias)["video"]["efeitos_visuais"]
         self.modo_teste_combate = modo_teste_combate
         self.sala_teste = sala_teste
         self.hud = Hud()
@@ -348,6 +351,8 @@ class Gamescene:
 
 
 
+
+        self.atmosfera = Atmosfera(nome_sala, self.tochas, objetos_tmx)
 
         #ajusta os baus da sala
         self.baus = []
@@ -1585,38 +1590,48 @@ class Gamescene:
         
         
 
-        self.player.defenir_checkpoint(
-            dados["checkpoint_sala"],
-            x=dados["checkpoint_x"],
-            y=dados["checkpoint_y"]
-        )
-        #carrega a sala do checkpoint
-        self._carregar_sala(dados["checkpoint_sala"], respawnando=True)
-        self.player.respawnar()   
+        checkpoint_sala = dados.get("checkpoint_sala", self.sala_atual)
+        checkpoint_x = dados.get("checkpoint_x", self.player.rect.x)
+        checkpoint_y = dados.get("checkpoint_y", self.player.rect.y)
+        self.player.defenir_checkpoint(checkpoint_sala, x=checkpoint_x, y=checkpoint_y)
+        self._carregar_sala(checkpoint_sala, respawnando=True)
+        self.player.respawnar()
+
         estado = dados.get("estado_jogador", {})
         if not estado and self.sala_atual not in SALAS_BETA:
             self.player.destreza = Player.DESTREZA_INICIAL
         for atributo, valor in estado.get("atributos", {}).items():
             if atributo in ("vigor", "resistencia", "forca", "destreza", "nivel"):
                 setattr(self.player, atributo, valor)
+
+        p = self.player
+        p.hp_max = p.HP_BASE + p.vigor * p.HP_POR_VIGOR
+        p.stamina_max = p.STAMINA_BASE + p.resistencia * p.STAMINA_POR_RES
         if estado:
-            p = self.player
-            p.hp_max = p.HP_BASE + p.vigor * p.HP_POR_VIGOR
-            p.stamina_max = p.STAMINA_BASE + p.resistencia * p.STAMINA_POR_RES
             p.hp = max(1, min(p.hp_max, estado.get("hp", p.hp_max)))
             p.stamina = max(0, min(p.stamina_max, estado.get("stamina", p.stamina_max)))
             p.pocao.cargas = max(0, min(p.pocao.cargas_max, estado.get("pocoes", p.pocao.cargas_max)))
             checkpoint = estado.get("checkpoint")
             if checkpoint:
                 p.defenir_checkpoint(checkpoint[0], x=checkpoint[1], y=checkpoint[2])
-        # Saves antigos mantêm sua campanha e o ponto salvo como checkpoint.
+        else:
+            p.hp = p.hp_max
+            p.stamina = p.stamina_max
+            p.pocao.cargas = p.pocao.cargas_max
+
+        p.rect.x = int(checkpoint_x)
+        p.rect.y = int(checkpoint_y)
+        p.vel.update(0, 0)
+        self.camera.atualizar_limite(self.largura_mapa, self.altura_mapa)
+        self.camera.offset.x = p.rect.centerx - (Screen_widht / self.camera.zoom) / 2
+        self.camera.offset.y = p.rect.centery - (Screen_height / self.camera.zoom) / 2
+        self.camera.atualizar(p.rect)
         for _ in range(90):
-            self.camera.atualizar(self.player.rect)
+            self.camera.atualizar(p.rect)
+
         if "arena_chefe" in self.bosses_derrotados and self.sala_atual in SALAS_BETA:
             self.fim_beta = TelaFimBeta(self.tela)
-    
-    
-    
+
     def salvar(self, save_manager, slot):
         if getattr(self, "sala_teste", None):
             self.hud.mostra_mensagem("Teste de mapa: progresso temporário")
@@ -1654,6 +1669,8 @@ class Gamescene:
         vista.fill((0, 0, 0))
 
         self.mapa.desenhar(vista, self.camera)
+        # Efeitos atrás dos atores/interações: Ecofocos e HUD mantêm o desenho aprovado.
+        self.atmosfera.desenhar(vista, self.camera, self.efeitos_visuais)
 
         if self.sala_atual == "arena_chefe" and self.boss_batalha_ativa:
             for parede in self.parede_boss:
@@ -1772,12 +1789,13 @@ class Gamescene:
         pygame.transform.scale(vista, (Screen_widht, Screen_height), self.tela)
 
         #a partir daqui tudo é desenhado na resolução nativa (HUD, menus...)
+        # Os menus precisam cobrir a HUD, inclusive abas e notificações de itens.
+        self.hud.desenhar(self.tela, self.player, self.boss_atual)
+
         if self.menu_fogueira.aberto:
             self.menu_fogueira.desenhar()
 
         self.inventario.desenhar(self.player)
-
-        self.hud.desenhar(self.tela, self.player, self.boss_atual)  
 
         #overlay de debug (F3): estado de plataformas/escadas direto na tela
         if self.debug_tiles:

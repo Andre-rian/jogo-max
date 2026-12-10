@@ -109,7 +109,8 @@ class PartidaBeta:
                 return
             p = self.scene.player
             perto = [i for i in self.scene.inimigos if i.vivo and
-                     abs(i.rect.centerx - p.rect.centerx) < 240]
+                     abs(i.rect.centerx - p.rect.centerx) < 240 and
+                     abs(i.rect.centery - p.rect.centery) < 110]
             if combate and perto:
                 self.lutar(min(perto, key=lambda i: abs(i.rect.centerx - p.rect.centerx)))
             delta = x - p.rect.centerx
@@ -123,6 +124,15 @@ class PartidaBeta:
                 keys.append(pygame.K_SPACE)
             self.passo(*keys)
         raise AssertionError(("Caminho bloqueado", sala, x, p.rect))
+
+    def explorar_celas(self):
+        """Desvio opcional; o percurso principal não depende de colecionáveis."""
+
+    def explorar_arsenal(self):
+        """O validador da expansão estende o mesmo percurso sem teletransportes."""
+
+    def explorar_corredores(self):
+        """Desvio opcional; a validação original permanece na rota principal."""
 
     def executar(self):
         s = self.scene
@@ -144,6 +154,7 @@ class PartidaBeta:
         self.marco("01b_insignia")
         celas.andar(54 * 32 + 16)
         celas.escalar(24 * 32)
+        self.explorar_celas()
         celas.andar(119 * 32 + 16)
         self.frames += celas.frames
         self.andar(126 * 32)
@@ -185,6 +196,7 @@ class PartidaBeta:
         assert s.inventario.aberto
         self.marco("02b_inventario")
         self.passo(eventos=[pygame.event.Event(pygame.KEYDOWN, key=pygame.K_i)])
+        self.explorar_arsenal()
         self.andar(s.largura_mapa + 20)
         assert s.sala_atual == SALAS_BETA[2]
         self.andar(23 * 32 + 16)
@@ -203,6 +215,7 @@ class PartidaBeta:
         self.passo(pygame.K_e)
         self.repousar(50)
         assert s.player.inventario["itens"].get("7", 0) == 1
+        self.explorar_corredores()
         self.andar(62 * 32 + 16)
         for _ in range(90):
             self.passo(pygame.K_w)
@@ -214,13 +227,15 @@ class PartidaBeta:
         self.andar(69 * 32, combate=False)
         self.passo(pygame.K_e)
         self.repousar(50)
-        assert s.player.inventario["materiais"].get("8", 0) == 1
+        lasca_opcional = int((SALAS_BETA[2], 89, 39) in s.baus_abertos)
+        assert s.player.inventario["materiais"].get("8", 0) == 1 + lasca_opcional
         self.passo(pygame.K_s, pygame.K_SPACE)
         self.repousar(60)
         self.andar(102 * 32)
         self.passo(pygame.K_e)
         self.repousar(50)
-        assert s.player.pocao.cargas == s.player.pocao.cargas_max == 3
+        assert s.player.pocao.cargas_max == 3
+        assert 1 <= s.player.pocao.cargas <= 3  # desvios podem consumir cargas anteriores
         self.marco("03d_terceiro_frasco")
         self.andar(105 * 32 + 16)
         self.passo(pygame.K_e)
@@ -230,7 +245,7 @@ class PartidaBeta:
         self.passo(eventos=[pygame.event.Event(pygame.KEYDOWN, key=pygame.K_RETURN)])
         assert not s.menu_fogueira.aberto
         assert s.player.hp == s.player.hp_max and s.player.pocao.cargas == 3
-        assert len(s.inimigos) == 4
+        assert len(s.inimigos) == 6
         self.marco("03_corredores")
         checkpoint = (s.player.checkpoint_sala, tuple(s.player.checkpoint_pos))
         self.andar(s.largura_mapa + 20)
@@ -283,9 +298,13 @@ class PartidaBeta:
 
 
 def main():
+    global SAIDA
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--capturas", action="store_true")
+    parser.add_argument("--saida", type=Path, default=RAIZ / "docs/beta/polimento")
     args = parser.parse_args()
+    saida = args.saida.resolve()
+    SAIDA = saida / "percurso"
     os.chdir(RAIZ)
     pygame.init()
     tela = pygame.display.set_mode((1280, 720))
@@ -294,7 +313,6 @@ def main():
         problemas += validar_mapa_tmx(f"assets/maps/{sala}.tmx")
     assert not problemas, problemas
     resultado = PartidaBeta(tela, args.capturas).executar()
-    saida = RAIZ / "docs/beta/polimento"
     saida.mkdir(parents=True, exist_ok=True)
     (saida / "percurso.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(resultado, ensure_ascii=False, indent=2))

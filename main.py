@@ -3,10 +3,23 @@ import sys
 from pathlib import Path
 
 
+def _raiz_execucao():
+    if getattr(sys, "frozen", False):
+        # TMX/TSX e sprites usam caminhos relativos; os dados ficam no bundle.
+        # Saves/config/log continuam ao lado do .exe por core.runtime.
+        return Path(getattr(sys, "_MEIPASS", Path(sys.executable).resolve().parent))
+    return Path(__file__).resolve().parent
+
+
+raiz = _raiz_execucao()
+os.chdir(raiz)
+if str(raiz) not in sys.path:
+    sys.path.insert(0, str(raiz))
+
+
 def _usar_venv_do_projeto():
-    if os.environ.get("PROFANE_VENV_ATIVO") == "1":
+    if getattr(sys, "frozen", False) or os.environ.get("PROFANE_VENV_ATIVO") == "1":
         return
-    raiz = Path(__file__).resolve().parent
     pasta_venv = raiz / ".venv"
     pasta_bin = Path("Scripts") if os.name == "nt" else Path("bin")
     executavel = "python.exe" if os.name == "nt" else "python"
@@ -93,12 +106,14 @@ class Jogo:
 
     def _iniciar_jogo(self, slot, dados_save):
         self.slot_atual = slot
+        preferencias = getattr(self.menu, "preferencias", None)
         if self.teste_celas:
             self.slot_atual = None
             dados_save = None
-            self.scene = Gamescene(self.tela, sala_teste="bloco_celas_esquecidas")
+            self.scene = Gamescene(self.tela, sala_teste="bloco_celas_esquecidas", preferencias=preferencias)
         else:
-            self.scene = Gamescene(self.tela, modo_teste_combate=self.modo_teste_combate)
+            self.scene = Gamescene(self.tela, modo_teste_combate=self.modo_teste_combate,
+                                   preferencias=preferencias)
         self.scene._menu_callback = self._voltar_menu
 
         if self.slot_atual is not None:

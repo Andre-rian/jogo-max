@@ -9,7 +9,7 @@
             "destreza": "C"
         },
         "req_forca" : 8,
-        "req_destreza": 10,
+        "req_destreza": 9,
         "descricao": "Espada padrão dos cavaleiros do reino. Equilibrada e confiável, serve bem a qualquer combatente."
     },
 
@@ -94,6 +94,27 @@
     "tipo": "reliquia",
     "icone": "anel",
     "descricao": "Dizem que os guardas o utilizavam para suportar as longas noites nas profundezas."
+    },
+
+    "11": {
+    "nome": "Estatueta de PeLezin",
+    "tipo": "reliquia",
+    "icone": "estatueta_pelezin",
+    "descricao": "Uma pequena estátua de um estudante de terras desconhecidas. Dizem que enfrentou a prova mais temida de seu mundo e, mesmo após incontáveis fracassos, jamais deixou de tentar outra vez."
+    },
+
+    "12": {
+    "nome": "Ampulheta da Última Tentativa",
+    "tipo": "reliquia",
+    "icone": "ampulheta_ultima_tentativa",
+    "descricao": "Uma ampulheta cuja areia violeta parece desafiar o fluxo do tempo. Quando o último grão cai, tudo começa novamente. Uma voz distante insiste: One More Try."
+    },
+
+    "13": {
+    "nome": "Ídolo do Recomeço",
+    "tipo": "reliquia",
+    "icone": "idolo_recomeco",
+    "descricao": "Aprisionada entre duas eras, a figura de um estudante observa o tempo recomeçar. Não teme a derrota, apenas a possibilidade de desistir antes de sua próxima tentativa."
     }
 }
 

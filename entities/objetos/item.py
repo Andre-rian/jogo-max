@@ -6,7 +6,9 @@ logger = logging.getLogger(__name__)
 
 
 #carrega o banco de itens
-_caminho = os.path.join(os.path.dirname(__file__), "..", "..", "itens.json")
+import sys
+from pathlib import Path as _Path
+_caminho = os.path.join(sys._MEIPASS, "itens.json") if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS") else os.path.join(os.path.dirname(__file__), "..", "..", "itens.json")
 try:
     with open(_caminho, encoding="utf-8") as f:
         _banco = json.load(f)

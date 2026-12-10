@@ -54,7 +54,7 @@ def test_percurso_real_entrada_saida_retorno_e_desvios(cena):
 def test_spawn_nomeado_retorno_sem_combate_e_sem_gravacao(cena):
     assert cena.player.rect.topleft == (352, 320)
     assert not cena.inimigos and not cena.portas
-    assert [b.id_item for b in cena.baus] == [9]
+    assert [b.id_item for b in cena.baus] == [9, 11]
     assert Conexoes["bloco_celas_esquecidas"]["direita"] == "antigo_arsenal_guardas"
     # O modo experimental continua isolado, apesar da conexão da campanha.
     cena.player.rect.right = 125 * 32

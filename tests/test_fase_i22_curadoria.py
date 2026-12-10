@@ -10,13 +10,15 @@ from scripts.gerar_bloco_celas import gerar, DESTINO
 def test_curadoria_preserva_estrutura_aprovada_e_assets_originais():
     baseline = json.loads(Path("docs/mapas/previews/i22/baseline.json").read_text(encoding="utf-8"))
     root = ET.parse(DESTINO).getroot()
-    # O polimento acrescenta apenas um baú e o gatilho da porta existente.
+    # Polimento e easter egg acrescentam dois baús e o gatilho da porta existente.
     esperado_atrib = dict(baseline["map_attrib"])
     esperado_atrib["nextobjectid"] = root.get("nextobjectid")
     assert root.attrib == esperado_atrib
     objetos = root.find("objectgroup[@name='objetos']")
     novos = [o for o in objetos if o.get("type") in ("bau", "transicao")]
-    assert {o.get("name") for o in novos} == {"Insígnia na passagem profana", "passagem_direita"}
+    assert {o.get("name") for o in novos} == {
+        "Insígnia na passagem profana", "Estatueta de PeLezin", "passagem_direita"
+    }
     for obj in novos:
         objetos.remove(obj)
     retorno = objetos.find("object[@name='direita']")
@@ -28,7 +30,8 @@ def test_curadoria_preserva_estrutura_aprovada_e_assets_originais():
         assert hashlib.sha256(ET.tostring(elemento)).hexdigest() == esperado, chave
     # Hashes dos sistemas são evidência da entrega, sem congelar código futuro.
     for caminho, esperado in baseline["arquivos"].items():
-        if caminho.startswith("assets/tileset/"):
+        # O ZIP-fonte permanece local; a distribuição conserva os tiles extraídos.
+        if caminho.startswith("assets/tileset/") and not caminho.lower().endswith(".zip"):
             assert hashlib.sha256(Path(caminho).read_bytes()).hexdigest() == esperado, caminho
 
 

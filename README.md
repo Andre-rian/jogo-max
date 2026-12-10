@@ -1,242 +1,123 @@
-# 🗡️ Profane Echo
+# Profane Echo — The Last Dance
 
-> Projeto da matéria de **Programação Orientada a Objetos (POO)**
+**Beta final v1.0 para avaliação escolar em 11/12/2026**, preparada a partir da RC1 local em 10/12/2026. Jogo 2D de ação e exploração em fantasia sombria, com quatro fases principais, duas áreas opcionais, evolução de atributos, três relíquias colecionáveis e encerramento após a batalha final.
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-Engine-brightgreen?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=flat-square)
-![Gênero](https://img.shields.io/badge/G%C3%AAnero-Metroidvania-blueviolet?style=flat-square)
+## Sinopse
 
----
+Partindo do Bloco das Celas Esquecidas, explore o calabouço de um castelo, recupere a Espada Longa, reúna recursos e enfrente os inimigos que guardam a passagem. Os Ecofocos permitem descansar e investir Ecos em atributos. A beta termina após a derrota do chefe, no início do caminho para o topo do castelo.
 
-## 📖 Sobre o projeto
+## Instalar e jogar no Windows
 
-**Profane Echo** é um jogo de **aventura e plataforma** no estilo **metroidvania**, ambientado em um castelo repleto de calabouços, grandes salões e corredores traiçoeiros.
+Pacote: **`ProfaneEcho_Beta_Final_v1.0_Windows.zip`**.
 
-O jogador controla um **cavaleiro habilidoso**, capturado por esse reino e aprisionado no calabouço do castelo como escravo. Para vencer, ele precisa **fugir do castelo**, recuperando suas armas pelo caminho e derrotando o **rei** que governa aquelas terras — enfrentando diversas tentativas de homicídio ao longo da jornada.
+O ZIP foi construído e auditado localmente. **A GitHub Release ainda não foi publicada**: faltam as confirmações de licença descritas no [relatório final](docs/RELATORIO_ENTREGA_FINAL.md). Quando liberada, a distribuição ficará na [página de Releases](https://github.com/Andre-rian/jogo-max/releases). O ZIP local fica em `%USERPROFILE%\Documents\ProfaneEcho\releases`.
 
----
+1. Extraia o ZIP inteiro em uma pasta gravável, como Documentos.
+2. Abra `ProfaneEcho_Beta_Final_v1.0_Windows\ProfaneEcho\ProfaneEcho.exe`.
+3. Selecione **Jogar** e um slot vazio, identificado como **Novo Jogo**.
 
-## 🎮 Gameplay
+Não é necessário instalar Python. Mantenha `ProfaneEcho.exe` junto da pasta `_internal`. O pacote inclui dependências, sprites, mapas, áudio, fonte de fallback, `LEIA-ME.txt`, créditos e licenças. Se o Windows bloquear o arquivo, registre a mensagem e encaminhe ao responsável pelo computador, sem desativar as proteções.
 
-### Movimentação
-- Andar para a **esquerda** ou **direita**
-- **Pular**
-- **Dash** (esquiva rápida) na direção do movimento, ativado ao pressionar a tecla de direção **duas vezes** em um curto intervalo de tempo
+Nesta máquina, o novo EXE foi bloqueado por **Controle de Aplicativo (WinError 4551)**. A campanha com os recursos extraídos passou, mas a abertura deste binário em uma máquina Windows autorizada ainda precisa ser conferida. Também é possível executar pelo código-fonte, conforme as instruções abaixo.
 
-### Combate
-- Ataque corpo a corpo com **espada**
-- Vida (**PV**) e **stamina** como atributos principais
-- Colisão com inimigos causa dano ao jogador
-
-### Atributos do jogador
-| Atributo | Valor inicial | Observações |
-|---|---|---|
-| Pontos de Vida (PV) | 200 | `50 + Vigor × 15` |
-| Stamina | 130 | `30 + Resistência × 10` |
-| Força | 10 | Aumenta o dano do ataque |
-| Destreza | 9 | Aumenta o dano do ataque |
-
-Se a barra de vida chegar a zero, o jogador **morre** e retorna ao **último checkpoint**.
-
-### 📈 Atributos
-O jogador possui **Vigor** (aumenta os PV máximos), **Resistência** (aumenta a stamina máxima), **Força** e **Destreza** (aumentam o dano). Os valores máximos de vida e stamina são calculados a partir desses atributos.
-
-### 🎒 Inventário
-O jogador conta com um **sistema de inventário**, onde itens, poções e equipamentos recuperados ao longo do jogo podem ser armazenados e gerenciados.
-
----
-
-## ⌨️ Controles
+## Controles
 
 | Tecla | Ação |
 |---|---|
-| `A` | Mover para a esquerda *(2x rápido = dash para a esquerda)* |
-| `D` | Mover para a direita *(2x rápido = dash para a direita)* |
+| `A` / `D` | Mover |
+| `W` / `S` | Subir / descer escadas |
 | `Espaço` | Pular |
-| `K` | Atacar com a espada |
-| `F` | Usar poção |
-| `E` | Interagir (baús, portas, fogueiras) |
-| `ESC` | Abrir menu do jogo (com opção de sair) |
+| `S` + `Espaço` | Atravessar plataformas para baixo |
+| `K` | Atacar; segurar prepara o golpe carregado |
+| `E` | Interagir com portas, baús, itens e Ecofocos |
+| `F` | Usar poção, após obter frascos |
+| `I` | Abrir / fechar inventário |
+| `Tab` | Trocar aba do inventário |
+| `Esc` | Pausar ou voltar nos menus |
+| Setas / `Enter` / mouse | Navegar e confirmar nos menus |
+| `F11` | Alternar tela cheia |
 
----
+Em **Opções > Acessibilidade**, ajuste a escala do texto. Em **Opções > Visuais**, ligue ou desligue os efeitos visuais. Essas preferências ficam salvas entre sessões.
 
-## 👹 Inimigos
+## Estrutura da campanha
 
-| Inimigo | Comportamento |
+| Fase | Objetivos e desvios |
 |---|---|
-| Esqueleto | Morto-vivo do calabouço |
-| Globin | Patrulha o território |
-| Cogumelo | Solta esporos para atacar |
-| Olho voador | Flutua e dispara projéteis |
-| **Carrasco Esquelético** | Chefe final (*boss*) |
+| Bloco das Celas Esquecidas | Aprender movimento, escadas, plataformas e interações; obter a insígnia |
+| Antigo Arsenal dos Guardas | Obter a Espada Longa e o primeiro frasco; explorar o depósito opcional |
+| Corredores Profundos | Reunir recursos e frascos; usar o Ecofoco; explorar a galeria inferior e sua alcova |
+| Arena do Chefe | Derrotar o chefe e alcançar **Fim da Beta** |
 
-> Alguns inimigos possuem mais vida e ficam parados, enquanto outros são mais rápidos e perseguem o jogador ativamente — cada tipo com um comportamento único.
+Os dois desvios são acessíveis por escadas no piso do Arsenal e dos Corredores. Permitem retornar à rota principal e acrescentam três encontros e três baús: Atadura Gasta, Cinzas de um Eco e Lasca de Umbrita. Não são necessários para terminar a campanha. A Espada Longa exige Destreza 9 e causa 25 de dano normal com os atributos básicos, sem penalidade de equipamento.
 
----
+## Relíquias do Recomeço
 
-## 🏰 Fases e progressão
+Estatueta de PeLezin, Ampulheta da Última Tentativa e Ídolo do Recomeço estão escondidos em baús opcionais nas Celas, no Arsenal e nos Corredores. Aparecem na aba **Chaves** do inventário e são únicos por save, inclusive após morte ou recarregamento. Não podem ser equipados ou consumidos e não concedem bônus de combate. Nenhum é necessário para terminar a campanha.
 
-O mapa está situado dentro de um castelo, dividido em **5 calabouços** (`calabouco_1` a `calabouco_5`). Cada calabouço é um mapa construído no **Tiled** (formato `.tmx`), com camadas de fundo, colisão e decoração.
+Easter egg: Relíquias do Recomeço — homenagem ao jogo One More Try e ao personagem PeLezin, desenvolvido por outro grupo do IFRN Campus Caicó.
 
-Os caminhos são formados por corredores, com colunas e paredes intransponíveis delimitando os limites do mapa. Para avançar para o próximo calabouço, o jogador precisa abrir a porta correta da sala.
+## Instruções para o professor
 
-### Condições de jogo
-- ✅ **Vitória:** fugir do castelo, derrotando o Carrasco Esquelético
-- ❌ **Derrota:** morte do jogador (retorna ao último checkpoint com vida zerada)
-- 🚫 Não há sistema de pontuação
+Comece por um slot vazio e percorra as quatro fases. No Arsenal, use `E` no baú da espada e confira o equipamento com `I`. Colete os frascos para habilitar e ampliar as poções; use `F` quando houver vida a recuperar. Explore os desvios e volte pelas escadas.
 
----
+Nos Corredores, interaja com o Ecofoco. Em **Subir de nível**, distribua pontos em Vigor, Resistência, Força ou Destreza e confirme quando houver Ecos suficientes. Teste **Pausa > Salvar**, volte ao menu e carregue o mesmo slot. A morte retorna ao checkpoint e mantém os atributos evoluídos. Finalize a batalha da arena e confira a tela **Fim da Beta** e seu botão de retorno ao menu.
 
-## 📁 Estrutura do projeto
+O salvamento é bloqueado perto de inimigos vivos. Para avaliar save/load, use uma área segura. Os testes automatizados e seus limites estão no [relatório de entrega final](docs/RELATORIO_ENTREGA_FINAL.md).
 
-```
-jogo-max/
-├── main.py
-├── settings.py
-├── save_manager.py
-├── logging_config.py
-├── itens.json
-├── core/
-│   ├── __init__.py
-│   ├── camera.py
-│   ├── game_scene.py
-│   ├── animated_sprite.py
-│   ├── navegacao.py
-│   ├── recursos.py
-│   ├── menu.py
-│   ├── menu_fogueira.py
-│   └── inventario.py
-├── entities/
-│   ├── __init__.py
-│   ├── entity.py
-│   ├── inimigo_base.py
-│   ├── player.py
-│   ├── monsters/
-│   │   ├── __init__.py
-│   │   ├── skeleton.py
-│   │   ├── globin.py
-│   │   ├── mushroom.py
-│   │   ├── flying_eye.py
-│   │   └── skeleton_boss.py
-│   ├── projeteis/
-│   │   ├── __init__.py
-│   │   ├── projetil.py
-│   │   ├── bomba.py
-│   │   ├── esporo_mushroom.py
-│   │   ├── projetil_flying_eye.py
-│   │   └── projetil_boss.py
-│   └── objetos/
-│       ├── __init__.py
-│       ├── item.py
-│       ├── bau.py
-│       ├── porta.py
-│       ├── fogueira.py
-│       ├── pocao.py
-│       ├── drop.py
-│       └── drop_eco.py
-├── world/
-│   ├── niveis.py
-│   ├── rooms.py
-│   ├── tile_map.py
-│   └── tiles.py
-├── ui/
-│   ├── __init__.py
-│   ├── estilo.py
-│   ├── icones.py
-│   ├── overlays.py
-│   ├── particulas.py
-│   └── hud/
-│       ├── __init__.py
-│       ├── hud.py
-│       ├── status.py
-│       ├── ecos.py
-│       ├── pocao.py
-│       ├── mensagens.py
-│       ├── notificacao.py
-│       ├── boss.py
-│       └── debug_painel.py
-└── assets/
-    ├── maps/                   # calabouco_1.tmx (construído no Tiled)
-    └── sprites/
-        ├── player/knight/
-        ├── enemies/monsters/
-        │   ├── skeleton/
-        │   ├── esqueletos/
-        │   ├── goblin/
-        │   ├── mushroom/
-        │   └── flying_eye/
-        └── objetos/
-            ├── baus/
-            └── portas/
+## Saves e preferências
+
+- Desenvolvimento: `saves.db`, `configuracoes_usuario.json` e `jogo.log` na raiz do projeto.
+- Windows portátil: os mesmos arquivos são criados ao lado de `ProfaneEcho.exe`.
+- O ZIP final não contém saves pessoais, preferências ou logs locais.
+
+Para transportar uma partida, feche o jogo, guarde uma cópia e transfira `saves.db` e, se desejado, `configuracoes_usuario.json` para junto do novo EXE. A beta estável e a RC1 auditada permanecem em `releases/` como alternativas.
+
+## Tecnologias e execução pelo código-fonte
+
+Python, pygame-ce/SDL, NumPy, SQLite, mapas TMX/TSX editados no Tiled, pytest para validação e PyInstaller para distribuição Windows. Ambiente local validado: Python 3.14.7, pygame-ce 2.5.7 e NumPy 2.5.4.
+
+Com Python 3.14 instalado, no PowerShell:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe main.py
 ```
 
----
+Para os testes, instale também `requirements-dev.txt`. O requisito de pygame-ce foi alinhado à versão usada na RC1 e nesta entrega; não houve atualização das bibliotecas durante a finalização.
 
-## 🚀 Requisitos
+## Validação e distribuição
 
-- **Python 3.11+** (recomendado 3.14, definido em `.python-version`)
-- **pygame-ce** e **numpy** (definidos em `requirements.txt`)
-
-### Instalação
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-python main.py
+```powershell
+python -m pytest -q --tb=short
+python scripts/validar_beta_final.py --capturas --saida docs/beta/nova_validacao/principal
+python scripts/validar_expansao.py --capturas --saida docs/beta/nova_validacao/expansao
+python scripts/validar_one_more_try.py --capturas --saida docs/beta/nova_validacao/reliquias
+git diff --check
 ```
 
-Ou use o launcher, que cria e atualiza o `.venv` automaticamente:
+Use diretórios novos para preservar as evidências anteriores. Os percursos empregam teclado simulado, física, IA e combate reais e bancos SQLite temporários. A campanha automatizada não equivale a uma partida manual completa no EXE.
 
-```bash
-./run.sh
+A suíte passou com **462 testes**: os 444 anteriores e 18 novos, sem perdas. Os quatro mapas da campanha passaram na validação. Detalhes e localizações das relíquias: [relatório do easter egg](docs/RELATORIO_EASTER_EGG_ONE_MORE_TRY.md).
+
+Na cópia isolada do conteúdo selecionado para Git, foram **461 aprovados e 1 pulado**: o teste da moldura do pack restrito opcional lygame. Os 462 testes continuam coletados; a campanha completa com as relíquias também passou nessa cópia.
+
+Com PyInstaller instalado:
+
+```powershell
+python scripts/empacotar_windows.py
 ```
 
-Para rodar os testes:
+O script cria `releases/ProfaneEcho_Beta_Final_v1.0_Windows` e o ZIP correspondente. Recusa destinos existentes; para outro build, use `--destino CAMINHO_NOVO`. `scripts/artefatos.py` centraliza as saídas em `Documents/ProfaneEcho`: `releases/`, `backups/`, `revisoes/` e `temporarios/`. A opção `--artefatos` tem precedência sobre `PROFANE_ECHO_ARTEFATOS` e sobre o caminho padrão. O repositório continua em `Documents/GitHub/jogo-max`.
 
-```bash
-pip install -r requirements-dev.txt
-pytest
-```
+Os packs originais de arte e áudio não entram no ZIP. Apenas os recursos de execução e os créditos são copiados; a seleção fica em `scripts/recursos_distribuicao.py`. A interface pelo código-fonte usa a moldura de fallback quando o pack opcional lygame não está instalado. As três imagens originais de PeLezin permanecem guardadas localmente, fora do Git, até a confirmação de sua licença.
 
-## Assets opcionais de UI (desenvolvimento local)
+`auditar_pacote_rc1.py` aceita `--zip`, `--extrair` e `--saida` para auditar a release final em uma extração nova. `validar_recursos_distribuicao.py` percorre a campanha com os recursos extraídos; `validar_persistencia_rc1.py` testa o EXE com saves artificiais em extração descartável identificada. Consulte os comandos e resultados no relatório de entrega antes de repetir esses testes.
 
-O inventário usa a moldura **LY005 1×** quando o painel opcional do pack lygame
-está disponível. Se o arquivo não existir, o jogo cai automaticamente na moldura
-anterior, sem erro.
+Os TMX atuais são a fonte dos mapas. Não execute `gerar_mapas_beta.py` sobre a expansão: ele reconstrói a base histórica. O relatório final reúne o estado atual; os registros das entregas anteriores permanecem preservados localmente.
 
-Para habilitar localmente:
+## Créditos
 
-1. Obtenha **Dark Fantasy Free Pixel Art Assets** (lygame). A licença e a origem
-   estão em [`docs/arte/ASSETS_UI_ORIGENS.md`](docs/arte/ASSETS_UI_ORIGENS.md).
-2. Coloque o pack em
-   `assets/sprites/_entrada/itens/lygame_dark_fantasy/`, preservando
-   `UI/Panel1.png`.
-3. Mantenha o pack **fora do Git**: a licença permite uso no jogo, mas não
-   redistribuição. O `.gitignore` já bloqueia o pack e as prévias derivadas.
-4. `Panel1_small.png` (LY006) fica reservado para futuras interfaces menores e
-   não é usado pelo inventário atual.
-5. Para forçar a moldura anterior, defina `USAR_PAINEL_LYGAME = False` em
-   `core/inventario.py` ou use `inventario.usar_painel_lygame = False`.
+Arte, áudio e fontes estão atribuídos em [CREDITOS.md](docs/CREDITOS.md), no [inventário de arte](assets/sprites/_entrada/CREDITOS_E_LICENCAS.md), na [auditoria de áudio](docs/audio/AUDITORIA_LICENCAS.csv) e nos [créditos dos sons](assets/sons/_entrada/CREDITOS_E_LICENCAS.md). A licença do código não substitui as licenças dos assets. Os registros de áudio ainda contêm 42 arquivos `SEM_REGISTRO` e 116 com licença genérica; a publicação depende de resolver esses registros e confirmar a autorização das artes de One More Try.
 
-Detalhes de triagem e licenças: [`assets/sprites/README.md`](assets/sprites/README.md)
-e [`assets/sprites/_entrada/LEIA-ME.md`](assets/sprites/_entrada/LEIA-ME.md).
-
----
-
-## 📦 Escopo da primeira entrega
-
-O mínimo a ser entregue na primeira versão é a parte inicial da **Fase 1 (Calabouço)**, com o jogo rodando com as bibliotecas mínimas necessárias.
-
----
-
-## 🔮 Melhorias futuras
-
-- 🗺️ Mapas diferentes
-- ⚔️ Outras armas e armaduras
-- 🛒 Sistema de loja para trocar moedas por melhorias
-
----
-
-<p align="center"><i>Profane Echo — escape, sobreviva, ressoe.</i></p>
+A distribuição inclui a licença do projeto e os textos de licença do Python, pygame-ce e dependências. A tipografia usa fontes disponíveis no sistema e `pygame/freesansbold.ttf` como fallback empacotado.

@@ -3,6 +3,8 @@
 
 import logging
 import os
+import sys
+from pathlib import Path
 
 import pygame
 
@@ -10,7 +12,7 @@ from core.recursos import carregar_imagem
 
 logger = logging.getLogger(__name__)
 
-_RAIZ_PROJETO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_RAIZ_PROJETO = str(Path(sys._MEIPASS)) if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS") else os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 _PASTA_ITENS = os.path.join(_RAIZ_PROJETO, "assets", "sprites", "itens")
 
 TAMANHO_NATIVO = 24
@@ -28,6 +30,9 @@ _MAPA_SPRITES = {
     8: os.path.join(_PASTA_ITENS, "materiais", "lasca_umbrita.png"),
     9: os.path.join(_PASTA_ITENS, "reliquias", "insignia_carcereiro.png"),
     10: os.path.join(_PASTA_ITENS, "reliquias", "anel_vigilia.png"),
+    11: os.path.join(_PASTA_ITENS, "reliquias", "estatueta_pelezin.png"),
+    12: os.path.join(_PASTA_ITENS, "reliquias", "ampulheta_ultima_tentativa.png"),
+    13: os.path.join(_PASTA_ITENS, "reliquias", "idolo_recomeco.png"),
 }
 
 _CAMINHO_FALLBACK = os.path.join(
@@ -71,6 +76,7 @@ def obter_sprite_item(item_id):
         return None
 
     _cache[item_id] = surface
+    logger.debug("[SPRITES] item %s carregado (%sx%s)", item_id, *surface.get_size())
     return surface
 
 

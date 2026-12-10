@@ -4,9 +4,11 @@ import os
 import logging
 from datetime import datetime
 
+from core.runtime import caminho_persistente
+
 logger = logging.getLogger(__name__)
 
-CAMINHO_DB = os.path.join(os.path.dirname(__file__), "saves.db")
+CAMINHO_DB = str(caminho_persistente("saves.db"))
 
 class Savemaneger:
 

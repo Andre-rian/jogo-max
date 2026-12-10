@@ -1,8 +1,10 @@
 import logging
 from logging import FileHandler
 
+from core.runtime import caminho_persistente
+
 NIVEL = logging.DEBUG
-ARQUIVO_LOG = "jogo.log"
+ARQUIVO_LOG = str(caminho_persistente("jogo.log"))
 
 FORMATO = "%(asctime)s [%(levelname)s] %(name)s: %(message)s"
 DATA_FORMATO = "%H:%M:%S"

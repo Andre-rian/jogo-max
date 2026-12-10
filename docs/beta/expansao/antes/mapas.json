@@ -1,0 +1,832 @@
+{
+  "bloco_celas_esquecidas": {
+    "sha256": "9410a6282bbdba5d8a8af700436afba5d9bc0cd274ff432547bdc07a049cacf8",
+    "tiles": [
+      128,
+      32
+    ],
+    "objetos": [
+      {
+        "id": "1",
+        "name": "default",
+        "type": "spawn",
+        "x": "352",
+        "y": "320",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "nome": "default"
+        }
+      },
+      {
+        "id": "2",
+        "name": "direita",
+        "type": "spawn",
+        "x": "3808",
+        "y": "768",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "nome": "direita"
+        }
+      },
+      {
+        "id": "3",
+        "name": "tocha_11_6",
+        "type": "tocha",
+        "x": "352",
+        "y": "192",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "4",
+        "name": "tocha_34_6",
+        "type": "tocha",
+        "x": "1088",
+        "y": "192",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "5",
+        "name": "tocha_63_6",
+        "type": "tocha",
+        "x": "2016",
+        "y": "192",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "6",
+        "name": "tocha_17_20",
+        "type": "tocha",
+        "x": "544",
+        "y": "640",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "7",
+        "name": "tocha_32_20",
+        "type": "tocha",
+        "x": "1024",
+        "y": "640",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "8",
+        "name": "tocha_52_20",
+        "type": "tocha",
+        "x": "1664",
+        "y": "640",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "9",
+        "name": "tocha_70_16",
+        "type": "tocha",
+        "x": "2240",
+        "y": "512",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "10",
+        "name": "tocha_86_21",
+        "type": "tocha",
+        "x": "2752",
+        "y": "672",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "11",
+        "name": "tocha_99_20",
+        "type": "tocha",
+        "x": "3168",
+        "y": "640",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "12",
+        "name": "tocha_119_20",
+        "type": "tocha",
+        "x": "3808",
+        "y": "640",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "21",
+        "type": "transicao",
+        "name": "passagem_direita",
+        "x": "3888",
+        "y": "728",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "direita"
+        }
+      },
+      {
+        "id": "22",
+        "type": "bau",
+        "name": "Insígnia na passagem profana",
+        "x": "2528",
+        "y": "352",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "id_item": "9"
+        }
+      },
+      {
+        "id": "13",
+        "name": "cela_spawn",
+        "type": "marcador",
+        "x": "64",
+        "y": "64",
+        "width": "704",
+        "height": "320",
+        "propriedades": {
+          "descricao": "Cama de pedra; deslocamento livre; escada à direita.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "14",
+        "name": "cela_fechada",
+        "type": "marcador",
+        "x": "832",
+        "y": "64",
+        "width": "672",
+        "height": "320",
+        "propriedades": {
+          "descricao": "Ossada em tiles 2658/2659, sem entidade/inimigo.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "15",
+        "name": "cela_destruida",
+        "type": "marcador",
+        "x": "1568",
+        "y": "64",
+        "width": "768",
+        "height": "320",
+        "propriedades": {
+          "descricao": "Acesso opcional por escada, rachadura a leste.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "16",
+        "name": "passagem_profana",
+        "type": "marcador",
+        "x": "2336",
+        "y": "256",
+        "width": "352",
+        "height": "128",
+        "propriedades": {
+          "descricao": "Estrutura acessível; descoberta e recompensa pendentes.",
+          "estado": "planejamento"
+        }
+      },
+      {
+        "id": "17",
+        "name": "patamar",
+        "type": "marcador",
+        "x": "1088",
+        "y": "768",
+        "width": "352",
+        "height": "64",
+        "propriedades": {
+          "descricao": "Desníveis de 32 px para exploração e salto.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "18",
+        "name": "galeria",
+        "type": "marcador",
+        "x": "2080",
+        "y": "512",
+        "width": "640",
+        "height": "192",
+        "propriedades": {
+          "descricao": "Plataformas one-way; escadas para retorno.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "19",
+        "name": "salto",
+        "type": "marcador",
+        "x": "2912",
+        "y": "768",
+        "width": "64",
+        "height": "64",
+        "propriedades": {
+          "descricao": "Obstáculo de 64 px; pulo comum, sem dash.",
+          "estado": "ambiental"
+        }
+      },
+      {
+        "id": "20",
+        "name": "saida_arsenal",
+        "type": "marcador",
+        "x": "3872",
+        "y": "704",
+        "width": "160",
+        "height": "128",
+        "propriedades": {
+          "descricao": "Ferro aberto; conexão ao Arsenal pendente de aprovação.",
+          "estado": "planejamento"
+        }
+      }
+    ]
+  },
+  "antigo_arsenal_guardas": {
+    "sha256": "b872a1ea7a36394e0c9c9ea0a14bf15d67b0ea2d875cbc546bff55ac11594d7c",
+    "tiles": [
+      72,
+      24
+    ],
+    "objetos": [
+      {
+        "id": "1",
+        "name": "default",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "2",
+        "name": "esquerda",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "3",
+        "name": "direita",
+        "type": "spawn",
+        "x": "2048",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "4",
+        "name": "",
+        "type": "tocha",
+        "x": "192",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "5",
+        "name": "",
+        "type": "tocha",
+        "x": "512",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "6",
+        "name": "",
+        "type": "tocha",
+        "x": "832",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "7",
+        "name": "",
+        "type": "tocha",
+        "x": "1152",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "8",
+        "name": "",
+        "type": "tocha",
+        "x": "1472",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "9",
+        "name": "",
+        "type": "tocha",
+        "x": "1792",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "10",
+        "name": "",
+        "type": "tocha",
+        "x": "2112",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "11",
+        "name": "Primeira espada",
+        "type": "bau",
+        "x": "320",
+        "y": "608",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "id_item": "1"
+        }
+      },
+      {
+        "id": "12",
+        "name": "skeleton",
+        "type": "inimigo",
+        "x": "928",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "skeleton",
+          "patrulha_esq": "896",
+          "patrulha_dir": "1056"
+        }
+      },
+      {
+        "id": "13",
+        "name": "globin",
+        "type": "inimigo",
+        "x": "1632",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "globin",
+          "patrulha_esq": "1568",
+          "patrulha_dir": "1760"
+        }
+      },
+      {
+        "id": "14",
+        "name": "Reserva do arsenal",
+        "type": "bau",
+        "x": "1376",
+        "y": "448",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "id_item": "6"
+        }
+      },
+      {
+        "id": "15",
+        "type": "transicao",
+        "name": "passagem_esquerda",
+        "x": "48",
+        "y": "536",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "esquerda"
+        }
+      },
+      {
+        "id": "16",
+        "type": "transicao",
+        "name": "passagem_direita",
+        "x": "2160",
+        "y": "536",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "direita"
+        }
+      }
+    ]
+  },
+  "corredores_profundos": {
+    "sha256": "8dd91ee54835eae239cce2bcec763c3e8eeffb700f0094939869fccd0a5962c1",
+    "tiles": [
+      112,
+      24
+    ],
+    "objetos": [
+      {
+        "id": "1",
+        "name": "default",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "2",
+        "name": "esquerda",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "3",
+        "name": "direita",
+        "type": "spawn",
+        "x": "3328",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "4",
+        "name": "",
+        "type": "tocha",
+        "x": "192",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "5",
+        "name": "",
+        "type": "tocha",
+        "x": "640",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "6",
+        "name": "",
+        "type": "tocha",
+        "x": "1088",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "7",
+        "name": "",
+        "type": "tocha",
+        "x": "1536",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "8",
+        "name": "",
+        "type": "tocha",
+        "x": "1856",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "9",
+        "name": "",
+        "type": "tocha",
+        "x": "2432",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "10",
+        "name": "",
+        "type": "tocha",
+        "x": "2880",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "11",
+        "name": "",
+        "type": "tocha",
+        "x": "3328",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "fraca"
+        }
+      },
+      {
+        "id": "12",
+        "name": "globin",
+        "type": "inimigo",
+        "x": "608",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "globin",
+          "patrulha_esq": "544",
+          "patrulha_dir": "672"
+        }
+      },
+      {
+        "id": "13",
+        "name": "skeleton",
+        "type": "inimigo",
+        "x": "1696",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "skeleton",
+          "patrulha_esq": "1632",
+          "patrulha_dir": "1792"
+        }
+      },
+      {
+        "id": "14",
+        "name": "mushroom",
+        "type": "inimigo",
+        "x": "2464",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "mushroom",
+          "patrulha_esq": "2400",
+          "patrulha_dir": "2560"
+        }
+      },
+      {
+        "id": "15",
+        "name": "flying_eye",
+        "type": "inimigo",
+        "x": "2912",
+        "y": "512",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "flying_eye",
+          "patrulha_esq": "2816",
+          "patrulha_dir": "3008"
+        }
+      },
+      {
+        "id": "16",
+        "name": "Suprimentos da galeria",
+        "type": "bau",
+        "x": "864",
+        "y": "416",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "id_item": "10"
+        }
+      },
+      {
+        "id": "17",
+        "name": "Ecofoco antes da arena",
+        "type": "fogueira",
+        "x": "3360",
+        "y": "608",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "18",
+        "type": "transicao",
+        "name": "passagem_esquerda",
+        "x": "48",
+        "y": "536",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "esquerda"
+        }
+      },
+      {
+        "id": "19",
+        "type": "transicao",
+        "name": "passagem_direita",
+        "x": "3440",
+        "y": "536",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "direita"
+        }
+      }
+    ]
+  },
+  "arena_chefe": {
+    "sha256": "8a0cf8c3502f2695ddeb6724d27ff4cae8e8d4e05d02ff80b8d5a530871271d3",
+    "tiles": [
+      48,
+      24
+    ],
+    "objetos": [
+      {
+        "id": "1",
+        "name": "default",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "2",
+        "name": "esquerda",
+        "type": "spawn",
+        "x": "160",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "3",
+        "name": "direita",
+        "type": "spawn",
+        "x": "1280",
+        "y": "576",
+        "width": "0",
+        "height": "0",
+        "propriedades": {}
+      },
+      {
+        "id": "4",
+        "name": "",
+        "type": "tocha",
+        "x": "192",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "5",
+        "name": "",
+        "type": "tocha",
+        "x": "512",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "6",
+        "name": "",
+        "type": "tocha",
+        "x": "832",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "7",
+        "name": "",
+        "type": "tocha",
+        "x": "1152",
+        "y": "480",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "variante": "forte"
+        }
+      },
+      {
+        "id": "8",
+        "name": "esqueleto_boss",
+        "type": "inimigo",
+        "x": "960",
+        "y": "544",
+        "width": "0",
+        "height": "0",
+        "propriedades": {
+          "tipo": "esqueleto_boss",
+          "patrulha_esq": "0",
+          "patrulha_dir": "0"
+        }
+      },
+      {
+        "id": "9",
+        "type": "transicao",
+        "name": "passagem_esquerda",
+        "x": "48",
+        "y": "536",
+        "width": "48",
+        "height": "104",
+        "propriedades": {
+          "lado": "esquerda"
+        }
+      }
+    ]
+  }
+}

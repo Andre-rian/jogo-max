@@ -22,6 +22,9 @@ PADRAO = {
     "acessibilidade": {
         "tamanho_texto": "padrao",
     },
+    "video": {
+        "efeitos_visuais": True,
+    },
     "audio": {
         "geral": 100,
         "musica": 100,
@@ -60,6 +63,10 @@ def normalizar(dados=None):
         tamanho = PADRAO["acessibilidade"]["tamanho_texto"]
     resultado["acessibilidade"]["tamanho_texto"] = tamanho
 
+    video = dados.get("video", {})
+    if isinstance(video, dict) and isinstance(video.get("efeitos_visuais"), bool):
+        resultado["video"]["efeitos_visuais"] = video["efeitos_visuais"]
+
     audio = dados.get("audio", {})
     if not isinstance(audio, dict):
         audio = {}
@@ -74,8 +81,13 @@ def normalizar(dados=None):
 
 
 def caminho_padrao(raiz=None):
-    base = Path(raiz) if raiz is not None else Path(__file__).resolve().parents[1]
-    return base / "configuracoes_usuario.json"
+    if raiz is not None:
+        return Path(raiz) / "configuracoes_usuario.json"
+    try:
+        from core.runtime import caminho_persistente
+        return caminho_persistente("configuracoes_usuario.json")
+    except Exception:
+        return Path(__file__).resolve().parents[1] / "configuracoes_usuario.json"
 
 
 def carregar(caminho=None, raiz=None):

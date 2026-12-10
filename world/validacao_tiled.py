@@ -12,7 +12,7 @@ from dataclasses import dataclass
 from world.niveis import Conexoes
 
 
-TIPOS_OBJETO_CONHECIDOS = {"spawn", "spwan", "inimigo", "fogueira", "tocha", "bau", "porta", "transicao"}
+TIPOS_OBJETO_CONHECIDOS = {"spawn", "spwan", "inimigo", "fogueira", "tocha", "bau", "porta", "transicao", "luz_profana"}
 TIPOS_INIMIGO_CONHECIDOS = {"skeleton", "globin", "mushroom", "flying_eye", "esqueleto_boss"}
 CAMADAS_OFICIAIS = ["fundo", "escadas", "plataformas", "colisao", "decoracao"]
 SPAWNS_VALIDOS = {"default", "esquerda", "direita"}

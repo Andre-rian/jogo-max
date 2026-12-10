@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="128" height="32" tilewidth="32" tileheight="32" infinite="0" backgroundcolor="#0b0d18" nextlayerid="9" nextobjectid="23">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="128" height="32" tilewidth="32" tileheight="32" infinite="0" backgroundcolor="#0b0d18" nextlayerid="9" nextobjectid="24">
   <properties>
     <property name="titulo" value="Bloco das Celas Esquecidas" />
     <property name="fase" value="I.2" />
@@ -309,6 +309,12 @@
     <object id="22" type="bau" name="Insígnia na passagem profana" x="2528" y="352" width="0" height="0">
       <properties>
         <property name="id_item" value="9" />
+      </properties>
+    </object>
+    <object id="23" type="bau" name="Estatueta de PeLezin" x="2656" y="544" width="0" height="0">
+      <properties>
+        <property name="id_item" value="11" />
+        <property name="easter_egg" value="one_more_try" />
       </properties>
     </object>
   </objectgroup>

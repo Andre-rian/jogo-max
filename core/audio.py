@@ -3,6 +3,7 @@ import logging
 import os
 import random
 from dataclasses import dataclass
+import sys
 from pathlib import Path
 
 import pygame
@@ -10,7 +11,7 @@ import pygame
 logger = logging.getLogger(__name__)
 logger_audio_diag = logging.getLogger("audio.diagnostico")
 
-RAIZ_PROJETO = Path(__file__).resolve().parents[1]
+RAIZ_PROJETO = Path(sys._MEIPASS) if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS") else Path(__file__).resolve().parents[1]
 PASTA_SONS = RAIZ_PROJETO / "assets" / "sons"
 EXTENSOES_AUDIO = {".wav", ".ogg", ".mp3", ".flac", ".aiff", ".aif"}
 

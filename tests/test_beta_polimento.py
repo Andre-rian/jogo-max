@@ -213,13 +213,13 @@ def test_vida_corresponde_a_golpes_simples_sem_defesa(cena, sala, tipo, minimo, 
     assert minimo <= golpes <= maximo
 
 
-def test_distribuicao_dos_cinco_itens_sem_repeticao(cena):
+def test_reliquias_unicas_e_recompensas_limitadas_na_expansao(cena):
     obtencoes = []
     for sala in SALAS_BETA:
         cena._carregar_sala(sala)
         obtencoes += [(sala, b.id_item) for b in cena.baus if 6 <= b.id_item <= 10]
         obtencoes += [(sala, d.id_item) for d in cena.drops if 6 <= d.id_item <= 10]
-    assert sorted(i for _, i in obtencoes) == [6, 7, 8, 9, 10]
+    assert sorted(i for _, i in obtencoes) == [6, 6, 7, 7, 8, 8, 9, 10]
     assert (SALAS_BETA[0], 9) in obtencoes and (SALAS_BETA[1], 6) in obtencoes
     for item_id in (9, 10):
         assert not cena.inventario._opcao_contexto_valida("Equipar", get_item(item_id), cena.player)

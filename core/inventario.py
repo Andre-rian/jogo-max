@@ -764,7 +764,7 @@ class Inventario:
 
         if itens and self.slot_selecionado is not None and self.slot_selecionado < len(itens):
             item = itens[self.slot_selecionado]
-            for linha in self._quebrar_texto(getattr(item, "nome", ""), self.fonte_titulo, largura)[:2]:
+            for linha in self._quebrar_texto(getattr(item, "nome", ""), self.fonte_titulo, largura):
                 if y_cursor + self.fonte_titulo.get_height() > y_limite - rodape_h:
                     break
                 self.tela.blit(self.fonte_titulo.render(linha, True, Azul_claro), (x, y_cursor))

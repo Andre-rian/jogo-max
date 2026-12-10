@@ -1,5 +1,7 @@
 import logging
 import os
+import sys
+from pathlib import Path
 
 import pygame
 
@@ -7,7 +9,7 @@ from core.recursos import carregar_imagem
 
 logger = logging.getLogger(__name__)
 
-_RAIZ_PROJETO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_RAIZ_PROJETO = str(Path(sys._MEIPASS)) if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS") else os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 _CAMINHO_PAINEL = os.path.join(
     _RAIZ_PROJETO, "assets", "sprites", "_entrada", "itens",
     "lygame_dark_fantasy", "UI", "Panel1.png",

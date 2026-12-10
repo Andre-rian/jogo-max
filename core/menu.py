@@ -39,6 +39,7 @@ SLIDERS_AUDIO = [
     ("interface", "Interface"),
     ("ambiencia", "Ambiência"),
 ]
+ABAS_OPCOES = (("acessibilidade", "Acessibilidade"), ("audio", "Áudio"), ("video", "Visuais"))
 
 
 class MenuInicial:
@@ -119,6 +120,19 @@ class MenuInicial:
         self._aplicar_audio_preferencias()
         self._salvar_preferencias()
 
+    def _alternar_efeitos_visuais(self):
+        self.preferencias["video"]["efeitos_visuais"] = not self.preferencias["video"]["efeitos_visuais"]
+        self._salvar_preferencias()
+        audio.play_sfx("ui_confirm")
+
+    def _total_itens_opcoes(self):
+        return {"acessibilidade": len(prefs.TAMANHOS_TEXTO),
+                "audio": len(SLIDERS_AUDIO), "video": 1}[self.aba_opcoes] + 1
+
+    def _rect_efeitos_visuais(self, conteudo):
+        return pygame.Rect(conteudo.left, conteudo.top + 64,
+                           min(conteudo.width, 460), max(48, self.fonte_opcao.get_height() + 20))
+
     # ---------- layout ----------
     def _rects_principal(self):
         opcoes = ["Jogar", "Opções", "Sair"]
@@ -142,12 +156,10 @@ class MenuInicial:
         ph = min(Screen_height - 120, int(430 + max(0.0, escala - 1.0) * 170))
         painel = pygame.Rect(Screen_widht // 2 - pw // 2, 175, pw, ph)
         inner = painel.inflate(-48, -48)
-        aba_w = max(170, (inner.width - 10) // 2)
+        aba_w = (inner.width - 20) // 3
         aba_h = max(34, self.fonte_opcao_pequena.get_height() + 14)
-        abas = {
-            "acessibilidade": pygame.Rect(inner.left, painel.top + 18, aba_w, aba_h),
-            "audio": pygame.Rect(inner.left + aba_w + 10, painel.top + 18, min(aba_w, inner.right - (inner.left + aba_w + 10)), aba_h),
-        }
+        abas = {chave: pygame.Rect(inner.left + i * (aba_w + 10), painel.top + 18, aba_w, aba_h)
+                for i, (chave, _) in enumerate(ABAS_OPCOES)}
         conteudo_top = abas["acessibilidade"].bottom + 14
         conteudo = pygame.Rect(inner.left, conteudo_top, inner.width, painel.bottom - conteudo_top - 24)
         preview_h = max(84, self.fonte_opcao.get_height() + self.fonte_info.get_height() + 44)
@@ -166,6 +178,9 @@ class MenuInicial:
             btn_rh = max(34, self.fonte_opcao_pequena.get_height() + 14)
             btn_restaurar = pygame.Rect(conteudo.right - btn_rw, conteudo.bottom - btn_rh - 2, btn_rw, btn_rh)
             return painel, abas, conteudo, preview, botoes, [], btn_restaurar
+        if self.aba_opcoes == "video":
+            btn_restaurar = pygame.Rect(conteudo.right - 260, conteudo.bottom - 42, 260, 40)
+            return painel, abas, conteudo, preview, [], [], btn_restaurar
         # audio - layout responsivo para escalas grandes
         sliders = []
         label_w = max(120, int(conteudo.width * 0.28))
@@ -331,10 +346,9 @@ class MenuInicial:
         return int(round(max(0.0, min(1.0, proporcao)) * 100))
 
     def _atualizar_opcoes(self, eventos):
-        pos_mouse = pygame.mouse.get_pos()
-        painel, abas, conteudo, preview, botoes_tam, sliders, btn_restaurar = self._layout_opcoes()
-
         for evento in eventos:
+            pos_mouse = getattr(evento, "pos", pygame.mouse.get_pos())
+            painel, abas, conteudo, preview, botoes_tam, sliders, btn_restaurar = self._layout_opcoes()
             if evento.type == pygame.MOUSEBUTTONUP and evento.button == 1:
                 self.arrastando_slider = None
 
@@ -347,16 +361,12 @@ class MenuInicial:
                         break
 
             elif evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
-                if abas["acessibilidade"].collidepoint(pos_mouse):
-                    if self.aba_opcoes != "acessibilidade":
-                        self.aba_opcoes = "acessibilidade"
+                aba_clicada = next((chave for chave, rect in abas.items() if rect.collidepoint(pos_mouse)), None)
+                if aba_clicada is not None:
+                    if self.aba_opcoes != aba_clicada:
+                        self.aba_opcoes = aba_clicada
                         self.item_opcao_selecionado = 0
-                        audio.play_sfx("ui_move")
-                    continue
-                if abas["audio"].collidepoint(pos_mouse):
-                    if self.aba_opcoes != "audio":
-                        self.aba_opcoes = "audio"
-                        self.item_opcao_selecionado = 0
+                        self.arrastando_slider = None
                         audio.play_sfx("ui_move")
                     continue
 
@@ -367,6 +377,10 @@ class MenuInicial:
                             audio.play_sfx("ui_confirm")
                             self._set_tamanho_texto(chave, salvar=True)
                             break
+                elif self.aba_opcoes == "video":
+                    if self._rect_efeitos_visuais(conteudo).collidepoint(pos_mouse):
+                        self.item_opcao_selecionado = 0
+                        self._alternar_efeitos_visuais()
                 else:
                     for idx, chave, _rotulo, track in sliders:
                         hit = track.inflate(18, 18)
@@ -388,24 +402,19 @@ class MenuInicial:
                     audio.play_sfx("ui_back")
                     self._voltar_principal()
                 elif evento.key == pygame.K_TAB:
-                    self.aba_opcoes = "audio" if self.aba_opcoes == "acessibilidade" else "acessibilidade"
+                    chaves = [chave for chave, _ in ABAS_OPCOES]
+                    self.aba_opcoes = chaves[(chaves.index(self.aba_opcoes) + 1) % len(chaves)]
                     self.item_opcao_selecionado = 0
+                    self.arrastando_slider = None
                     audio.play_sfx("ui_move")
                 elif evento.key == pygame.K_UP:
-                    if self.aba_opcoes == "acessibilidade":
-                        # botoes de tamanho em linha + restaurar (ultimo)
-                        total = len(prefs.TAMANHOS_TEXTO) + 1
-                    else:
-                        total = len(SLIDERS_AUDIO) + 1
+                    total = self._total_itens_opcoes()
                     novo = (self.item_opcao_selecionado - 1) % total
                     if novo != self.item_opcao_selecionado:
                         self.item_opcao_selecionado = novo
                         audio.play_sfx("ui_move")
                 elif evento.key == pygame.K_DOWN:
-                    if self.aba_opcoes == "acessibilidade":
-                        total = len(prefs.TAMANHOS_TEXTO) + 1
-                    else:
-                        total = len(SLIDERS_AUDIO) + 1
+                    total = self._total_itens_opcoes()
                     novo = (self.item_opcao_selecionado + 1) % total
                     if novo != self.item_opcao_selecionado:
                         self.item_opcao_selecionado = novo
@@ -420,6 +429,9 @@ class MenuInicial:
                                 self.item_opcao_selecionado = idx
                                 audio.play_sfx("ui_move")
                                 self._set_tamanho_texto(prefs.TAMANHOS_TEXTO[idx], salvar=True)
+                    elif self.aba_opcoes == "video":
+                        if self.item_opcao_selecionado == 0:
+                            self._alternar_efeitos_visuais()
                     else:
                         if self.item_opcao_selecionado < len(SLIDERS_AUDIO):
                             chave, _ = SLIDERS_AUDIO[self.item_opcao_selecionado]
@@ -432,6 +444,12 @@ class MenuInicial:
                             self._set_tamanho_texto(
                                 prefs.TAMANHOS_TEXTO[self.item_opcao_selecionado], salvar=True
                             )
+                        else:
+                            audio.play_sfx("ui_confirm")
+                            self._restaurar_padroes_opcoes()
+                    elif self.aba_opcoes == "video":
+                        if self.item_opcao_selecionado == 0:
+                            self._alternar_efeitos_visuais()
                         else:
                             audio.play_sfx("ui_confirm")
                             self._restaurar_padroes_opcoes()
@@ -547,7 +565,7 @@ class MenuInicial:
         desenhar_painel(self.tela, painel, self._frame, cor_borda=Azul_espectral)
 
         # abas
-        for chave, rotulo in (("acessibilidade", "Acessibilidade"), ("audio", "Áudio")):
+        for chave, rotulo in ABAS_OPCOES:
             rect = abas[chave]
             ativo = self.aba_opcoes == chave
             cor_borda = Azul_claro if ativo else escurecer(Azul_espectral, 0.45)
@@ -570,10 +588,10 @@ class MenuInicial:
 
             # previa de texto ampliado
             desenhar_painel(self.tela, preview, self._frame, cor_borda=escurecer(Azul_espectral, 0.35))
-            cab = self.fonte_opcao_pequena.render("Pr?via", True, Cinza_texto)
+            cab = self.fonte_opcao_pequena.render("Prévia", True, Cinza_texto)
             self.tela.blit(cab, (preview.left + 12, preview.top + 8))
             exemplo1 = self.fonte_opcao.render("Exemplo de menu e HUD", True, Branco_texto)
-            msg = "Mensagens, prompts e invent?rio usam este tamanho."
+            msg = "Mensagens, prompts e inventário usam este tamanho."
             palavras = msg.split()
             linhas, linha = [], ""
             max_w = preview.width - 24
@@ -599,6 +617,19 @@ class MenuInicial:
                 y_txt += srf.get_height() + 2
             self.tela.set_clip(old_clip)
 
+        elif self.aba_opcoes == "video":
+            titulo = self.fonte_opcao.render("Atmosfera e iluminação", True, Branco_texto)
+            self.tela.blit(titulo, (conteudo.left, conteudo.top + 8))
+            rect = self._rect_efeitos_visuais(conteudo)
+            cor = Azul_claro if self.item_opcao_selecionado == 0 else Azul_espectral
+            desenhar_painel(self.tela, rect, self._frame, cor_borda=cor)
+            estado = "Ligados" if self.preferencias["video"]["efeitos_visuais"] else "Desligados"
+            txt = self.fonte_opcao.render(f"Efeitos visuais: {estado}", True, Branco_texto)
+            self.tela.blit(txt, txt.get_rect(center=rect.center))
+            for i, linha in enumerate(("Brilhos de tochas e Ecos, sombras suaves",
+                                       "e partículas nos corredores.")):
+                txt = self.fonte_info.render(linha, True, Cinza_texto)
+                self.tela.blit(txt, (conteudo.left, rect.bottom + 22 + i * (txt.get_height() + 6)))
         else:
             titulo = self.fonte_opcao.render("Volumes", True, Branco_texto)
             self.tela.blit(titulo, (conteudo.left, conteudo.top - 2))
@@ -631,7 +662,7 @@ class MenuInicial:
                 self.tela.blit(val_txt, (valor_x, track.centery - val_txt.get_height() // 2))
 
         # botao restaurar padrões
-        selecionado_rest = (self.item_opcao_selecionado == (len(prefs.TAMANHOS_TEXTO) if self.aba_opcoes == "acessibilidade" else len(SLIDERS_AUDIO)))
+        selecionado_rest = self.item_opcao_selecionado == self._total_itens_opcoes() - 1
         cor_borda = Azul_claro if selecionado_rest else escurecer(Azul_espectral, 0.45)
         desenhar_painel(self.tela, btn_restaurar, self._frame, cor_borda=cor_borda)
         txt = self.fonte_opcao_pequena.render("Restaurar padrões", True, Branco_texto if selecionado_rest else Cinza_texto)
@@ -646,7 +677,7 @@ class MenuInicial:
             else:
                 prompts = [(["seta_cima", "seta_baixo"], "navegar"), (["enter"], "selecionar"), (["esc"], "voltar")]
         else:
-            if self.aba_opcoes == "audio":
+            if self.aba_opcoes in ("audio", "video"):
                 prompts = [(["seta_cima", "seta_baixo"], "item"), (["seta_esquerda", "seta_direita"], "ajustar"), (["tab"], "aba"), (["enter"], "aplicar"), (["esc"], "voltar")]
             else:
                 prompts = [(["seta_cima", "seta_baixo"], "item"), (["seta_esquerda", "seta_direita"], "tamanho"), (["tab"], "aba"), (["enter"], "aplicar"), (["esc"], "voltar")]

@@ -5,6 +5,8 @@
 import logging
 import math
 import os
+import sys
+from pathlib import Path
 
 import pygame
 
@@ -13,7 +15,7 @@ from ui.estilo import Azul_espectral, Branco_texto, Cinza_carvao, Fonte_texto, r
 
 logger = logging.getLogger(__name__)
 
-_RAIZ_PROJETO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+_RAIZ_PROJETO = str(Path(sys._MEIPASS)) if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS") else os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 _CAMINHO_TECLAS = os.path.join(
     _RAIZ_PROJETO, "assets", "sprites", "_entrada", "prompts",
     "greatdocbrown_gamepad_ui", "gdb-keyboard-2.png",

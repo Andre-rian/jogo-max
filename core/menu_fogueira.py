@@ -176,6 +176,58 @@ class MenuFogueira:
 
 
 
+    def _geometria_level_up(self):
+        from ui.estilo import obter_escala_texto
+
+        responsivo = obter_escala_texto() >= 1.25 or Screen_widht < 1100
+        if responsivo:
+            pw = min(Screen_widht - 40, 860)
+            ph = min(Screen_height - 40, 620)
+            painel = pygame.Rect(Screen_widht // 2 - pw // 2, Screen_height // 2 - ph // 2, pw, ph)
+            y = painel.y + 52 + 2 * (self.fonte_pequena.get_height() + 4) + 6
+            row_h = max(34, self.fonte_normal.get_height() + 14)
+            return responsivo, painel, painel.x + 16, y, row_h
+
+        px, py = 80, Screen_height // 2 - 160
+        painel = pygame.Rect(Screen_widht // 2 - 140, py, 280, 300)
+        return responsivo, painel, painel.x, py + 58, self.fonte_normal.get_height() + 30
+
+    def _rects_levelup_atributos(self):
+        responsivo, painel, x, y, row_h = self._geometria_level_up()
+        rects = []
+        for i in range(len(self._atributos)):
+            ay = y + i * row_h
+            if responsivo and ay + row_h > painel.bottom - 100:
+                break
+            if responsivo:
+                rects.append((i, pygame.Rect(x, ay, painel.right - x, row_h)))
+            else:
+                rects.append((i, pygame.Rect(painel.x, ay, painel.width, row_h)))
+        return rects
+
+    def _rects_levelup_botoes(self):
+        responsivo, painel, x, y, row_h = self._geometria_level_up()
+        botoes = []
+        for i in range(len(self._atributos)):
+            ay = y + i * row_h
+            if responsivo and ay + row_h > painel.bottom - 100:
+                break
+            if responsivo:
+                menos = pygame.Rect(painel.right - 110, ay - 2, 38, row_h - 4)
+                mais = pygame.Rect(painel.right - 64, ay - 2, 38, row_h - 4)
+            else:
+                menos = pygame.Rect(painel.x + 210, ay - 2, 28, 28)
+                mais = pygame.Rect(painel.x + 244, ay - 2, 28, 28)
+            botoes.append((i, menos, mais))
+        return botoes
+
+    def _rect_levelup_confirmar(self):
+        responsivo, painel, x, y, row_h = self._geometria_level_up()
+        if responsivo:
+            btn_w = min(260, painel.width - 40)
+            return pygame.Rect(painel.centerx - btn_w // 2, painel.bottom - 48, btn_w, 36)
+        return pygame.Rect(painel.x, painel.y + 320, 280, 40)
+
     def abrir(self):
 
         logger.debug("MenuFogueira.abrir() chamado")
@@ -647,7 +699,7 @@ class MenuFogueira:
             self.tela.blit(s, (int(pxp), int(pyp)))
 
         desenhar_painel(self.tela, painel, self._frame, titulo="FOGUEIRA", titulo_fonte=self.fonte_titulo_menu)
-        sub = self.fonte_normal.render("chama antiga entre as ru?nas", True, Cinza_texto_escuro)
+        sub = self.fonte_normal.render("chama antiga entre as ruínas", True, Cinza_texto_escuro)
         self.tela.blit(sub, (Screen_widht // 2 - sub.get_width() // 2, y + 56))
         desenhar_linha_ornamental(self.tela, Screen_widht // 2, y + 82, min(220, pw - 80), Roxo_espectral)
         desenhar_eco_profano(self.tela, Screen_widht // 2, y + 82, 6, self._frame, alpha_real=True, intensidade_halo=0.0, raio_halo=0)
@@ -687,10 +739,10 @@ class MenuFogueira:
             pw = min(Screen_widht - 40, 860)
             ph = min(Screen_height - 40, 620)
             painel = pygame.Rect(Screen_widht//2 - pw//2, Screen_height//2 - ph//2, pw, ph)
-            desenhar_painel(self.tela, painel, self._frame, titulo="Subir de n?vel", titulo_fonte=self.fonte_titulo)
+            desenhar_painel(self.tela, painel, self._frame, titulo="Subir de nível", titulo_fonte=self.fonte_titulo)
             x = painel.x + 16
             y = painel.y + 52
-            info = [f"N?vel {p.nivel} -> {p.nivel + total_pontos}", f"Ecos {p.ecos}  Custo {custo_total}  Restam {p.ecos-custo_total}"]
+            info = [f"Nível {p.nivel} -> {p.nivel + total_pontos}", f"Ecos {p.ecos}  Custo {custo_total}  Restam {p.ecos-custo_total}"]
             for i, t in enumerate(info):
                 cor = Vermelho_ritual if i==1 and custo_total > p.ecos else Branco_texto
                 srf = self.fonte_pequena.render(t, True, cor)
@@ -732,7 +784,7 @@ class MenuFogueira:
 
         painel_esq = pygame.Rect(px, py, 230, 220)
 
-        desenhar_painel(self.tela, painel_esq, self._frame, titulo="Subir de n?vel", titulo_fonte=self.fonte_titulo)
+        desenhar_painel(self.tela, painel_esq, self._frame, titulo="Subir de nível", titulo_fonte=self.fonte_titulo)
 
         desenhar_eco_profano(self.tela, px + 22, py + 34, 6, self._frame, alpha_real=True, intensidade_halo=0.0, raio_halo=0)
 

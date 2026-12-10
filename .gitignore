@@ -66,3 +66,41 @@ docs/arte/previews/fase_g_*_local.json
 # Capturas completas e recibo F.3 locais; somente comparativo próprio/CC0 público
 docs/arte/previews/hud_f3_*_local.png
 docs/arte/previews/hud_f3_*_local.json
+
+# Artes-fonte e pacotes recebidos: preservar localmente, publicar só após licença
+assets/sprites/_entrada/*.png
+assets/sprites/_entrada/*.zip
+assets/sprites/_entrada/easter_egg_one_more_try/
+assets/sprites/_entrada/**/*.png
+assets/sprites/_entrada/**/*.aseprite
+assets/sprites/_entrada/**/*.ttf
+assets/sprites/_entrada/**/*.otf
+!assets/sprites/_entrada/prompts/greatdocbrown_gamepad_ui/gdb-keyboard-2.png
+assets/sons/_entrada/**/*.wav
+assets/sons/_entrada/**/*.ogg
+assets/sons/_entrada/**/*.mp3
+assets/sons/_entrada/**/*.flac
+assets/sons/_entrada/**/*.aiff
+assets/sons/_entrada/**/*.aif
+
+# Arquivos de trabalho e evidências que contêm caminhos/dados da máquina local
+/_audio_*.json
+/_faseh_ui_extract.txt
+/_main.txt
+/_menu.txt
+/_tmp_test.png
+/pytest*.txt
+docs/audio/_faseh_*.json
+docs/audio/_faseh_*.csv
+docs/audio/ui_calls.csv
+docs/audio/ui_files_measured.csv
+docs/beta/easter_egg_20261210/
+docs/beta/entrega_final_20261210/
+docs/beta/organizacao_20261206/
+docs/beta/rc1_validacao_20261205/
+docs/beta/expansao/*
+!docs/beta/expansao/antes/
+docs/beta/expansao/antes/*
+!docs/beta/expansao/antes/mapas.json
+assets/tileset/calabouco/decoracao/*.zip
+docs/mapas/previews/**/*.zip

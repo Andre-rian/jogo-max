@@ -1,0 +1,109 @@
+{
+  "bloco_celas_esquecidas": {
+    "camadas": {
+      "fundo": "ecb1c096555341207e0808024c238bf04b22e348917065a9cd0782854237b5eb",
+      "decoracao_fundo": "c6ddb58240528bcd087d1cc2e0429cfd1506746d33e46476e558fcc46d6cbebe",
+      "escadas": "77052db8cbaa5305e72547693fbe171003521ba0af01df5248cf41287102b7dc",
+      "plataformas": "87fcdbdd60464fd5df80702595fdb46ad03b77fff4e9f559eea18723ab8fb034",
+      "colisao": "0b932609bac68efa9082a8ab504912f1e1b37efe2a91f6024935b321d88c410e",
+      "decoracao": "c1c111c80efac6eb445ded85b9356c796387866ca5d6302f653502440fabe0d8"
+    },
+    "objetos": {
+      "1": "<object id=\"1\" name=\"default\" type=\"spawn\" x=\"352\" y=\"320\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"nome\" value=\"default\" />\n      </properties>\n    </object>",
+      "2": "<object id=\"2\" name=\"direita\" type=\"spawn\" x=\"3808\" y=\"768\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"nome\" value=\"direita\" />\n      </properties>\n    </object>",
+      "3": "<object id=\"3\" name=\"tocha_11_6\" type=\"tocha\" x=\"352\" y=\"192\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "4": "<object id=\"4\" name=\"tocha_34_6\" type=\"tocha\" x=\"1088\" y=\"192\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "5": "<object id=\"5\" name=\"tocha_63_6\" type=\"tocha\" x=\"2016\" y=\"192\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "6": "<object id=\"6\" name=\"tocha_17_20\" type=\"tocha\" x=\"544\" y=\"640\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "7": "<object id=\"7\" name=\"tocha_32_20\" type=\"tocha\" x=\"1024\" y=\"640\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "8": "<object id=\"8\" name=\"tocha_52_20\" type=\"tocha\" x=\"1664\" y=\"640\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "9": "<object id=\"9\" name=\"tocha_70_16\" type=\"tocha\" x=\"2240\" y=\"512\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "10": "<object id=\"10\" name=\"tocha_86_21\" type=\"tocha\" x=\"2752\" y=\"672\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "11": "<object id=\"11\" name=\"tocha_99_20\" type=\"tocha\" x=\"3168\" y=\"640\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "12": "<object id=\"12\" name=\"tocha_119_20\" type=\"tocha\" x=\"3808\" y=\"640\" width=\"0\" height=\"0\">\n      <point />\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "21": "<object id=\"21\" type=\"transicao\" name=\"passagem_direita\" x=\"3888\" y=\"728\" width=\"48\" height=\"104\">\n      <properties>\n        <property name=\"lado\" value=\"direita\" />\n      </properties>\n    </object>",
+      "22": "<object id=\"22\" type=\"bau\" name=\"Insígnia na passagem profana\" x=\"2528\" y=\"352\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"id_item\" value=\"9\" />\n      </properties>\n    </object>",
+      "13": "<object id=\"13\" name=\"cela_spawn\" type=\"marcador\" x=\"64\" y=\"64\" width=\"704\" height=\"320\">\n      <properties>\n        <property name=\"descricao\" value=\"Cama de pedra; deslocamento livre; escada à direita.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "14": "<object id=\"14\" name=\"cela_fechada\" type=\"marcador\" x=\"832\" y=\"64\" width=\"672\" height=\"320\">\n      <properties>\n        <property name=\"descricao\" value=\"Ossada em tiles 2658/2659, sem entidade/inimigo.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "15": "<object id=\"15\" name=\"cela_destruida\" type=\"marcador\" x=\"1568\" y=\"64\" width=\"768\" height=\"320\">\n      <properties>\n        <property name=\"descricao\" value=\"Acesso opcional por escada, rachadura a leste.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "16": "<object id=\"16\" name=\"passagem_profana\" type=\"marcador\" x=\"2336\" y=\"256\" width=\"352\" height=\"128\">\n      <properties>\n        <property name=\"descricao\" value=\"Estrutura acessível; descoberta e recompensa pendentes.\" />\n        <property name=\"estado\" value=\"planejamento\" />\n      </properties>\n    </object>",
+      "17": "<object id=\"17\" name=\"patamar\" type=\"marcador\" x=\"1088\" y=\"768\" width=\"352\" height=\"64\">\n      <properties>\n        <property name=\"descricao\" value=\"Desníveis de 32 px para exploração e salto.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "18": "<object id=\"18\" name=\"galeria\" type=\"marcador\" x=\"2080\" y=\"512\" width=\"640\" height=\"192\">\n      <properties>\n        <property name=\"descricao\" value=\"Plataformas one-way; escadas para retorno.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "19": "<object id=\"19\" name=\"salto\" type=\"marcador\" x=\"2912\" y=\"768\" width=\"64\" height=\"64\">\n      <properties>\n        <property name=\"descricao\" value=\"Obstáculo de 64 px; pulo comum, sem dash.\" />\n        <property name=\"estado\" value=\"ambiental\" />\n      </properties>\n    </object>",
+      "20": "<object id=\"20\" name=\"saida_arsenal\" type=\"marcador\" x=\"3872\" y=\"704\" width=\"160\" height=\"128\">\n      <properties>\n        <property name=\"descricao\" value=\"Ferro aberto; conexão ao Arsenal pendente de aprovação.\" />\n        <property name=\"estado\" value=\"planejamento\" />\n      </properties>\n    </object>"
+    }
+  },
+  "antigo_arsenal_guardas": {
+    "camadas": {
+      "fundo": "32c575cd18f547eaf550ba709504784a76c5cf1d485f156379d6663729cc22e0",
+      "decoracao_fundo": "bd85076fcf0f2ef996320ce0faf009055fe906cdfae99c75099f29fafa17ba8a",
+      "escadas": "b6d0d68e1d8b197e54da3d10f5309b7867452e3442bc1a36ccf00985aefaedde",
+      "plataformas": "6c299cf850860c14b703dd72d41030863aa7d2075ad3815b47917a69e11daeae",
+      "colisao": "5678c6c2861b032c975f667d643594d8165bedf1a797ad7443b331562e2d2d6a",
+      "decoracao": "bb38054d40e9c9494ebbd20fb35bef46ed00ca16731e470998c871b2bfdaf4cb"
+    },
+    "objetos": {
+      "1": "<object id=\"1\" name=\"default\" type=\"spawn\" x=\"160\" y=\"576\" width=\"0\" height=\"0\" />",
+      "2": "<object id=\"2\" name=\"esquerda\" type=\"spawn\" x=\"160\" y=\"576\" width=\"0\" height=\"0\" />",
+      "3": "<object id=\"3\" name=\"direita\" type=\"spawn\" x=\"2048\" y=\"576\" width=\"0\" height=\"0\" />",
+      "4": "<object id=\"4\" name=\"\" type=\"tocha\" x=\"192\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "5": "<object id=\"5\" name=\"\" type=\"tocha\" x=\"512\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "6": "<object id=\"6\" name=\"\" type=\"tocha\" x=\"832\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "7": "<object id=\"7\" name=\"\" type=\"tocha\" x=\"1152\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "8": "<object id=\"8\" name=\"\" type=\"tocha\" x=\"1472\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "9": "<object id=\"9\" name=\"\" type=\"tocha\" x=\"1792\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "10": "<object id=\"10\" name=\"\" type=\"tocha\" x=\"2112\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"forte\" />\n      </properties>\n    </object>",
+      "11": "<object id=\"11\" name=\"Primeira espada\" type=\"bau\" x=\"320\" y=\"608\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"id_item\" value=\"1\" />\n      </properties>\n    </object>",
+      "12": "<object id=\"12\" name=\"skeleton\" type=\"inimigo\" x=\"928\" y=\"576\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"skeleton\" />\n        <property name=\"patrulha_esq\" value=\"896\" />\n        <property name=\"patrulha_dir\" value=\"1056\" />\n      </properties>\n    </object>",
+      "13": "<object id=\"13\" name=\"globin\" type=\"inimigo\" x=\"1632\" y=\"576\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"globin\" />\n        <property name=\"patrulha_esq\" value=\"1568\" />\n        <property name=\"patrulha_dir\" value=\"1760\" />\n      </properties>\n    </object>",
+      "14": "<object id=\"14\" name=\"Reserva do arsenal\" type=\"bau\" x=\"1376\" y=\"448\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"id_item\" value=\"6\" />\n      </properties>\n    </object>",
+      "15": "<object id=\"15\" type=\"transicao\" name=\"passagem_esquerda\" x=\"48\" y=\"536\" width=\"48\" height=\"104\">\n      <properties>\n        <property name=\"lado\" value=\"esquerda\" />\n      </properties>\n    </object>",
+      "16": "<object id=\"16\" type=\"transicao\" name=\"passagem_direita\" x=\"2160\" y=\"536\" width=\"48\" height=\"104\">\n      <properties>\n        <property name=\"lado\" value=\"direita\" />\n      </properties>\n    </object>",
+      "17": "<object id=\"17\" name=\"Sentinela do deposito\" type=\"inimigo\" x=\"1600\" y=\"960\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"tipo\" value=\"skeleton\" />\n        <property name=\"patrulha_esq\" value=\"1568\" />\n        <property name=\"patrulha_dir\" value=\"1696\" />\n      </properties>\n    </object>",
+      "18": "<object id=\"18\" name=\"Atadura do deposito\" type=\"bau\" x=\"1536\" y=\"992\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"id_item\" value=\"6\" />\n      </properties>\n    </object>",
+      "19": "<object id=\"19\" name=\"Deposito 49\" type=\"tocha\" x=\"1568\" y=\"864\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "20": "<object id=\"20\" name=\"Deposito 59\" type=\"tocha\" x=\"1888\" y=\"864\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "21": "<object id=\"21\" name=\"Deposito 65\" type=\"tocha\" x=\"2080\" y=\"864\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>"
+    }
+  },
+  "corredores_profundos": {
+    "camadas": {
+      "fundo": "e312d865b6da625d92520b779af363df2a74020d3e51bef36ae8ccbd1f7143d0",
+      "decoracao_fundo": "5c442c52ff676131dd33923ae7a17a3d63fab71a1fc30178b0db68e5089cda67",
+      "escadas": "0058a4915af98ce1aee6dec52cd8c8fa7f7329e3a18b277ec7860447cbeade0c",
+      "plataformas": "12b5b962aced942dabad59802db9780c22418c298722a020ad4dccfa3f84c575",
+      "colisao": "96971c1513242b7c5de7c7749c244ba5c09956076d2bc373745944a9955c76e2",
+      "decoracao": "14f1efbaddd0024791e532d16ac70bdeeb86110127e89a1b291167ccf94b5105"
+    },
+    "objetos": {
+      "1": "<object id=\"1\" name=\"default\" type=\"spawn\" x=\"160\" y=\"576\" width=\"0\" height=\"0\" />",
+      "2": "<object id=\"2\" name=\"esquerda\" type=\"spawn\" x=\"160\" y=\"576\" width=\"0\" height=\"0\" />",
+      "3": "<object id=\"3\" name=\"direita\" type=\"spawn\" x=\"3328\" y=\"576\" width=\"0\" height=\"0\" />",
+      "4": "<object id=\"4\" name=\"\" type=\"tocha\" x=\"192\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "5": "<object id=\"5\" name=\"\" type=\"tocha\" x=\"640\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "6": "<object id=\"6\" name=\"\" type=\"tocha\" x=\"1088\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "7": "<object id=\"7\" name=\"\" type=\"tocha\" x=\"1536\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "8": "<object id=\"8\" name=\"\" type=\"tocha\" x=\"1856\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "9": "<object id=\"9\" name=\"\" type=\"tocha\" x=\"2432\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "10": "<object id=\"10\" name=\"\" type=\"tocha\" x=\"2880\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "11": "<object id=\"11\" name=\"\" type=\"tocha\" x=\"3328\" y=\"480\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "12": "<object id=\"12\" name=\"globin\" type=\"inimigo\" x=\"608\" y=\"576\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"globin\" />\n        <property name=\"patrulha_esq\" value=\"544\" />\n        <property name=\"patrulha_dir\" value=\"672\" />\n      </properties>\n    </object>",
+      "13": "<object id=\"13\" name=\"skeleton\" type=\"inimigo\" x=\"1696\" y=\"576\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"skeleton\" />\n        <property name=\"patrulha_esq\" value=\"1632\" />\n        <property name=\"patrulha_dir\" value=\"1792\" />\n      </properties>\n    </object>",
+      "14": "<object id=\"14\" name=\"mushroom\" type=\"inimigo\" x=\"2464\" y=\"576\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"mushroom\" />\n        <property name=\"patrulha_esq\" value=\"2400\" />\n        <property name=\"patrulha_dir\" value=\"2560\" />\n      </properties>\n    </object>",
+      "15": "<object id=\"15\" name=\"flying_eye\" type=\"inimigo\" x=\"2912\" y=\"512\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"tipo\" value=\"flying_eye\" />\n        <property name=\"patrulha_esq\" value=\"2816\" />\n        <property name=\"patrulha_dir\" value=\"3008\" />\n      </properties>\n    </object>",
+      "16": "<object id=\"16\" name=\"Suprimentos da galeria\" type=\"bau\" x=\"864\" y=\"416\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"id_item\" value=\"10\" />\n      </properties>\n    </object>",
+      "17": "<object id=\"17\" name=\"Ecofoco antes da arena\" type=\"fogueira\" x=\"3360\" y=\"608\" width=\"0\" height=\"0\" />",
+      "18": "<object id=\"18\" type=\"transicao\" name=\"passagem_esquerda\" x=\"48\" y=\"536\" width=\"48\" height=\"104\">\n      <properties>\n        <property name=\"lado\" value=\"esquerda\" />\n      </properties>\n    </object>",
+      "19": "<object id=\"19\" type=\"transicao\" name=\"passagem_direita\" x=\"3440\" y=\"536\" width=\"48\" height=\"104\">\n      <properties>\n        <property name=\"lado\" value=\"direita\" />\n      </properties>\n    </object>",
+      "20": "<object id=\"20\" name=\"Olho da galeria inferior\" type=\"inimigo\" x=\"2272\" y=\"928\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"tipo\" value=\"flying_eye\" />\n        <property name=\"patrulha_esq\" value=\"2208\" />\n        <property name=\"patrulha_dir\" value=\"2432\" />\n      </properties>\n    </object>",
+      "21": "<object id=\"21\" name=\"Fungo da alcova\" type=\"inimigo\" x=\"2688\" y=\"1216\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"tipo\" value=\"mushroom\" />\n        <property name=\"patrulha_esq\" value=\"2624\" />\n        <property name=\"patrulha_dir\" value=\"2784\" />\n      </properties>\n    </object>",
+      "22": "<object id=\"22\" name=\"Cinzas da galeria inferior\" type=\"bau\" x=\"1696\" y=\"928\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"id_item\" value=\"7\" />\n      </properties>\n    </object>",
+      "23": "<object id=\"23\" name=\"Lasca da alcova secreta\" type=\"bau\" x=\"2848\" y=\"1248\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"id_item\" value=\"8\" />\n      </properties>\n    </object>",
+      "24": "<object id=\"24\" name=\"Galeria 51\" type=\"tocha\" x=\"1632\" y=\"832\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "25": "<object id=\"25\" name=\"Galeria 66\" type=\"tocha\" x=\"2112\" y=\"992\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "26": "<object id=\"26\" name=\"Galeria 76\" type=\"tocha\" x=\"2432\" y=\"1152\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n        <property name=\"variante\" value=\"fraca\" />\n      </properties>\n    </object>",
+      "27": "<object id=\"27\" name=\"Eco da alcova\" type=\"luz_profana\" x=\"2816\" y=\"1184\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n      </properties>\n    </object>",
+      "28": "<object id=\"28\" name=\"Cinzas sob a galeria\" type=\"luz_profana\" x=\"1696\" y=\"928\" width=\"0\" height=\"0\">\n      <properties>\n        <property name=\"expansao\" value=\"last_dance\" />\n      </properties>\n    </object>"
+    }
+  }
+}

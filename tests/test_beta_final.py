@@ -131,7 +131,8 @@ def test_baus_e_ecofocos_nao_compartilham_coordenadas_entre_salas(cena):
     assert not cena.fogueiras[0].ativa
     cena._registrar_bau_aberto(27, 13)
     cena._carregar_sala("corredores_profundos")
-    assert not cena.baus
+    assert not any((b.col, b.linha) == (27, 13) for b in cena.baus)
+    assert {(b.col, b.linha) for b in cena.baus} == {(53, 29), (86, 39), (89, 39)}
 
 
 def test_salvar_load_preserva_atributos_checkpoint_drops_e_consumidos(cena, tmp_path, monkeypatch):

@@ -3,10 +3,18 @@
   "branch_inicial": "the_last_dance",
   "head_inicial": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
   "estado": "validado localmente; publicacao pendente de licencas",
-  "commits_criados": [],
-  "integracao_main": "em preparacao",
+  "commits_criados": [
+    {
+      "sha": "a97f098a122ab6dae4eb2102bdab8d50add9a55d",
+      "mensagem": "feat: finalize Profane Echo beta with One More Try easter egg"
+    }
+  ],
+  "integracao_main": "concluida localmente; main e branch inicial tinham o mesmo commit-base",
   "push_realizado": false,
   "sha_remoto_verificado": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
   "release_url": null,
-  "zip": "ProfaneEcho_Beta_Final_v1.0_Windows.zip"
+  "zip": "ProfaneEcho_Beta_Final_v1.0_Windows.zip",
+  "branch_atual": "main",
+  "commit_deste_registro": "Identificavel por git log -1 --format=%H -- docs/beta/one_more_try/PUBLICACAO.json",
+  "sha_publicado_desta_entrega": null
 }

@@ -78,3 +78,7 @@ A autorização de publicação de PeLezin e as pendências de áudio continuam
 aguardando confirmação, conforme o [relatório final](RELATORIO_ENTREGA_FINAL.md).
 O ZIP permanece local; não há Release publicada desta versão. Commits, branch
 e SHA remoto: [PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).
+
+Commit de implementa??o na `main` local: `a97f098a122ab6dae4eb2102bdab8d50add9a55d`.
+O registro documental posterior ? identificado em `PUBLICACAO.json`; nenhum
+SHA desta entrega foi publicado no remoto.

@@ -42,7 +42,7 @@ Essa seleção técnica **não resolve as autorizações pendentes**.
 - Três relíquias únicas, sem bônus e sem mudança no formato de saves.
 - Nomes e descrições completos no inventário, inclusive a 150%.
 
-A seleção para commit inclui a RC1 completa: `core/runtime.py`, `ui/atmosfera.py`,
+A `main` local inclui a RC1 completa: `core/runtime.py`, `ui/atmosfera.py`,
 evolução, mapas expandidos, scripts e testes. Não se limita aos três itens novos.
 Detalhes: [relatório do easter egg](RELATORIO_EASTER_EGG_ONE_MORE_TRY.md).
 
@@ -121,3 +121,7 @@ Extraia o ZIP inteiro, abra `ProfaneEcho/ProfaneEcho.exe` e selecione um slot
 vazio. Confira espada, poções, inventário, Ecofoco, save/load em área segura,
 desvios e Fim da Beta. As relíquias são opcionais e ficam na aba Chaves.
 O [README](../README.md) reúne controles e execução pelo código-fonte.
+
+Commit de implementa??o na `main` local: `a97f098a122ab6dae4eb2102bdab8d50add9a55d`.
+O registro documental posterior ? identificado em `PUBLICACAO.json`; nenhum
+SHA desta entrega foi publicado no remoto.

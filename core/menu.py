@@ -1,9 +1,9 @@
-﻿import pygame
+import pygame
 import sys
 from core.audio import audio
 from core import preferencias as prefs
 from settings import Screen_widht, Screen_height
-from core.navegacao import hover_index, mouse_mouveu
+from core.navegacao import posicao_mouse, hover_index, mouse_mouveu
 from ui.estilo import (
     Fonte_titulo, Fonte_texto,
     Roxo_profundo, Roxo_espectral, Azul_espectral, Azul_claro,
@@ -227,7 +227,7 @@ class MenuInicial:
 
     def _atualizar_principal(self, eventos):
         rects, opcoes = self._rects_principal()
-        pos_mouse = pygame.mouse.get_pos()
+        pos_mouse = posicao_mouse(eventos)
         itens = [(i, r) for i, r in enumerate(rects)]
         hover = hover_index(eventos, pos_mouse, itens)
         if hover is not None and hover != self.opcao_principal:
@@ -236,6 +236,7 @@ class MenuInicial:
 
         for evento in eventos:
             if evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
+                pos_mouse = posicao_mouse([evento])
                 for i, r in enumerate(rects):
                     if r.collidepoint(pos_mouse):
                         self.opcao_principal = i
@@ -271,7 +272,7 @@ class MenuInicial:
 
     def _atualizar_slots(self, eventos):
         slots = self.save_manager.listar_slots()
-        pos_mouse = pygame.mouse.get_pos()
+        pos_mouse = posicao_mouse(eventos)
         itens_slot, rect_voltar = self._rects_slots()
 
         # hover slots/voltar (apenas com movimento real)
@@ -287,6 +288,7 @@ class MenuInicial:
 
         for evento in eventos:
             if evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
+                pos_mouse = posicao_mouse([evento])
                 if self.estado == "selecionar":
                     for indice, rect_slot in itens_slot:
                         if rect_slot.collidepoint(pos_mouse):
@@ -347,7 +349,7 @@ class MenuInicial:
 
     def _atualizar_opcoes(self, eventos):
         for evento in eventos:
-            pos_mouse = getattr(evento, "pos", pygame.mouse.get_pos())
+            pos_mouse = posicao_mouse([evento])
             painel, abas, conteudo, preview, botoes_tam, sliders, btn_restaurar = self._layout_opcoes()
             if evento.type == pygame.MOUSEBUTTONUP and evento.button == 1:
                 self.arrastando_slider = None
@@ -360,7 +362,23 @@ class MenuInicial:
                         self._ajustar_slider(chave, valor, salvar=True)
                         break
 
+            elif evento.type == pygame.MOUSEMOTION:
+                if self.aba_opcoes == "acessibilidade":
+                    alvos = [(idx, rect) for idx, _chave, rect in botoes_tam]
+                elif self.aba_opcoes == "video":
+                    alvos = [(0, self._rect_efeitos_visuais(conteudo))]
+                else:
+                    alvos = [(idx, track.inflate(18, 18)) for idx, _chave, _rotulo, track in sliders]
+                alvos.append((self._total_itens_opcoes() - 1, btn_restaurar))
+                for idx, rect in alvos:
+                    if rect.collidepoint(pos_mouse):
+                        if self.item_opcao_selecionado != idx:
+                            self.item_opcao_selecionado = idx
+                            audio.play_sfx("ui_move")
+                        break
+
             elif evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
+                pos_mouse = posicao_mouse([evento])
                 aba_clicada = next((chave for chave, rect in abas.items() if rect.collidepoint(pos_mouse)), None)
                 if aba_clicada is not None:
                     if self.aba_opcoes != aba_clicada:

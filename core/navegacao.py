@@ -1,5 +1,13 @@
 import pygame
 
+def posicao_mouse(eventos):
+    """Posição lógica do último evento; SCALED já faz a conversão pelo SDL."""
+    for evento in reversed(eventos):
+        if evento.type in (pygame.MOUSEMOTION, pygame.MOUSEBUTTONDOWN, pygame.MOUSEBUTTONUP) and hasattr(evento, "pos"):
+            return evento.pos
+    return pygame.mouse.get_pos()
+
+
 def mouse_mouveu(eventos):
     #retorna true se o mouse se mouveu nesse frame
     return any(e.type == pygame.MOUSEMOTION for e in eventos)

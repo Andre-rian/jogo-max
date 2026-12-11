@@ -1,0 +1,1342 @@
+{
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_01.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_01.wav",
+    "origem": "fx_005_footstep_stone_l.wav",
+    "autor": "d00121058",
+    "url": "https://freesound.org/people/d00121058/sounds/390764/",
+    "licenca": "CC0",
+    "atribuicao": "FX_005_footstep_stone_l.wav by d00121058 (Freesound 390764), CC0",
+    "data": "2026-10-31",
+    "sha256": "7fee238f2c9b68d600de7d8f98c93b42a84c4ce8344b70075219c8e86a9f574a"
+  },
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_02.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_02.wav",
+    "origem": "fx_005_footstep_stone_l.wav",
+    "autor": "d00121058",
+    "url": "https://freesound.org/people/d00121058/sounds/390764/",
+    "licenca": "CC0",
+    "atribuicao": "FX_005_footstep_stone_l.wav by d00121058 (Freesound 390764), CC0",
+    "data": "2026-10-31",
+    "sha256": "19d413fb3bd882b967ca4288c492a27cac8ddc48f6c8151652145852c307688e"
+  },
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_03.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_03.wav",
+    "origem": "fx_005_footstep_stone_l.wav",
+    "autor": "d00121058",
+    "url": "https://freesound.org/people/d00121058/sounds/390764/",
+    "licenca": "CC0",
+    "atribuicao": "FX_005_footstep_stone_l.wav by d00121058 (Freesound 390764), CC0",
+    "data": "2026-10-31",
+    "sha256": "fbadeb987a141c72d42a6b25607ea29bf575d0262f9206fa5be3f34965dd6713"
+  },
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_04.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_04.wav",
+    "origem": "stone_footstep_5.wav",
+    "autor": "laurenmg95",
+    "url": "https://freesound.org/people/laurenmg95/sounds/386693/",
+    "licenca": "CC BY 4.0",
+    "atribuicao": "stone_footstep_5.wav by laurenmg95 (Freesound 386693), CC BY 4.0",
+    "data": "2026-10-31",
+    "sha256": "2eb17d84cbcf36615bb2147173d32be8bad6adea774e6ab38c2510b0bc334f1f"
+  },
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_05.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_05.wav",
+    "origem": "stone_footstep_5.wav",
+    "autor": "laurenmg95",
+    "url": "https://freesound.org/people/laurenmg95/sounds/386693/",
+    "licenca": "CC BY 4.0",
+    "atribuicao": "stone_footstep_5.wav by laurenmg95 (Freesound 386693), CC BY 4.0",
+    "data": "2026-10-31",
+    "sha256": "d5eaab433d112eff2e7f1afb4011ae7c075dfb12399492caf0d592d7b65f95b8"
+  },
+  "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_06.wav": {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_06.wav",
+    "origem": "stone_footstep_5.wav",
+    "autor": "laurenmg95",
+    "url": "https://freesound.org/people/laurenmg95/sounds/386693/",
+    "licenca": "CC BY 4.0",
+    "atribuicao": "stone_footstep_5.wav by laurenmg95 (Freesound 386693), CC BY 4.0",
+    "data": "2026-10-31",
+    "sha256": "353a7443a95de7007affad9567f58e4f302fc52ce537fe09ae343a4c70060ea1"
+  },
+  "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_01.wav": {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_01.wav",
+    "origem": "422753__kierankeegan__landing_stone_1.wav",
+    "autor": "KieranKeegan",
+    "url": "https://freesound.org/people/kierankeegan/sounds/422753/",
+    "licenca": "CC0",
+    "atribuicao": "Landing_Stone_1.wav by KieranKeegan (Freesound 422753), CC0",
+    "data": "2026-10-31",
+    "sha256": "6e5bdb07a80f4b094f0c962a4b9b6776003834e78bc6f6e4dc2f2988cdd48de6"
+  },
+  "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_02.wav": {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_02.wav",
+    "origem": "422753__kierankeegan__landing_stone_1.wav",
+    "autor": "KieranKeegan",
+    "url": "https://freesound.org/people/kierankeegan/sounds/422753/",
+    "licenca": "CC0",
+    "atribuicao": "Landing_Stone_1.wav by KieranKeegan (Freesound 422753), CC0",
+    "data": "2026-10-31",
+    "sha256": "74747fa03c42d9bf9c8670d40203a1122a0f6c6570499ebad06e419d0512e07d"
+  },
+  "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_03.wav": {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_03.wav",
+    "origem": "422753__kierankeegan__landing_stone_1.wav",
+    "autor": "KieranKeegan",
+    "url": "https://freesound.org/people/kierankeegan/sounds/422753/",
+    "licenca": "CC0",
+    "atribuicao": "Landing_Stone_1.wav by KieranKeegan (Freesound 422753), CC0",
+    "data": "2026-10-31",
+    "sha256": "571926193499e828c755ee0f3ea3741b040aa0c0eaaf7ac23b64ac03c8bb3e33"
+  },
+  "sfx/player/armas/_default/armas_default_swing_01.wav": {
+    "arquivo": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "origem": "arma_default_swing_candidato_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  "sfx/player/armas/_default/armas_default_swing_02.wav": {
+    "arquivo": "sfx/player/armas/_default/armas_default_swing_02.wav",
+    "origem": "arma_default_swing_candidato_02.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "5f899176c84079d85500f76515ac51efd8b1c5d97eab6c686c368f1e8594221e"
+  },
+  "sfx/materiais/osso/soco/osso_soco_hit_01.wav": {
+    "arquivo": "sfx/materiais/osso/soco/osso_soco_hit_01.wav",
+    "origem": "osso_soco_hit_previa_hq_192146.mp3",
+    "autor": "BrassKnucklesFilms",
+    "url": "https://freesound.org/people/BrassKnucklesFilms/sounds/192146/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "bone-crunch-fast.wav — BrassKnucklesFilms. https://freesound.org/people/BrassKnucklesFilms/sounds/192146/ — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "88dfe480989e283fcb6a9cb3193fa5bb38e24a957190c8ff1a66dca1114b3fa1"
+  },
+  "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_01.wav",
+    "origem": "osso_soco_hit_previa_hq_192146.mp3",
+    "autor": "BrassKnucklesFilms",
+    "url": "https://freesound.org/people/BrassKnucklesFilms/sounds/192146/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "bone-crunch-fast.wav — BrassKnucklesFilms. https://freesound.org/people/BrassKnucklesFilms/sounds/192146/ — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "88dfe480989e283fcb6a9cb3193fa5bb38e24a957190c8ff1a66dca1114b3fa1"
+  },
+  "sfx/inimigos/mushroom/ataque/mushroom_ataque_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/ataque/mushroom_ataque_01.wav",
+    "origem": "mushroom_ataque_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "59d0b780efc209466ba745116a2d7b05ccbc492a4b59bd40137ccabac4adf753"
+  },
+  "sfx/inimigos/mushroom/ataque/mushroom_ataque_02.wav": {
+    "arquivo": "sfx/inimigos/mushroom/ataque/mushroom_ataque_02.wav",
+    "origem": "mushroom_ataque_candidato_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "b37dfe6223f6e3969486f69678a64f67cdee842865123b977319b0a4c3117557"
+  },
+  "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_ossos_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_ossos_01.wav",
+    "origem": "boss_morte_ossos_candidato_01.ogg",
+    "autor": "Nerdzmasterz / Pathojen",
+    "url": "https://opengameart.org/content/a-lotta-bones-sound-fx",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "A Lotta Bones Sound FX — Nerdzmasterz / Pathojen. https://opengameart.org/content/a-lotta-bones-sound-fx — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "bf7a1c97f35b272a39f7e7df00b4af6193aea9ae912edb859c3e39d2f6568cab"
+  },
+  "sfx/player/movimento/passos/terra/movimento_passos_terra_step_01.wav": {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_01.wav",
+    "origem": "passos_terra_grass_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-grass.wav by swuing https://freesound.org/people/swuing/sounds/38874/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "5fc2fe1c5edbf0c77a223b3ed3b9c327ca069100b24ff9de1b4230ecfa54c1eb"
+  },
+  "sfx/player/movimento/passos/terra/movimento_passos_terra_step_02.wav": {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_02.wav",
+    "origem": "passos_terra_grass_02.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-grass.wav by swuing https://freesound.org/people/swuing/sounds/38874/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "86f838eed89dde172e53f7c58e219f81475d1a79edeb87faf1ffaaee3e72c041"
+  },
+  "sfx/player/movimento/passos/terra/movimento_passos_terra_step_03.wav": {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_03.wav",
+    "origem": "passos_terra_gravel_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from Pack: Gravel Footsteps by Ali_6868 https://freesound.org/people/Ali_6868/packs/21608/  https://creativecommons.org/publicdomain/zero/1.0/",
+    "data": "2026-11-09",
+    "sha256": "dfa2d050c96969593836c1091bdc9edfe5ff965ee273e1c41782f9b4c540f69e"
+  },
+  "sfx/player/movimento/passos/terra/movimento_passos_terra_step_04.wav": {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_04.wav",
+    "origem": "passos_terra_gravel_02.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from Pack: Gravel Footsteps by Ali_6868 https://freesound.org/people/Ali_6868/packs/21608/  https://creativecommons.org/publicdomain/zero/1.0/",
+    "data": "2026-11-09",
+    "sha256": "4b8637ae15b1aaf035be482fe8e82ceedfcaddb37209173bb383e64f1dcab3be"
+  },
+  "sfx/player/movimento/passos/metal/movimento_passos_metal_step_01.wav": {
+    "arquivo": "sfx/player/movimento/passos/metal/movimento_passos_metal_step_01.wav",
+    "origem": "passos_metal_metal_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from fboots on aluminum ladder 01 by Eelke https://freesound.org/people/Eelke/sounds/462598/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "5c7edf348d7bd6b799fb14be0352e8380852e9cb8e5a3be22b26660ff104c642"
+  },
+  "sfx/player/movimento/passos/metal/movimento_passos_metal_step_02.wav": {
+    "arquivo": "sfx/player/movimento/passos/metal/movimento_passos_metal_step_02.wav",
+    "origem": "passos_metal_metal_02.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from fboots on aluminum ladder 01 by Eelke https://freesound.org/people/Eelke/sounds/462598/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "201720f3083a15743d01ba2c5f8e378c26682f87c943706d8bc1ac113ae584de"
+  },
+  "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav": {
+    "arquivo": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "origem": "passos_default_boots_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/player/movimento/passos/_default/movimento_passos_default_step_02.wav": {
+    "arquivo": "sfx/player/movimento/passos/_default/movimento_passos_default_step_02.wav",
+    "origem": "passos_default_boots_02.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "9abcb076e138e2c20e37cc46a0dfeb878ee72b36521ec6d3ef87bf9ae757be9b"
+  },
+  "sfx/inimigos/skeleton/passos/skeleton_passos_step_01.wav": {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_01.wav",
+    "origem": "skeleton_passos_candidato_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from bone shell by blukotek https://freesound.org/people/blukotek/sounds/249319/  http://creativecommons.org/publicdomain/zero/1.0/",
+    "data": "2026-11-09",
+    "sha256": "827a07a8b59617671be4f423b55df20e5fb9f407a55153ee9263b04301de201c"
+  },
+  "sfx/inimigos/skeleton/passos/skeleton_passos_step_02.wav": {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_02.wav",
+    "origem": "skeleton_passos_candidato_02.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from bone shell by blukotek https://freesound.org/people/blukotek/sounds/249319/  http://creativecommons.org/publicdomain/zero/1.0/",
+    "data": "2026-11-09",
+    "sha256": "03c06f4d66a722f2b648731114becc8f590502f722fbe1cc0a27c6e28b6c4a1c"
+  },
+  "sfx/inimigos/skeleton/passos/skeleton_passos_step_03.wav": {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_03.wav",
+    "origem": "skeleton_passos_candidato_03.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from bone shell by blukotek https://freesound.org/people/blukotek/sounds/249319/  http://creativecommons.org/publicdomain/zero/1.0/",
+    "data": "2026-11-09",
+    "sha256": "82d5e9522b432a43b00f4733cd852b853292b1fe3850cbf9497d49340b53918f"
+  },
+  "sfx/player/movimento/pouso/_default/movimento_pouso_default_land_01.wav": {
+    "arquivo": "sfx/player/movimento/pouso/_default/movimento_pouso_default_land_01.wav",
+    "origem": "pouso_default_candidato_01.wav",
+    "autor": "MentalSanityOff (publicado por qubodup)",
+    "url": "https://opengameart.org/content/jump-landing-sound",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Jump Landing Sound — MentalSanityOff (publicado por qubodup). https://opengameart.org/content/jump-landing-sound — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "66389ef0839a31f59c4d577b70f12724beb6f502becaba12feeaf2bfdd2cf458"
+  },
+  "sfx/materiais/carne/machado_guerra/carne_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/materiais/carne/machado_guerra/carne_machado_guerra_hit_01.wav",
+    "origem": "carne_hit_candidato_01.flac",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "d4da558e1b371241abf09dad60a79587d47ba4f6cd0bce8127244961e9a7765c"
+  },
+  "sfx/inimigos/globin/hit/soco/globin_soco_hit_01.wav": {
+    "arquivo": "sfx/inimigos/globin/hit/soco/globin_soco_hit_01.wav",
+    "origem": "carne_hit_candidato_01.flac",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "d4da558e1b371241abf09dad60a79587d47ba4f6cd0bce8127244961e9a7765c"
+  },
+  "sfx/inimigos/_default/hit/_default/default_hit_01.wav": {
+    "arquivo": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "origem": "carne_hit_candidato_02.flac",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_01.wav",
+    "origem": "osso_crunch_base_01.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_02.wav": {
+    "arquivo": "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_02.wav",
+    "origem": "osso_crunch_base_01.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_01.wav",
+    "origem": "osso_crunch_base_01.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_02.wav": {
+    "arquivo": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_02.wav",
+    "origem": "osso_crunch_base_03.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "dfd3da38b094810bfc5a44d0e98ba132889c77e769b506c0d08f61730ad145d9"
+  },
+  "sfx/inimigos/boss_carrasco/hit/machado_guerra/boss_carrasco_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/machado_guerra/boss_carrasco_machado_guerra_hit_01.wav",
+    "origem": "osso_crunch_base_03.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "dfd3da38b094810bfc5a44d0e98ba132889c77e769b506c0d08f61730ad145d9"
+  },
+  "sfx/materiais/fungo/_default/fungo_default_hit_01.wav": {
+    "arquivo": "sfx/materiais/fungo/_default/fungo_default_hit_01.wav",
+    "origem": "fungo_squish_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  "sfx/inimigos/mushroom/hit/_default/mushroom_default_hit_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/hit/_default/mushroom_default_hit_01.wav",
+    "origem": "fungo_squish_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  "sfx/inimigos/mushroom/hit/espada_longa/mushroom_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/hit/espada_longa/mushroom_espada_longa_hit_01.wav",
+    "origem": "fungo_squish_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  "sfx/materiais/fungo/espada_longa/fungo_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/materiais/fungo/espada_longa/fungo_espada_longa_hit_01.wav",
+    "origem": "fungo_squish_candidato_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "7e07b34cfe7baa081fc52b2cc3252b72c1d14e4d8afc6058c762357a07b24316"
+  },
+  "sfx/inimigos/mushroom/hit/machado_guerra/mushroom_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/hit/machado_guerra/mushroom_machado_guerra_hit_01.wav",
+    "origem": "fungo_squish_candidato_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "7e07b34cfe7baa081fc52b2cc3252b72c1d14e4d8afc6058c762357a07b24316"
+  },
+  "sfx/materiais/fungo/machado_guerra/fungo_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/materiais/fungo/machado_guerra/fungo_machado_guerra_hit_01.wav",
+    "origem": "fungo_squish_candidato_06.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "e29fcb0d572844fb69b32671f31b7d0d14315f1d4234342620caa4f87490e099"
+  },
+  "sfx/materiais/fungo/soco/fungo_soco_hit_01.wav": {
+    "arquivo": "sfx/materiais/fungo/soco/fungo_soco_hit_01.wav",
+    "origem": "fungo_squish_candidato_12.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "64f245094744ca722b8856aa755ea009df2c7ba57b77ac2f882fd5878b80934b"
+  },
+  "sfx/materiais/etereo/_default/etereo_default_hit_01.wav": {
+    "arquivo": "sfx/materiais/etereo/_default/etereo_default_hit_01.wav",
+    "origem": "etereo_shade_base_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  "sfx/materiais/etereo/soco/etereo_soco_hit_01.wav": {
+    "arquivo": "sfx/materiais/etereo/soco/etereo_soco_hit_01.wav",
+    "origem": "etereo_shade_base_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  "sfx/materiais/etereo/espada_longa/etereo_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/materiais/etereo/espada_longa/etereo_espada_longa_hit_01.wav",
+    "origem": "etereo_shade_base_04.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "78f68021be6ded488dfeede508efaf6fd9e6f48641df755fad2421e1f4aea71d"
+  },
+  "sfx/materiais/etereo/machado_guerra/etereo_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/materiais/etereo/machado_guerra/etereo_machado_guerra_hit_01.wav",
+    "origem": "etereo_shade_base_14.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "d6a67991a2fc879b24cf313d1645aa5139dd9e7df3a8710dd2ada99cd5f3517b"
+  },
+  "sfx/inimigos/globin/hit/_default/globin_default_hit_01.wav": {
+    "arquivo": "sfx/inimigos/globin/hit/_default/globin_default_hit_01.wav",
+    "origem": "globin_vocal_hit_candidato_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblins Sound Pack — artisticdude. https://opengameart.org/content/goblins-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "37503a6d141d6c95f795d6e72ec0d8bfde8c56f6f19df64dd848a59bcac85f0d"
+  },
+  "sfx/inimigos/globin/hit/espada_longa/globin_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/inimigos/globin/hit/espada_longa/globin_espada_longa_hit_01.wav",
+    "origem": "globin_vocal_hit_candidato_05.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblins Sound Pack — artisticdude. https://opengameart.org/content/goblins-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "96cd795c9a261212f79ead9738269b3ed9ac701ceda53fab7c7951b78573a080"
+  },
+  "sfx/inimigos/globin/hit/machado_guerra/globin_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/inimigos/globin/hit/machado_guerra/globin_machado_guerra_hit_01.wav",
+    "origem": "globin_vocal_hit_candidato_09.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblins Sound Pack — artisticdude. https://opengameart.org/content/goblins-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "e77210a61a8bfc42bccef6a0d7bdd300f1c23883f3de1dcd1c6b1d84cdc029ff"
+  },
+  "sfx/inimigos/flying_eye/hit/_default/flying_eye_default_hit_01.wav": {
+    "arquivo": "sfx/inimigos/flying_eye/hit/_default/flying_eye_default_hit_01.wav",
+    "origem": "flying_eye_hurt_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 creature SFX — rubberduck. https://opengameart.org/content/80-cc0-creature-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  "sfx/inimigos/flying_eye/hit/espada_longa/flying_eye_espada_longa_hit_01.wav": {
+    "arquivo": "sfx/inimigos/flying_eye/hit/espada_longa/flying_eye_espada_longa_hit_01.wav",
+    "origem": "flying_eye_hurt_base_04.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 creature SFX — rubberduck. https://opengameart.org/content/80-cc0-creature-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "78f68021be6ded488dfeede508efaf6fd9e6f48641df755fad2421e1f4aea71d"
+  },
+  "sfx/inimigos/flying_eye/hit/machado_guerra/flying_eye_machado_guerra_hit_01.wav": {
+    "arquivo": "sfx/inimigos/flying_eye/hit/machado_guerra/flying_eye_machado_guerra_hit_01.wav",
+    "origem": "flying_eye_hurt_base_04.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 creature SFX — rubberduck. https://opengameart.org/content/80-cc0-creature-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "d6a67991a2fc879b24cf313d1645aa5139dd9e7df3a8710dd2ada99cd5f3517b"
+  },
+  "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_02.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_02.wav",
+    "origem": "boss_carrasco_hurt_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "2f69d5162018fd3d67647b954419a7132b5079be4abb5815e45b476374734ada"
+  },
+  "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_vocal_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_vocal_01.wav",
+    "origem": "boss_morte_vocal_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "c8d86fea3854bc91b195a788f3dc60082c87ba4bdb3df0ec1f81629c9dbd63ae"
+  },
+  "sfx/projeteis/boss/disparo/boss_disparo_01.wav": {
+    "arquivo": "sfx/projeteis/boss/disparo/boss_disparo_01.wav",
+    "origem": "boss_disparo_sombrio_base_02.flac",
+    "autor": "qubodup",
+    "url": "https://opengameart.org/content/3-dark-magic-spells",
+    "licenca": "CC0-1.0",
+    "atribuicao": "3 dark magic spells — qubodup. https://opengameart.org/content/3-dark-magic-spells — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "eeaea692763d527acfc289c4b39859c7de9b61275e35c1bb7ccce5d171e1b659"
+  },
+  "sfx/projeteis/boss/disparo/boss_disparo_02.wav": {
+    "arquivo": "sfx/projeteis/boss/disparo/boss_disparo_02.wav",
+    "origem": "boss_disparo_sombrio_base_03.flac",
+    "autor": "qubodup",
+    "url": "https://opengameart.org/content/3-dark-magic-spells",
+    "licenca": "CC0-1.0",
+    "atribuicao": "3 dark magic spells — qubodup. https://opengameart.org/content/3-dark-magic-spells — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "cb3b593bc004ba0003048d32a3757754996b712ca2c72b8464b832d64c8368d2"
+  },
+  "sfx/inimigos/mushroom/passos/mushroom_passos_step_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/passos/mushroom_passos_step_01.wav",
+    "origem": "mushroom_passos_lama_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-mud-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "25 CC0 mud sfx — rubberduck. https://opengameart.org/content/25-cc0-mud-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "925779bf8eb2939cf56591f78946c548ebbc6542895f709185e4a8e3639a47ca"
+  },
+  "sfx/inimigos/mushroom/passos/mushroom_passos_step_02.wav": {
+    "arquivo": "sfx/inimigos/mushroom/passos/mushroom_passos_step_02.wav",
+    "origem": "mushroom_passos_lama_base_02.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/25-cc0-mud-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "25 CC0 mud sfx — rubberduck. https://opengameart.org/content/25-cc0-mud-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "77fa3197b031763658c723433742e19a222470c21de25a78d8619ff4b83dae78"
+  },
+  "sfx/player/movimento/pouso/terra/movimento_pouso_terra_land_01.wav": {
+    "arquivo": "sfx/player/movimento/pouso/terra/movimento_pouso_terra_land_01.wav",
+    "origem": "pouso_cascalho_previa_hq_819656.mp3",
+    "autor": "DeqstersLab",
+    "url": "https://freesound.org/people/DeqstersLab/sounds/819656/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Human jumping down to gravel w/ impact — DeqstersLab. https://freesound.org/people/DeqstersLab/sounds/819656/ — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "67394aef089aca2db64d2ffe692333a5538905f8ac6ca41e8b72bbb8090b6076"
+  },
+  "sfx/player/movimento/pouso/metal/movimento_pouso_metal_land_01.wav": {
+    "arquivo": "sfx/player/movimento/pouso/metal/movimento_pouso_metal_land_01.wav",
+    "origem": "pouso_metal_base_01.ogg",
+    "autor": "yd",
+    "url": "https://opengameart.org/content/platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Platformer Sounds: Terminal, Interaction, Door, Shots, Bang and Footsteps — yd. https://opengameart.org/content/platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "e21de429b480fbd5393d82bf661d8e495bb64b99adbdbf2ea71d4b48c98eab21"
+  },
+  "sfx/projeteis/bomba/disparo/bomba_disparo_01.wav": {
+    "arquivo": "sfx/projeteis/bomba/disparo/bomba_disparo_01.wav",
+    "origem": "bomba_arremesso_candidato_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "3dcdf10ddf2ac0afcbe10972e3eab3b18e8abf93511bd6a1e31080391e4619fe"
+  },
+  "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_01.wav",
+    "origem": "boss_quebra_guarda_metal_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "fbd0b5112b99ead73e6d2a4a072f0638f35f3a82da6eac831ad4b22ea69cebd5"
+  },
+  "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_02.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_02.wav",
+    "origem": "boss_quebra_guarda_metal_base_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "a65f8b218bbc3f2e15cf6837247b51b87919520a48b26fba73bd3eafbda79e6b"
+  },
+  "sfx/projeteis/esporo/disparo/esporo_disparo_01.wav": {
+    "arquivo": "sfx/projeteis/esporo/disparo/esporo_disparo_01.wav",
+    "origem": "esporo_disparo_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 creature SFX — rubberduck. https://opengameart.org/content/80-cc0-creature-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "5246d09818d22d81c141630a0210a2fdc7fd4b35c096a8f85bfd719a53be4e77"
+  },
+  "sfx/inimigos/mushroom/esporo/mushroom_esporo_01.wav": {
+    "arquivo": "sfx/inimigos/mushroom/esporo/mushroom_esporo_01.wav",
+    "origem": "esporo_disparo_candidato_02.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-creature-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 creature SFX — rubberduck. https://opengameart.org/content/80-cc0-creature-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "059980a55a633a8dc405caae075a5a1266356b099d5de86c5cf8fe1ba57b2cb5"
+  },
+  "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_01.wav",
+    "origem": "boss_entrada_candidato_02.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "e9c4f9ed6c6cc02f69ef1a1e86f2027c2844e5e627c847ca3d1a0f3e2a24945e"
+  },
+  "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_02.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_02.wav",
+    "origem": "boss_entrada_candidato_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "1fdda681ff5737d41d648b62de0556c8958f3151618a1c9a4d847042107f7a1d"
+  },
+  "sfx/projeteis/olho/disparo/olho_disparo_01.wav": {
+    "arquivo": "sfx/projeteis/olho/disparo/olho_disparo_01.wav",
+    "origem": "olho_disparo_magia_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "e4970545fb9d99d1d625ee09a6a5b92bdb3143716005a7857572e2bb16fad35a"
+  },
+  "sfx/projeteis/olho/disparo/olho_disparo_02.wav": {
+    "arquivo": "sfx/projeteis/olho/disparo/olho_disparo_02.wav",
+    "origem": "olho_disparo_magia_candidato_02.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "c98be4d67e200880825df5186a8db7b39c108d4138dfa2946ba896da7c964d26"
+  },
+  "sfx/projeteis/olho/impacto/olho_impacto_01.wav": {
+    "arquivo": "sfx/projeteis/olho/impacto/olho_impacto_01.wav",
+    "origem": "olho_impacto_magia_base_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "f0144f3cc0d751e60650e28b2e661138d346f5af752874acb057d747cacd3c4c"
+  },
+  "sfx/projeteis/boss/impacto/boss_impacto_01.wav": {
+    "arquivo": "sfx/projeteis/boss/impacto/boss_impacto_01.wav",
+    "origem": "boss_impacto_magico_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "44f68fa998ee878ba92c360e9dbd9457d0992232e374b78e1effcf2c4707dae9"
+  },
+  "sfx/projeteis/esporo/impacto/esporo_impacto_01.wav": {
+    "arquivo": "sfx/projeteis/esporo/impacto/esporo_impacto_01.wav",
+    "origem": "esporo_impacto_candidato_04.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "6272fd69332ba1532a131f4e209802cd32685e7afc2562c06d6363996d0de872"
+  },
+  "sfx/projeteis/esporo/impacto/esporo_impacto_02.wav": {
+    "arquivo": "sfx/projeteis/esporo/impacto/esporo_impacto_02.wav",
+    "origem": "esporo_impacto_candidato_11.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "40 CC0 water / splash / slime SFX — rubberduck. https://opengameart.org/content/40-cc0-water-splash-slime-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "c7e8ff83ff824cab7456f5c0948bbfb0b0406af7aae1f7cfe80f9829d5eb04a1"
+  },
+  "sfx/projeteis/bomba/voo/bomba_voo_01.wav": {
+    "arquivo": "sfx/projeteis/bomba/voo/bomba_voo_01.wav",
+    "origem": "projeteis_voo_ar_base_01.ogg",
+    "autor": "SketchMan3",
+    "url": "https://opengameart.org/content/wind-whoosh-loop",
+    "licenca": "CC0-1.0",
+    "atribuicao": "wind whoosh loop — SketchMan3; fonte de JaggedStone. https://opengameart.org/content/wind-whoosh-loop — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "632338966702b814a4997a669e346693e2a63cfeaa62302da44383c89dd6dba9"
+  },
+  "sfx/projeteis/esporo/voo/esporo_voo_01.wav": {
+    "arquivo": "sfx/projeteis/esporo/voo/esporo_voo_01.wav",
+    "origem": "projeteis_voo_ar_base_01.ogg",
+    "autor": "SketchMan3",
+    "url": "https://opengameart.org/content/wind-whoosh-loop",
+    "licenca": "CC0-1.0",
+    "atribuicao": "wind whoosh loop — SketchMan3; fonte de JaggedStone. https://opengameart.org/content/wind-whoosh-loop — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "48ab7013d59dde50635a4d0d2025cd38919b2923cef82357aec042f02862575f"
+  },
+  "sfx/projeteis/olho/voo/olho_voo_01.wav": {
+    "arquivo": "sfx/projeteis/olho/voo/olho_voo_01.wav",
+    "origem": "projeteis_voo_ar_base_01.ogg",
+    "autor": "SketchMan3",
+    "url": "https://opengameart.org/content/wind-whoosh-loop",
+    "licenca": "CC0-1.0",
+    "atribuicao": "wind whoosh loop — SketchMan3; fonte de JaggedStone. https://opengameart.org/content/wind-whoosh-loop — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "4c847c98e49f8d7a61927fd0d28fb6b9c0dd034a204ba9ad25010dbf153e6402"
+  },
+  "sfx/projeteis/boss/voo/boss_voo_01.wav": {
+    "arquivo": "sfx/projeteis/boss/voo/boss_voo_01.wav",
+    "origem": "projeteis_voo_ar_base_01.ogg",
+    "autor": "SketchMan3",
+    "url": "https://opengameart.org/content/wind-whoosh-loop",
+    "licenca": "CC0-1.0",
+    "atribuicao": "wind whoosh loop — SketchMan3; fonte de JaggedStone. https://opengameart.org/content/wind-whoosh-loop — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "2995ec22f5c69a4c90796926bee2c6b1371689253491679ab559707c94b2efbd"
+  },
+  "sfx/player/movimento/pulo/movimento_pulo_01.wav": {
+    "arquivo": "sfx/player/movimento/pulo/movimento_pulo_01.wav",
+    "origem": "fatia_003__t0001.56s.wav",
+    "autor": "tinsin",
+    "url": "https://opengameart.org/content/generic-hero-effort-noises",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Generic Hero Effort Noises — tinsin. https://opengameart.org/content/generic-hero-effort-noises — https://creativecommons.org/licenses/by/3.0/. Arquivo original cortado (um unico esforco) e normalizado; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "df553d4573becacba74bcdc50aec9d52bd1068b5dc4c525da66def8f63187e04"
+  },
+  "sfx/mundo/tochas/tochas_crepitar_01.wav": {
+    "arquivo": "sfx/mundo/tochas/tochas_crepitar_01.wav",
+    "origem": "tocha_fogo_crepitar_candidato_01.ogg",
+    "autor": "AntumDeluge",
+    "url": "https://opengameart.org/content/fire-crackling",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Fire Crackling — AntumDeluge. https://opengameart.org/content/fire-crackling — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "3e664bd28c782c0854369b172d5454eee0cb17a5cae35639e9f0ae552a0d6869"
+  },
+  "sfx/mundo/mecanismos/mecanismos_corrente_01.wav": {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_corrente_01.wav",
+    "origem": "mecanismo_corrente_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "00d21b766bc2e535d7b4c6ae899e762e6a35274b36a59eff58c9643e54338133"
+  },
+  "sfx/mundo/mecanismos/mecanismos_corrente_02.wav": {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_corrente_02.wav",
+    "origem": "mecanismo_corrente_candidato_03.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "eff3b30aa1c6de64e7a73eef4708ee07d98a9d3c02ad45ed94ed273e9ca54225"
+  },
+  "sfx/mundo/mecanismos/mecanismos_trava_01.wav": {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "origem": "mecanismo_trava_candidato_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/interacao/eco_profano/eco_profano_coleta_01.wav": {
+    "arquivo": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "origem": "eco_profano_coleta_base_01.ogg",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  "sfx/interacao/eco_profano/eco_profano_espectral_02.wav": {
+    "arquivo": "sfx/interacao/eco_profano/eco_profano_espectral_02.wav",
+    "origem": "eco_profano_espectral_base_02.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "6705c942ec1d2bccfb2f0c18103e41cf64a66494de6a193001ccce3f7e873153"
+  },
+  "ambiencia/arena_boss/arena_boss_sombria_01.wav": {
+    "arquivo": "ambiencia/arena_boss/arena_boss_sombria_01.wav",
+    "origem": "arena_boss_sombria_loop_candidato_01.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/4-atmospheric-ghostly-loops",
+    "licenca": "CC0-1.0",
+    "atribuicao": "4 Atmospheric ghostly loops — Independent.nu (publicado por qubodup). https://opengameart.org/content/4-atmospheric-ghostly-loops — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "fcb9b089eddf087f2dd2d814de353374130ec9a4b9f9a9a090d97c94aa8fde49"
+  },
+  "ambiencia/arena_boss/arena_boss_sombria_02.wav": {
+    "arquivo": "ambiencia/arena_boss/arena_boss_sombria_02.wav",
+    "origem": "arena_boss_sombria_loop_candidato_03.flac",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/4-atmospheric-ghostly-loops",
+    "licenca": "CC0-1.0",
+    "atribuicao": "4 Atmospheric ghostly loops — Independent.nu (publicado por qubodup). https://opengameart.org/content/4-atmospheric-ghostly-loops — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "193cdcd0afb77de5fb120c392bd2c2e2a93e6a7a3e8ed12ed26efdb4b16d00d1"
+  },
+  "ambiencia/sala_descanso/sala_descanso_caverna_01.wav": {
+    "arquivo": "ambiencia/sala_descanso/sala_descanso_caverna_01.wav",
+    "origem": "sala_descanso_caverna_loop_candidato_01.ogg",
+    "autor": "JaggedStone",
+    "url": "https://opengameart.org/content/loopable-dungeon-ambience",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Loopable Dungeon Ambience — JaggedStone. https://opengameart.org/content/loopable-dungeon-ambience — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado.",
+    "data": "2026-11-09",
+    "sha256": "8768a1fb9cce80d2f95ef059cfe06a082e6711118801c7480cfb026dfe1f2974"
+  },
+  "sfx/inimigos/boss_carrasco/rugido/boss_carrasco_rugido_01.wav": {
+    "arquivo": "sfx/inimigos/boss_carrasco/rugido/boss_carrasco_rugido_01.wav",
+    "origem": "497056_4444010-hq.mp3",
+    "autor": "Robson220pl",
+    "url": "https://freesound.org/people/Robson220pl/sounds/497056/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Low Monster Roar by Robson220pl (Freesound), CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/; public HQ preview; cut, mono conversion, fade and peak normalization.",
+    "data": "2026-11-09",
+    "sha256": "6acdb5064abcefa663494611c2617a72420c5e4a8fa42cd541f3a89b1e1a874c"
+  },
+  "sfx/inimigos/globin/morte/globin_morte_01.wav": {
+    "arquivo": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "origem": "249813_3756348-hq.mp3",
+    "autor": "spookymodem",
+    "url": "https://freesound.org/people/spookymodem/sounds/249813/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblin Death.wav by spookymodem (Freesound), CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/; public HQ preview; cut, mono conversion, fade and peak normalization.",
+    "data": "2026-11-09",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  "sfx/player/armas/espada_longa/armas_espada_longa_swing_01.wav": {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_01.wav",
+    "origem": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para player_attack_slash.",
+    "data": "2026-12-11",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  "sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav": {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav",
+    "origem": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para player_attack_ataque.",
+    "data": "2026-12-11",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  "sfx/player/dano/dano_hurt_01.wav": {
+    "arquivo": "sfx/player/dano/dano_hurt_01.wav",
+    "origem": "sfx/inimigos/globin/hit/_default/globin_default_hit_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblins Sound Pack — artisticdude. https://opengameart.org/content/goblins-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para player_hurt.",
+    "data": "2026-12-11",
+    "sha256": "37503a6d141d6c95f795d6e72ec0d8bfde8c56f6f19df64dd848a59bcac85f0d"
+  },
+  "sfx/player/morte/morte_01.wav": {
+    "arquivo": "sfx/player/morte/morte_01.wav",
+    "origem": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "autor": "spookymodem",
+    "url": "https://freesound.org/people/spookymodem/sounds/249813/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblin Death.wav by spookymodem (Freesound), CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/; public HQ preview; cut, mono conversion, fade and peak normalization. Copia de fallback para player_death.",
+    "data": "2026-12-11",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  "sfx/player/movimento/dash/movimento_dash_01.wav": {
+    "arquivo": "sfx/player/movimento/dash/movimento_dash_01.wav",
+    "origem": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para player_dash.",
+    "data": "2026-12-11",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav": {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav",
+    "origem": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/ Copia de fallback para player_step_1.",
+    "data": "2026-12-11",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav": {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav",
+    "origem": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/ Copia de fallback para player_step_2.",
+    "data": "2026-12-11",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_03.wav": {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_03.wav",
+    "origem": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/ Copia de fallback para player_step_3.",
+    "data": "2026-12-11",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/player/movimento/pouso/madeira/movimento_pouso_madeira_land_01.wav": {
+    "arquivo": "sfx/player/movimento/pouso/madeira/movimento_pouso_madeira_land_01.wav",
+    "origem": "sfx/player/movimento/pouso/_default/movimento_pouso_default_land_01.wav",
+    "autor": "MentalSanityOff (publicado por qubodup)",
+    "url": "https://opengameart.org/content/jump-landing-sound",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Jump Landing Sound — MentalSanityOff (publicado por qubodup). https://opengameart.org/content/jump-landing-sound — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para player_land.",
+    "data": "2026-12-11",
+    "sha256": "66389ef0839a31f59c4d577b70f12724beb6f502becaba12feeaf2bfdd2cf458"
+  },
+  "sfx/player/pocao/pocao_abrir_01.wav": {
+    "arquivo": "sfx/player/pocao/pocao_abrir_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para potion_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/player/pocao/pocao_beber_01.wav": {
+    "arquivo": "sfx/player/pocao/pocao_beber_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para potion_drink.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/combate/generico/generico_hit_01.wav": {
+    "arquivo": "sfx/combate/generico/generico_hit_01.wav",
+    "origem": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para hit_1.",
+    "data": "2026-12-11",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  "sfx/combate/generico/generico_hit_02.wav": {
+    "arquivo": "sfx/combate/generico/generico_hit_02.wav",
+    "origem": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para hit_2.",
+    "data": "2026-12-11",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  "sfx/combate/generico/generico_hit_03.wav": {
+    "arquivo": "sfx/combate/generico/generico_hit_03.wav",
+    "origem": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Impact — Iwan 'qubodup' Gabovitch. https://opengameart.org/content/impact — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para hit_3.",
+    "data": "2026-12-11",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  "sfx/combate/generico/generico_block_01.wav": {
+    "arquivo": "sfx/combate/generico/generico_block_01.wav",
+    "origem": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_01.wav",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "licenca": "CC0-1.0",
+    "atribuicao": "5 break, crunch impacts — Independent.nu (publicado por qubodup). https://opengameart.org/content/5-break-crunch-impacts — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para block.",
+    "data": "2026-12-11",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  "sfx/inimigos/_default/ataque/default_ataque_01.wav": {
+    "arquivo": "sfx/inimigos/_default/ataque/default_ataque_01.wav",
+    "origem": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "licenca": "CC0-1.0",
+    "atribuicao": "RPG Sound Pack — artisticdude. https://opengameart.org/content/rpg-sound-pack — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para enemy_attack.",
+    "data": "2026-12-11",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  "sfx/inimigos/_default/morte/default_morte_01.wav": {
+    "arquivo": "sfx/inimigos/_default/morte/default_morte_01.wav",
+    "origem": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "autor": "spookymodem",
+    "url": "https://freesound.org/people/spookymodem/sounds/249813/",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Goblin Death.wav by spookymodem (Freesound), CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/; public HQ preview; cut, mono conversion, fade and peak normalization. Copia de fallback para enemy_death.",
+    "data": "2026-12-11",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  "sfx/projeteis/bomba/impacto/bomba_impacto_01.wav": {
+    "arquivo": "sfx/projeteis/bomba/impacto/bomba_impacto_01.wav",
+    "origem": "sfx/projeteis/boss/impacto/boss_impacto_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para bomb_explosion.",
+    "data": "2026-12-11",
+    "sha256": "44f68fa998ee878ba92c360e9dbd9457d0992232e374b78e1effcf2c4707dae9"
+  },
+  "sfx/mundo/baus/baus_abrir_01.wav": {
+    "arquivo": "sfx/mundo/baus/baus_abrir_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para chest_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/interacao/itens/itens_eco_01.wav": {
+    "arquivo": "sfx/interacao/itens/itens_eco_01.wav",
+    "origem": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para eco_pickup.",
+    "data": "2026-12-11",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  "sfx/interacao/itens/itens_item_01.wav": {
+    "arquivo": "sfx/interacao/itens/itens_item_01.wav",
+    "origem": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para item_pickup.",
+    "data": "2026-12-11",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  "sfx/interacao/equipar/equipar_arma_01.wav": {
+    "arquivo": "sfx/interacao/equipar/equipar_arma_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para equip_weapon.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/interacao/equipar/equipar_armadura_01.wav": {
+    "arquivo": "sfx/interacao/equipar/equipar_armadura_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para equip_armor.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/mundo/fogueira/fogueira_acender_01.wav": {
+    "arquivo": "sfx/mundo/fogueira/fogueira_acender_01.wav",
+    "origem": "sfx/mundo/tochas/tochas_crepitar_01.wav",
+    "autor": "AntumDeluge",
+    "url": "https://opengameart.org/content/fire-crackling",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Fire Crackling — AntumDeluge. https://opengameart.org/content/fire-crackling — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para campfire_light.",
+    "data": "2026-12-11",
+    "sha256": "3e664bd28c782c0854369b172d5454eee0cb17a5cae35639e9f0ae552a0d6869"
+  },
+  "sfx/mundo/fogueira/fogueira_descansar_01.wav": {
+    "arquivo": "sfx/mundo/fogueira/fogueira_descansar_01.wav",
+    "origem": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para campfire_rest.",
+    "data": "2026-12-11",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  "sfx/mundo/portas/portas_abrir_01.wav": {
+    "arquivo": "sfx/mundo/portas/portas_abrir_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para door_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/mundo/portas/portas_fechar_01.wav": {
+    "arquivo": "sfx/mundo/portas/portas_fechar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para door_close.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/interacao/itens/itens_level_up_01.wav": {
+    "arquivo": "sfx/interacao/itens/itens_level_up_01.wav",
+    "origem": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para level_up.",
+    "data": "2026-12-11",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  "sfx/ui/inventario/inventario_abrir_01.wav": {
+    "arquivo": "sfx/ui/inventario/inventario_abrir_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_inventory_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/inventario/inventario_fechar_01.wav": {
+    "arquivo": "sfx/ui/inventario/inventario_fechar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_inventory_close.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/confirmar/confirmar_01.wav": {
+    "arquivo": "sfx/ui/confirmar/confirmar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_confirm.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/erro/erro_01.wav": {
+    "arquivo": "sfx/ui/erro/erro_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_error.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/navegar/navegar_01.wav": {
+    "arquivo": "sfx/ui/navegar/navegar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_move.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/voltar/voltar_01.wav": {
+    "arquivo": "sfx/ui/voltar/voltar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_back.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/pausa/pausa_abrir_01.wav": {
+    "arquivo": "sfx/ui/pausa/pausa_abrir_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_pause_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/pausa/pausa_fechar_01.wav": {
+    "arquivo": "sfx/ui/pausa/pausa_fechar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_pause_close.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "sfx/ui/salvar/salvar_01.wav": {
+    "arquivo": "sfx/ui/salvar/salvar_01.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para ui_save.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  "musica/menu/menu_cc0.ogg": {
+    "arquivo": "musica/menu/menu_cc0.ogg",
+    "origem": "Troubadeck 16 Cloak of Darkness.ogg",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Troubadeck 16 Cloak of Darkness.ogg by Abstraction. CC0 1.0. Sem edicao; nome local alterado.",
+    "data": "2026-12-11",
+    "sha256": "b046d73fe11fbd89fb6f7f26191e98d00a7d58ed8f0bb76a2bc511bf4f929d2e"
+  },
+  "musica/exploracao/exploracao_cc0.ogg": {
+    "arquivo": "musica/exploracao/exploracao_cc0.ogg",
+    "origem": "Troubadeck 20 Long Lonely Road.ogg",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Troubadeck 20 Long Lonely Road.ogg by Abstraction. CC0 1.0. Sem edicao; nome local alterado.",
+    "data": "2026-12-11",
+    "sha256": "cfea33662d3281c5d4c4248f063b4d2bbbf2722cc45300de7da77b3b93d3761c"
+  },
+  "musica/descanso/descanso_cc0.ogg": {
+    "arquivo": "musica/descanso/descanso_cc0.ogg",
+    "origem": "Troubadeck 40 In My Shell.ogg",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Troubadeck 40 In My Shell.ogg by Abstraction. CC0 1.0. Sem edicao; nome local alterado.",
+    "data": "2026-12-11",
+    "sha256": "a1d8fe0ef0a8a9aeea3fe4e394e24651c5cf738aaf05fa96ea513facb23cf1cd"
+  },
+  "musica/boss/boss_cc0.ogg": {
+    "arquivo": "musica/boss/boss_cc0.ogg",
+    "origem": "Troubadeck 38 Lionheart.ogg",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "licenca": "CC0-1.0",
+    "atribuicao": "Troubadeck 38 Lionheart.ogg by Abstraction. CC0 1.0. Sem edicao; nome local alterado.",
+    "data": "2026-12-11",
+    "sha256": "d70850469a5929490823bd1a153bfe4c584c670a4eb285dfcb1119c503d12e88"
+  },
+  "sfx/inimigos/_default/passos/default_passos_step_01.wav": {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_01.wav",
+    "origem": "passos_default_boots_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/inimigos/globin/passos/globin_passos_step_01.wav": {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_01.wav",
+    "origem": "passos_default_boots_01.ogg",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "licenca": "CC-BY-3.0",
+    "atribuicao": "Footsteps on different surfaces — congusbongus e autores por material. https://opengameart.org/content/footsteps-on-different-surfaces — https://creativecommons.org/licenses/by/3.0/. Arquivo original sem edicao de audio; nome local alterado. Creditos da fonte: Derived from footstep-concrete.wav by swuing http://www.freesound.org/people/swuing/sounds/38873/  http://creativecommons.org/licenses/by/3.0/",
+    "data": "2026-11-09",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  "sfx/mundo/portas/portas_abrir_02.wav": {
+    "arquivo": "sfx/mundo/portas/portas_abrir_02.wav",
+    "origem": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "licenca": "CC0-1.0",
+    "atribuicao": "80 CC0 RPG SFX — rubberduck. https://opengameart.org/content/80-cc0-rpg-sfx — https://creativecommons.org/publicdomain/zero/1.0/. Arquivo original sem edicao de audio; nome local alterado. Copia de fallback para door_open.",
+    "data": "2026-12-11",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  }
+}

@@ -83,10 +83,10 @@ class _Reproducao:
 
 
 ESPECIFICACOES = {
-    "player_attack_slash": SomSpec("sfx/player/armas/espada_longa/armas_espada_longa_swing_01.mp3", "player", 0.65, 1, 0),
+    "player_attack_slash": SomSpec("sfx/player/armas/espada_longa/armas_espada_longa_swing_01.wav", "player", 0.65, 1, 0),
     "player_attack_ataque": SomSpec("sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav", "player", 0.65, 1, 0),
     "player_hurt": SomSpec("sfx/player/dano/dano_hurt_01.wav", "player", 1.0, 1, 40),
-    "player_death": SomSpec("sfx/player/morte/morte_01.ogg", "player", 1.0, 1, 0),
+    "player_death": SomSpec("sfx/player/morte/morte_01.wav", "player", 1.0, 1, 0),
     "player_dash": SomSpec("sfx/player/movimento/dash/movimento_dash_01.wav", "player", 1.0, 1, 0),
     "player_step_1": SomSpec("sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav", "player", 1.0, 2, 90),
     "player_step_2": SomSpec("sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav", "player", 1.0, 2, 90),

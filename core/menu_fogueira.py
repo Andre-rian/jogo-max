@@ -1,3 +1,4 @@
+from core.navegacao import posicao_mouse
 import pygame
 
 import math
@@ -364,86 +365,40 @@ class MenuFogueira:
 
 
 
+    def _rects_menu_principal(self):
+        pw, ph = self._layout()
+        y = Screen_height // 2 - ph // 2
+        bw = min(320, pw - 60)
+        bh = max(44, self.fonte_normal.get_height() + 18)
+        bx = Screen_widht // 2 - bw // 2
+        return [(i, pygame.Rect(bx, y + 124 + i * (bh + 12), bw, bh))
+                for i in range(len(self.opcoes)) if y + 124 + i * (bh + 12) + bh <= y + ph - 20]
+
     def atualizar(self, eventos):
-
         if not self.aberto:
-
             return
-
         self._garantir_escala()
-
-
-
-        pos_mouse = pygame.mouse.get_pos()
-
-
-
-        # hover por movimento do mouse (1x por mudanca de selecao)
-
-        if any(e.type == pygame.MOUSEMOTION for e in eventos):
-
-            if self.estado == self.MENU_PRINCIPAL:
-
-                pw, ph = self._layout()
-
-                x = Screen_widht // 2 - pw // 2
-
-                y = Screen_height // 2 - ph // 2
-
-                bw = min(300, pw - 60)
-
-                bh = max(40, self.fonte_normal.get_height() + 16)
-
-                bx = Screen_widht // 2 - bw // 2
-
-                y_base = y + 120
-
-                for i in range(len(self.opcoes)):
-
-                    oy = y_base + i * (bh + 10)
-
-                    rect = pygame.Rect(bx, oy, bw, bh)
-
-                    if rect.collidepoint(pos_mouse) and i != self.opcao_selecionada:
-
-                        self.opcao_selecionada = i
-
-                        audio.play_sfx("ui_move")
-
-                        break
-
-            elif self.estado == self.LEVEL_UP:
-                for i, r in self._rects_levelup_atributos():
-                    if r.collidepoint(pos_mouse) and i != self.atributo_selecionado:
-                        self.atributo_selecionado = i
-                        audio.play_sfx("ui_move")
-                        break
-
         for evento in eventos:
-
-            if evento.type == pygame.KEYDOWN:
-
+            if evento.type == pygame.MOUSEMOTION:
+                rects = (self._rects_menu_principal() if self.estado == self.MENU_PRINCIPAL
+                         else self._rects_levelup_atributos())
+                atributo = "opcao_selecionada" if self.estado == self.MENU_PRINCIPAL else "atributo_selecionado"
+                for i, rect in rects:
+                    if rect.collidepoint(posicao_mouse([evento])):
+                        if i != getattr(self, atributo):
+                            setattr(self, atributo, i)
+                            audio.play_sfx("ui_move")
+                        break
+            elif evento.type == pygame.KEYDOWN:
                 if self.estado == self.MENU_PRINCIPAL:
-
                     self._input_menu(evento)
-
                 elif self.estado == self.LEVEL_UP:
-
                     self._input_level_up(evento)
-
-
-
             elif evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
-
                 if self.estado == self.MENU_PRINCIPAL:
-
-                    self._clique_menu(pos_mouse)
-
+                    self._clique_menu(posicao_mouse([evento]))
                 elif self.estado == self.LEVEL_UP:
-
-                    self._clique_level_up(pos_mouse)
-
-
+                    self._clique_level_up(posicao_mouse([evento]))
 
     def _input_menu(self, evento):
 
@@ -610,34 +565,11 @@ class MenuFogueira:
 
 
     def _clique_menu(self, pos_mouse):
-
-        pw, ph = self._layout()
-
-        x = Screen_widht // 2 - pw // 2
-
-        y = Screen_height // 2 - ph // 2
-
-        bw = min(300, pw - 60)
-
-        bh = max(40, self.fonte_normal.get_height() + 16)
-
-        bx = Screen_widht // 2 - bw // 2
-
-        y_base = y + 120
-
-        for i, _ in enumerate(self.opcoes):
-
-            oy = y_base + i * (bh + 10)
-
-            rect = pygame.Rect(bx, oy, bw, bh)
-
+        for i, rect in self._rects_menu_principal():
             if rect.collidepoint(pos_mouse):
-
                 self.opcao_selecionada = i
-
                 self._confirmar_opcao()
-
-
+                return
 
     def _clique_level_up(self, pos_mouse):
         for i, menos, mais in self._rects_levelup_botoes():
@@ -703,15 +635,9 @@ class MenuFogueira:
         self.tela.blit(sub, (Screen_widht // 2 - sub.get_width() // 2, y + 56))
         desenhar_linha_ornamental(self.tela, Screen_widht // 2, y + 82, min(220, pw - 80), Roxo_espectral)
         desenhar_eco_profano(self.tela, Screen_widht // 2, y + 82, 6, self._frame, alpha_real=True, intensidade_halo=0.0, raio_halo=0)
-        bw = min(320, pw - 60)
-        bh = max(44, self.fonte_normal.get_height() + 18)
-        bx = Screen_widht // 2 - bw // 2
-        y_base = y + 124
-        for i, opcao in enumerate(self.opcoes):
-            oy = y_base + i * (bh + 12)
-            if oy + bh > y + ph - 20: break
+        for i, rect in self._rects_menu_principal():
+            opcao = self.opcoes[i]
             selecionada = i == self.opcao_selecionada
-            rect = pygame.Rect(bx, oy, bw, bh)
             desenhar_botao(self.tela, rect, opcao, selecionada, self._frame, fonte_btn=self.fonte_normal, brilho=False)
 
 

@@ -9,6 +9,14 @@ from core.menu_fogueira import MenuFogueira, custo_nivel
 from save_manager import Savemaneger
 from scripts.validar_dano_ecofoco import jogador
 from world.niveis import SALAS_BETA
+from ui.estilo import definir_escala_texto
+
+
+@pytest.fixture(autouse=True, params=(1.0, 1.25, 1.5))
+def escala_texto(request):
+    definir_escala_texto(request.param)
+    yield
+    definir_escala_texto(1.0)
 
 
 @pytest.fixture
@@ -41,14 +49,19 @@ def _tecla(cena, key):
 
 def _mouse(cena, tipo, pos):
     with patch("pygame.key.get_pressed", return_value=defaultdict(bool)), \
-            patch("pygame.mouse.get_pos", return_value=pos):
+            patch("pygame.mouse.get_pos", return_value=(-500, -500)):
         evento = pygame.event.Event(tipo, pos=pos, button=1)
         cena.atualizar([evento])
 
 
 def _entrar_level_up(cena):
-    _tecla(cena, pygame.K_DOWN)
-    _tecla(cena, pygame.K_RETURN)
+    botoes = []
+    with patch("core.menu_fogueira.desenhar_botao", side_effect=lambda tela, rect, texto, *a, **kw: botoes.append((rect.copy(), texto))):
+        cena.menu_fogueira.desenhar()
+    rect = next(r for r, texto in botoes if texto == cena.menu_fogueira.opcoes[1])
+    _mouse(cena, pygame.MOUSEMOTION, rect.center)
+    assert cena.menu_fogueira.opcao_selecionada == 1
+    _mouse(cena, pygame.MOUSEBUTTONDOWN, rect.center)
     assert cena.menu_fogueira.estado == MenuFogueira.LEVEL_UP
 
 

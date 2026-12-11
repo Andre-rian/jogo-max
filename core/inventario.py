@@ -5,7 +5,7 @@ log = logging.getLogger("inventario")
 from settings import Screen_widht, Screen_height
 from core.audio import audio
 from entities.objetos.item import get_item
-from core.navegacao import hover_index, mouse_mouveu
+from core.navegacao import posicao_mouse, hover_index, mouse_mouveu
 from ui.icones import desenhar_icone_item
 from ui.sprites_itens import precarregar as precarregar_sprites_itens
 from ui.prompts_teclas import desenhar_prompts
@@ -216,7 +216,7 @@ class Inventario:
         px, py = self.painel_x, self.painel_y
         pw, ph = self.painel_w, self.painel_h
         pad_conteudo = self._pad_conteudo()
-        pos_mouse = pygame.mouse.get_pos()
+        pos_mouse = posicao_mouse(eventos)
 
         #hover na abas
         aba_w = pw // len(self.abas)
@@ -373,6 +373,7 @@ class Inventario:
                             self.opcao_contexto_selecionada = 0
 
             elif evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
+                pos_mouse = posicao_mouse([evento])
                 #clique nas abas
                 for i in range(len(self.abas)):
                     aba_x = px + i * aba_w

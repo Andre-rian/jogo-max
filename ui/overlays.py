@@ -31,6 +31,20 @@ def desenhar_tela_morte(tela, progresso):
                                   escurecer(Vermelho_ritual, 0.3))
 
 
+def layout_pausa(opcoes, fonte_opcao=None):
+    """Geometria única para desenho, hover e clique, incluindo escala de texto."""
+    fonte_opcao = fonte_opcao or Fonte_texto(28)
+    largura = min(Screen_widht - 120, 560)
+    altura = max(44, fonte_opcao.get_height() + 18)
+    passo = max(altura + 8, int(altura * 1.16))
+    ph = min(Screen_height - 120, 170 + len(opcoes) * passo)
+    painel = pygame.Rect(Screen_widht // 2 - largura // 2, Screen_height // 2 - ph // 2, largura, ph)
+    y_base = painel.top + 18 + Fonte_titulo(54, negrito=True).get_height() + 10 + 34
+    bw = min(painel.width - 80, 360)
+    return painel, [(i, pygame.Rect(painel.centerx - bw // 2, y_base + i * passo, bw, altura))
+                    for i in range(len(opcoes))]
+
+
 def desenhar_tela_pausa(tela, frame, opcoes, opcao_selecionada, fonte_opcao=None):
     # fundo escurecido com vinheta + leve brilho central
     desenhar_overlay(tela, 185)
@@ -40,13 +54,7 @@ def desenhar_tela_pausa(tela, frame, opcoes, opcao_selecionada, fonte_opcao=None
     fonte_titulo = Fonte_titulo(54, negrito=True)
 
     # Painel central sutil para leitura
-    largura_painel = min(Screen_widht - 120, 560)
-    altura_opcao = max(44, fonte_opcao.get_height() + 18)
-    espacamento = max(altura_opcao + 8, int(altura_opcao * 1.16))
-    altura_painel = min(Screen_height - 120, 170 + len(opcoes) * espacamento)
-    painel = pygame.Rect(Screen_widht // 2 - largura_painel // 2,
-                         Screen_height // 2 - altura_painel // 2,
-                         largura_painel, altura_painel)
+    painel, botoes = layout_pausa(opcoes, fonte_opcao)
 
     # sem halo grande; apenas realce de borda/painel no desenho abaixo
 
@@ -63,13 +71,8 @@ def desenhar_tela_pausa(tela, frame, opcoes, opcao_selecionada, fonte_opcao=None
     desenhar_eco_profano(tela, painel.centerx, y_linha, 6, frame,
                          alpha_real=True, intensidade_halo=0.0, raio_halo=0)
 
-    y_base = y_linha + 34
-    for i, opcao in enumerate(opcoes):
+    for i, rect_opcao in botoes:
+        opcao = opcoes[i]
         selecionado = i == opcao_selecionada
-        bw = min(painel.width - 80, 360)
-        bh = altura_opcao
-        bx = painel.centerx - bw // 2
-        by = y_base + i * espacamento
-        rect_opcao = pygame.Rect(bx, by, bw, bh)
         desenhar_botao(tela, rect_opcao, opcao, selecionado,
                        frame, fonte_btn=fonte_opcao, brilho=False)

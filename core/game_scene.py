@@ -9,7 +9,7 @@ from settings import *
 
 from core.inventario import Inventario
 
-from core.navegacao import hover_index
+from core.navegacao import posicao_mouse, hover_index
 
 from world.tile_map import TileMap
 from world.rooms import Salas
@@ -44,7 +44,7 @@ from entities.monsters.skeleton_boss import EsqueletoBoss
 
 from ui.hud import Hud
 from ui.particulas import ParticulaEco
-from ui.overlays import desenhar_tela_morte, desenhar_tela_pausa
+from ui.overlays import desenhar_tela_morte, desenhar_tela_pausa, layout_pausa
 from ui.estilo import Fonte_texto
 from ui.prompts_teclas import PromptTeclaMundo
 from core.interacoes import GerenciadorInteracoes
@@ -1129,16 +1129,8 @@ class Gamescene:
 
     def _atualizar_pausa(self, eventos):
 
-        pos_mouse = pygame.mouse.get_pos()
-        fonte_opcao = Fonte_texto(28)
-
-        itens_com_rect = []
-        for i, opcao in enumerate(self.opcoes_pause):
-            texto = fonte_opcao.render(opcao, True, (255, 255, 255))
-            x = Screen_widht // 2 - texto.get_width() // 2
-            y = 320 + i * 50
-            rect_opcao = pygame.Rect(x - 10, y - 5, texto.get_width() + 20, texto.get_height() + 10)
-            itens_com_rect.append((i, rect_opcao))
+        pos_mouse = posicao_mouse(eventos)
+        _, itens_com_rect = layout_pausa(self.opcoes_pause)
 
         indice_houver = hover_index(eventos, pos_mouse, itens_com_rect)
         if indice_houver is not None and indice_houver != self.opcao_pausa_selecionada:
@@ -1164,6 +1156,7 @@ class Gamescene:
                     self._ativar_opcao_pausa()
 
             elif evento.type == pygame.MOUSEBUTTONDOWN and evento.button == 1:
+                pos_mouse = posicao_mouse([evento])
                 for indice, rect_opcao in itens_com_rect:
                     if rect_opcao.collidepoint(pos_mouse):
                         self.opcao_pausa_selecionada = indice

@@ -2,7 +2,7 @@
   "repositorio": "Andre-rian/jogo-max",
   "branch_inicial": "the_last_dance",
   "head_inicial": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
-  "estado": "validado localmente; publicacao pendente de licencas",
+  "estado": "v1.0.1 validada; publicacao em andamento",
   "commits_criados": [
     {
       "sha": "a97f098a122ab6dae4eb2102bdab8d50add9a55d",
@@ -13,8 +13,10 @@
   "push_realizado": false,
   "sha_remoto_verificado": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
   "release_url": null,
-  "zip": "ProfaneEcho_Beta_Final_v1.0_Windows.zip",
+  "zip": "ProfaneEcho_Beta_Final_v1.0.1_Windows.zip",
   "branch_atual": "main",
   "commit_deste_registro": "Identificavel por git log -1 --format=%H -- docs/beta/one_more_try/PUBLICACAO.json",
-  "sha_publicado_desta_entrega": null
+  "sha_publicado_desta_entrega": null,
+  "licencas": "resolvidas em 2026-12-11",
+  "sha256": "317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7"
 }

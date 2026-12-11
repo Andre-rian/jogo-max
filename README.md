@@ -1,6 +1,6 @@
 # Profane Echo — The Last Dance
 
-**Beta final v1.0 para avaliação escolar em 11/12/2026**, preparada a partir da RC1 local em 10/12/2026. Jogo 2D de ação e exploração em fantasia sombria, com quatro fases principais, duas áreas opcionais, evolução de atributos, três relíquias colecionáveis e encerramento após a batalha final.
+**Beta final v1.0.1**, preparada em **11/12/2026** para avaliação escolar em **12/12/2026**. Jogo 2D de ação e exploração em fantasia sombria, com quatro fases principais, duas áreas opcionais, evolução de atributos, três relíquias colecionáveis e encerramento após a batalha final.
 
 ## Sinopse
 
@@ -8,12 +8,12 @@ Partindo do Bloco das Celas Esquecidas, explore o calabouço de um castelo, recu
 
 ## Instalar e jogar no Windows
 
-Pacote: **`ProfaneEcho_Beta_Final_v1.0_Windows.zip`**.
+Pacote: **`ProfaneEcho_Beta_Final_v1.0.1_Windows.zip`**.
 
-O ZIP foi construído e auditado localmente. **A GitHub Release ainda não foi publicada**: faltam as confirmações de licença descritas no [relatório final](docs/RELATORIO_ENTREGA_FINAL.md). Quando liberada, a distribuição ficará na [página de Releases](https://github.com/Andre-rian/jogo-max/releases). O ZIP local fica em `%USERPROFILE%\Documents\ProfaneEcho\releases`.
+O ZIP foi construído e auditado: **55.790.275 bytes**, SHA-256 `317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7`. Distribuição na [página de Releases](https://github.com/Andre-rian/jogo-max/releases). O ZIP local fica em `%USERPROFILE%\Documents\ProfaneEcho\releases`.
 
 1. Extraia o ZIP inteiro em uma pasta gravável, como Documentos.
-2. Abra `ProfaneEcho_Beta_Final_v1.0_Windows\ProfaneEcho\ProfaneEcho.exe`.
+2. Abra `ProfaneEcho_Beta_Final_v1.0.1_Windows\ProfaneEcho\ProfaneEcho.exe`.
 3. Selecione **Jogar** e um slot vazio, identificado como **Novo Jogo**.
 
 Não é necessário instalar Python. Mantenha `ProfaneEcho.exe` junto da pasta `_internal`. O pacote inclui dependências, sprites, mapas, áudio, fonte de fallback, `LEIA-ME.txt`, créditos e licenças. Se o Windows bloquear o arquivo, registre a mensagem e encaminhe ao responsável pelo computador, sem desativar as proteções.
@@ -98,9 +98,9 @@ git diff --check
 
 Use diretórios novos para preservar as evidências anteriores. Os percursos empregam teclado simulado, física, IA e combate reais e bancos SQLite temporários. A campanha automatizada não equivale a uma partida manual completa no EXE.
 
-A suíte passou com **462 testes**: os 444 anteriores e 18 novos, sem perdas. Os quatro mapas da campanha passaram na validação. Detalhes e localizações das relíquias: [relatório do easter egg](docs/RELATORIO_EASTER_EGG_ONE_MORE_TRY.md).
+A suíte passou com **504 testes**, incluindo mouse e evolução nas escalas 100%, 125% e 150%. Os quatro mapas da campanha passaram na validação. Detalhes e localizações das relíquias: [relatório do easter egg](docs/RELATORIO_EASTER_EGG_ONE_MORE_TRY.md).
 
-Na cópia isolada do conteúdo selecionado para Git, foram **461 aprovados e 1 pulado**: o teste da moldura do pack restrito opcional lygame. Os 462 testes continuam coletados; a campanha completa com as relíquias também passou nessa cópia.
+Na cópia isolada selecionada para Git, **503 testes passaram e 1 foi pulado**: o teste de composição da moldura opcional lygame, cujo pack restrito não está instalado. A interface dispõe de fallback. A campanha com as três relíquias também passou nessa cópia. Detalhes no [relatório final](docs/RELATORIO_ENTREGA_FINAL.md).
 
 Com PyInstaller instalado:
 
@@ -108,9 +108,9 @@ Com PyInstaller instalado:
 python scripts/empacotar_windows.py
 ```
 
-O script cria `releases/ProfaneEcho_Beta_Final_v1.0_Windows` e o ZIP correspondente. Recusa destinos existentes; para outro build, use `--destino CAMINHO_NOVO`. `scripts/artefatos.py` centraliza as saídas em `Documents/ProfaneEcho`: `releases/`, `backups/`, `revisoes/` e `temporarios/`. A opção `--artefatos` tem precedência sobre `PROFANE_ECHO_ARTEFATOS` e sobre o caminho padrão. O repositório continua em `Documents/GitHub/jogo-max`.
+O script cria `releases/ProfaneEcho_Beta_Final_v1.0.1_Windows` e o ZIP correspondente. Recusa destinos existentes; para outro build, use `--destino CAMINHO_NOVO`. `scripts/artefatos.py` centraliza as saídas em `Documents/ProfaneEcho`: `releases/`, `backups/`, `revisoes/` e `temporarios/`. A opção `--artefatos` tem precedência sobre `PROFANE_ECHO_ARTEFATOS` e sobre o caminho padrão. O repositório continua em `Documents/GitHub/jogo-max`.
 
-Os packs originais de arte e áudio não entram no ZIP. Apenas os recursos de execução e os créditos são copiados; a seleção fica em `scripts/recursos_distribuicao.py`. A interface pelo código-fonte usa a moldura de fallback quando o pack opcional lygame não está instalado. As três imagens originais de PeLezin permanecem guardadas localmente, fora do Git, até a confirmação de sua licença.
+Os packs originais de arte e áudio não entram no ZIP. Apenas os recursos de execução e os créditos são copiados; a seleção fica em `scripts/recursos_distribuicao.py`. A interface pelo código-fonte usa a moldura de fallback quando o pack opcional lygame não está instalado. As três imagens originais de PeLezin permanecem guardadas localmente; os ícones derivados têm autorização dos autores, confirmada pelo responsável em 11/12/2026.
 
 `auditar_pacote_rc1.py` aceita `--zip`, `--extrair` e `--saida` para auditar a release final em uma extração nova. `validar_recursos_distribuicao.py` percorre a campanha com os recursos extraídos; `validar_persistencia_rc1.py` testa o EXE com saves artificiais em extração descartável identificada. Consulte os comandos e resultados no relatório de entrega antes de repetir esses testes.
 
@@ -118,6 +118,6 @@ Os TMX atuais são a fonte dos mapas. Não execute `gerar_mapas_beta.py` sobre a
 
 ## Créditos
 
-Arte, áudio e fontes estão atribuídos em [CREDITOS.md](docs/CREDITOS.md), no [inventário de arte](assets/sprites/_entrada/CREDITOS_E_LICENCAS.md), na [auditoria de áudio](docs/audio/AUDITORIA_LICENCAS.csv) e nos [créditos dos sons](assets/sons/_entrada/CREDITOS_E_LICENCAS.md). A licença do código não substitui as licenças dos assets. Os registros de áudio ainda contêm 42 arquivos `SEM_REGISTRO` e 116 com licença genérica; a publicação depende de resolver esses registros e confirmar a autorização das artes de One More Try.
+Arte, áudio e fontes estão atribuídos em [CREDITOS.md](docs/CREDITOS.md), no [inventário de arte](assets/sprites/_entrada/CREDITOS_E_LICENCAS.md) e nas [licenças dos áudios distribuídos](assets/sons/_config/LICENCAS.csv). A licença do código não substitui as licenças dos assets. Os 158 áudios sem licença comprovada foram arquivados fora da distribuição. O conjunto final contém 90 arquivos mantidos, 40 substituições de efeitos e quatro faixas CC0; a música continua nos quatro contextos do jogo. Consulte o [registro das substituições](docs/audio/DISTRIBUICAO_FINAL_20261211.json) e a [autorização de One More Try](docs/AUTORIZACAO_ONE_MORE_TRY.md).
 
 A distribuição inclui a licença do projeto e os textos de licença do Python, pygame-ce e dependências. A tipografia usa fontes disponíveis no sistema e `pygame/freesansbold.ttf` como fallback empacotado.

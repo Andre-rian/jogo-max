@@ -25,7 +25,7 @@ def main():
     parser.add_argument("--artefatos", type=Path)
     parser.add_argument("--destino", type=Path)
     args = parser.parse_args()
-    destino = (args.destino or pasta_artefatos("releases", args.artefatos) / "ProfaneEcho_Beta_Final_v1.0_Windows").resolve()
+    destino = (args.destino or pasta_artefatos("releases", args.artefatos) / "ProfaneEcho_Beta_Final_v1.0.1_Windows").resolve()
     # A versão pode conter pontos (v1.0); acrescentar a extensão sem truncar o nome.
     pacote = destino.parent / (destino.name + ".zip")
     if destino.exists() or pacote.exists() or destino.is_relative_to(RAIZ):
@@ -66,6 +66,9 @@ def main():
     creditos = creditos.replace("../assets/sprites/", "ProfaneEcho/_internal/assets/sprites/")
     creditos = creditos.replace("audio/AUDITORIA_LICENCAS.csv", "creditos/AUDITORIA_LICENCAS.csv")
     creditos = creditos.replace("../assets/sons/_entrada/CREDITOS_E_LICENCAS.md", "creditos/CREDITOS_SONS.md")
+    creditos = creditos.replace("../assets/sons/_config/", "ProfaneEcho/_internal/assets/sons/_config/")
+    creditos = creditos.replace("(AUTORIZACAO_ONE_MORE_TRY.md)", "(creditos/AUTORIZACAO_ONE_MORE_TRY.md)")
+    creditos = creditos.replace("(audio/DISTRIBUICAO_FINAL_20261211.json)", "(creditos/DISTRIBUICAO_FINAL_20261211.json)")
     (destino / "CREDITOS.md").write_text(creditos, encoding="utf-8")
     (destino / "creditos").mkdir()
     shutil.copy2(RAIZ / "LICENSE", destino / "LICENSE")
@@ -73,9 +76,11 @@ def main():
     shutil.copytree(RAIZ / "docs/distribuicao/pygame-ce-2.5.7", destino / "creditos/pygame-ce-2.5.7")
     shutil.copy2(RAIZ / "docs/audio/AUDITORIA_LICENCAS.csv", destino / "creditos/AUDITORIA_LICENCAS.csv")
     shutil.copy2(RAIZ / "assets/sons/_entrada/CREDITOS_E_LICENCAS.md", destino / "creditos/CREDITOS_SONS.md")
+    shutil.copy2(RAIZ / "docs/AUTORIZACAO_ONE_MORE_TRY.md", destino / "creditos/AUTORIZACAO_ONE_MORE_TRY.md")
+    shutil.copy2(RAIZ / "docs/audio/DISTRIBUICAO_FINAL_20261211.json", destino / "creditos/DISTRIBUICAO_FINAL_20261211.json")
     (destino / "LEIA-ME.txt").write_text(
-        "Profane Echo — The Last Dance / Beta Final v1.0\n"
-        "Entrega escolar — 11/12/2026; preparada em 10/12/2026.\n\n"
+        "Profane Echo — The Last Dance / Beta Final v1.0.1\n"
+        "Preparada em 11/12/2026; avaliação escolar em 12/12/2026.\n\n"
         "Explore celas e corredores de um calabouço, obtenha a Espada Longa,\n"
         "enfrente inimigos, evolua no Ecofoco e derrote o chefe da beta.\n\n"
         "INSTALAÇÃO E EXECUÇÃO\n"
@@ -111,8 +116,8 @@ def main():
         "Consulte CREDITOS.md, LICENSE e creditos/ para atribuições e licenças.\n"
         "A beta estável e a RC1 auditada permanecem guardadas separadamente.\n",
         encoding="utf-8")
-    manifesto = {"estado": "beta final para entrega escolar", "data": "2026-12-10",
-                 "versao": "Profane Echo - The Last Dance / Beta Final v1.0", "python": sys.version,
+    manifesto = {"estado": "beta final para entrega escolar", "data": "2026-12-11",
+                 "versao": "Profane Echo - The Last Dance / Beta Final v1.0.1", "python": sys.version,
                  "dependencias": {n: importlib.metadata.version(n) for n in ("pygame-ce", "numpy", "pyinstaller")},
                  "renomeados_no_staging": renomeados,
                  "politica_assets": VERSAO_POLITICA,

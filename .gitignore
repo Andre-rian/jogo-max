@@ -82,6 +82,7 @@ assets/sons/_entrada/**/*.mp3
 assets/sons/_entrada/**/*.flac
 assets/sons/_entrada/**/*.aiff
 assets/sons/_entrada/**/*.aif
+assets/sons/_entrada/**/*.png
 
 # Arquivos de trabalho e evidências que contêm caminhos/dados da máquina local
 /_audio_*.json
@@ -98,6 +99,7 @@ docs/beta/easter_egg_20261210/
 docs/beta/entrega_final_20261210/
 docs/beta/organizacao_20261206/
 docs/beta/rc1_validacao_20261205/
+docs/beta/correcoes_finais_20261211/
 docs/beta/expansao/*
 !docs/beta/expansao/antes/
 docs/beta/expansao/antes/*

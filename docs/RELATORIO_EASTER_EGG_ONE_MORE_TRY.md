@@ -62,23 +62,8 @@ A cópia isolada da árvore selecionada para Git também passou: 461 aprovados e
 1 pulado por ausência do pack restrito opcional lygame; os 462 testes foram
 coletados. O percurso das três relíquias terminou normalmente nessa cópia.
 
-## Build e publicação
+## Atualização final em 11/12/2026
 
-ZIP: `%USERPROFILE%\Documents\ProfaneEcho\releases\ProfaneEcho_Beta_Final_v1.0_Windows.zip`.
-SHA-256: `bb7ea968c756094db4044a0f0f751d985fe90a93ae71ed648fe8b49c7cfa3003`.
-Build e CRC aprovados: 731 arquivos, 577 assets, 75 módulos conferidos.
-Os PNGs e `itens.json` coincidem com o fonte. O percurso com recursos extraídos
-também terminou com as três relíquias e o chefe derrotado.
+A autorização dos autores foi confirmada expressamente pelo responsável. Os três ícones foram mantidos e creditados; os originais permanecem locais. Consulte [AUTORIZACAO_ONE_MORE_TRY.md](AUTORIZACAO_ONE_MORE_TRY.md).
 
-O **Controle de Aplicativo bloqueou a abertura do novo EXE (WinError 4551)**.
-Ícones e persistência dentro desse binário não puderam ser comprovados.
-Não houve alteração de política; os testes aprovados são de fonte e recursos.
-
-A autorização de publicação de PeLezin e as pendências de áudio continuam
-aguardando confirmação, conforme o [relatório final](RELATORIO_ENTREGA_FINAL.md).
-O ZIP permanece local; não há Release publicada desta versão. Commits, branch
-e SHA remoto: [PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).
-
-Commit de implementa??o na `main` local: `a97f098a122ab6dae4eb2102bdab8d50add9a55d`.
-O registro documental posterior ? identificado em `PUBLICACAO.json`; nenhum
-SHA desta entrega foi publicado no remoto.
+A validação acima registra a implementação original de 10/12. A v1.0.1 inclui as correções do mouse, os testes de evolução nas três escalas e a curadoria de áudio. O pacote anterior não deve ser usado para esta distribuição. Resultados atuais, hash do novo ZIP e estado da execução Windows estão em [RELATORIO_ENTREGA_FINAL.md](RELATORIO_ENTREGA_FINAL.md); os dados da publicação estão em [PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).

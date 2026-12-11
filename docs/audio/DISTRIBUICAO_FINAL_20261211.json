@@ -1,0 +1,1923 @@
+[
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "019f7f464b9311b64ad44fd05a9288ad631b2bb83d9ed1d792e39cab85b01adb"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "aed5cb88714e2f88d273c897f64338909b37b24537ebbdf9f1dee63269c5666a"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "0e7d8ffcc09814ed97046470e3cb7b5b2a16d13264937a6522ca85543a1d25d1"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "2bb85716d9f60b8d0cd371ee596231dbe09dc818b3bb34b70e7ba91f9bf54c81"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "4fbda5a22beb8277e1d75ad4e83a6f0f3bee64fc8fa9069375df79d552a6fb19"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_06.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "e9a059b665d4144f8257e847d985c6851a8b6f2ed9cd8bee1a74beb2444f1aca"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_07.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "516488ae44910dacbef6ccd4d1f164ff8205c6ec060492cb3661cc1b37e1361c"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_08.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "0473e2dd818d6c2bb360c9d05d5da01a47fbac1aaae80b33b1df92e5b5e75b19"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_09.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b272476506ff753bad50db805bda867ff974b1d9f078bee1073d140880aa5f05"
+  },
+  {
+    "arquivo": "sfx/ui/erro/erro_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "8c3075ef040ce50bb81dfeff4d140db19ebe05414d2938d8baac724dbc64fbdc"
+  },
+  {
+    "arquivo": "sfx/ui/erro/erro_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ce9b7a52cff56657a4d44508d0a6a288945fd0b193d9446ef7922aebf81844bf"
+  },
+  {
+    "arquivo": "sfx/ui/erro/erro_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "bc43c29e2c846f172ea3823c27f677bc1a0e9cf8c614427c594d51e0912428bb"
+  },
+  {
+    "arquivo": "sfx/ui/erro/erro_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "62142b2f49609be7f603f70d1b5c828e2a3263d8078088045a54c27a6d299e7e"
+  },
+  {
+    "arquivo": "sfx/ui/inicio/inicio_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "cb0b6c8ea33ad18aa982822c961df0f09faada199c0b630e7466b48e11adb475"
+  },
+  {
+    "arquivo": "sfx/ui/inventario/inventario_abrir_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d336c58b025025230c320a2ec2d7cc4d6d3e4e182569a5b64b29c4b48160987b"
+  },
+  {
+    "arquivo": "sfx/ui/inventario/inventario_fechar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b3d26986acf68f4c7ae57f4e9f440dd11adf7188b5ab6241c49905093ddd2171"
+  },
+  {
+    "arquivo": "sfx/ui/navegar/navegar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "714204acbad2617a3769f40f2197de40693d66adaf872c68af369b83e0ef0d9f"
+  },
+  {
+    "arquivo": "sfx/ui/navegar/navegar_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "9937829235d869f60cf19a05f653a0fa389d868867af6d05b890c6cff8434942"
+  },
+  {
+    "arquivo": "sfx/ui/pausa/pausa_abrir_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ebd10d36ff28fb9b91c49501cec5ed4c8398752ae76c4f3b63a048ea4e060cfe"
+  },
+  {
+    "arquivo": "sfx/ui/pausa/pausa_abrir_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "076b0e8c9df72d0d938d9a8be835711887ef0374695947bde020d3cb2023e27e"
+  },
+  {
+    "arquivo": "sfx/ui/pausa/pausa_fechar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "5f4e5dc81f395eb19d0b34de5ea3cf19f7c5a7de8b0bbd977ca7c1f589a85c1e"
+  },
+  {
+    "arquivo": "sfx/ui/salvar/salvar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ef176a9d9710af4d7f584c916b04858e0b04a5c767fb4560ab8b1b5bae6157b9"
+  },
+  {
+    "arquivo": "sfx/ui/voltar/voltar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "61b3f95aa68f535560349a44766971dbe29f33f337d80a5972d7ffc2d8d99f04"
+  },
+  {
+    "arquivo": "sfx/projeteis/olho/disparo/olho_disparo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "e4970545fb9d99d1d625ee09a6a5b92bdb3143716005a7857572e2bb16fad35a"
+  },
+  {
+    "arquivo": "sfx/projeteis/olho/disparo/olho_disparo_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "c98be4d67e200880825df5186a8db7b39c108d4138dfa2946ba896da7c964d26"
+  },
+  {
+    "arquivo": "sfx/projeteis/olho/impacto/olho_impacto_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "f0144f3cc0d751e60650e28b2e661138d346f5af752874acb057d747cacd3c4c"
+  },
+  {
+    "arquivo": "sfx/projeteis/olho/voo/olho_voo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "4c847c98e49f8d7a61927fd0d28fb6b9c0dd034a204ba9ad25010dbf153e6402"
+  },
+  {
+    "arquivo": "sfx/projeteis/esporo/disparo/esporo_disparo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "5246d09818d22d81c141630a0210a2fdc7fd4b35c096a8f85bfd719a53be4e77"
+  },
+  {
+    "arquivo": "sfx/projeteis/esporo/impacto/esporo_impacto_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "6272fd69332ba1532a131f4e209802cd32685e7afc2562c06d6363996d0de872"
+  },
+  {
+    "arquivo": "sfx/projeteis/esporo/impacto/esporo_impacto_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "c7e8ff83ff824cab7456f5c0948bbfb0b0406af7aae1f7cfe80f9829d5eb04a1"
+  },
+  {
+    "arquivo": "sfx/projeteis/esporo/voo/esporo_voo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "48ab7013d59dde50635a4d0d2025cd38919b2923cef82357aec042f02862575f"
+  },
+  {
+    "arquivo": "sfx/projeteis/boss/disparo/boss_disparo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "eeaea692763d527acfc289c4b39859c7de9b61275e35c1bb7ccce5d171e1b659"
+  },
+  {
+    "arquivo": "sfx/projeteis/boss/disparo/boss_disparo_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "cb3b593bc004ba0003048d32a3757754996b712ca2c72b8464b832d64c8368d2"
+  },
+  {
+    "arquivo": "sfx/projeteis/boss/impacto/boss_impacto_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "44f68fa998ee878ba92c360e9dbd9457d0992232e374b78e1effcf2c4707dae9"
+  },
+  {
+    "arquivo": "sfx/projeteis/boss/voo/boss_voo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "2995ec22f5c69a4c90796926bee2c6b1371689253491679ab559707c94b2efbd"
+  },
+  {
+    "arquivo": "sfx/projeteis/bomba/disparo/bomba_disparo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "3dcdf10ddf2ac0afcbe10972e3eab3b18e8abf93511bd6a1e31080391e4619fe"
+  },
+  {
+    "arquivo": "sfx/projeteis/bomba/impacto/bomba_impacto_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b42390d0dd21b4bc75dcdeda7128fc510dcf65a3d97f7d9e26977c91a9168edc"
+  },
+  {
+    "arquivo": "sfx/projeteis/bomba/voo/bomba_voo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "632338966702b814a4997a669e346693e2a63cfeaa62302da44383c89dd6dba9"
+  },
+  {
+    "arquivo": "sfx/player/dano/dano_hurt_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "e0891034d6107ff3caf15e577c7288ed5d9408020b2ef02c7f29fbb528443b50"
+  },
+  {
+    "arquivo": "sfx/player/morte/morte_01.ogg",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a71b7fd0fa861cb4988c060bf97f4e72e2bf953f149fa78e9788832beee6e3e7"
+  },
+  {
+    "arquivo": "sfx/player/pocao/pocao_abrir_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "5ee10e37177576be4fb6527eb64ff9ccf620bfedd65cf561686a469e2e21dce1"
+  },
+  {
+    "arquivo": "sfx/player/pocao/pocao_beber_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "fa4ef00af7289fdcb3600c06bebac2e34f795a09ac696e4551c80daceb5c710b"
+  },
+  {
+    "arquivo": "sfx/player/movimento/dash/movimento_dash_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "625a51899d997dd36ddc37684cd7972bcf4118ccbe945a8fb0f7b034da626c3e"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pulo/movimento_pulo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "df553d4573becacba74bcdc50aec9d52bd1068b5dc4c525da66def8f63187e04"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/madeira/movimento_pouso_madeira_land_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "2e3d63dd1a464617793e8ca4cec6f33a42cfd9971bc2038ec6938b86a08c303a"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/metal/movimento_pouso_metal_land_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "e21de429b480fbd5393d82bf661d8e495bb64b99adbdbf2ea71d4b48c98eab21"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "6e5bdb07a80f4b094f0c962a4b9b6776003834e78bc6f6e4dc2f2988cdd48de6"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "74747fa03c42d9bf9c8670d40203a1122a0f6c6570499ebad06e419d0512e07d"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_03.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "571926193499e828c755ee0f3ea3741b040aa0c0eaaf7ac23b64ac03c8bb3e33"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1fcf3483c4ec495ce00f587b01a6df8de0d87f3688cb1eca7f364bf92ad2d805"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3ad5e6f5180b6c78dfbd78d3f87e4ae8f4a45d12a235409822a17fbcbbd27539"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_06.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a2247d3348af9ee7b658e292b543d351ea96851dc7811f177f99698cc064f3da"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_07.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "5ed70d31b966de0a0904df109874d9a5f22c74ff4367e0de5ac0897fcafd18c5"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/pedra/movimento_pouso_pedra_land_08.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "51ff82dffa31e9250df78eea7d6a7633a11261321f09eae182ea4399df676370"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/terra/movimento_pouso_terra_land_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "67394aef089aca2db64d2ffe692333a5538905f8ac6ca41e8b72bbb8090b6076"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/_default/movimento_pouso_default_land_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "66389ef0839a31f59c4d577b70f12724beb6f502becaba12feeaf2bfdd2cf458"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "70708949b48c77cd56e90e0da658681cf1420494e549866bac7ff7c3966670f1"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b6d8b30ec833a7fb6294b90d7d1b3d03fc790706db412fd208ecd54b41ac68ec"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "23829248adbc3c02d51327854678c4bcc1521153ec9c8e25417d5f25a1fde002"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "9288e93d1ff1ddbdd5cd1d34012b73cb830fcabf812864dd2cd008c88e8be0a0"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/metal/movimento_passos_metal_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "5c7edf348d7bd6b799fb14be0352e8380852e9cb8e5a3be22b26660ff104c642"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/metal/movimento_passos_metal_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "201720f3083a15743d01ba2c5f8e378c26682f87c943706d8bc1ac113ae584de"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "7fee238f2c9b68d600de7d8f98c93b42a84c4ce8344b70075219c8e86a9f574a"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "19d413fb3bd882b967ca4288c492a27cac8ddc48f6c8151652145852c307688e"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_03.wav",
+    "acao": "mantido",
+    "licenca": "CC0",
+    "sha256": "fbadeb987a141c72d42a6b25607ea29bf575d0262f9206fa5be3f34965dd6713"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_04.wav",
+    "acao": "mantido",
+    "licenca": "CC BY 4.0",
+    "sha256": "2eb17d84cbcf36615bb2147173d32be8bad6adea774e6ab38c2510b0bc334f1f"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_05.wav",
+    "acao": "mantido",
+    "licenca": "CC BY 4.0",
+    "sha256": "d5eaab433d112eff2e7f1afb4011ae7c075dfb12399492caf0d592d7b65f95b8"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_06.wav",
+    "acao": "mantido",
+    "licenca": "CC BY 4.0",
+    "sha256": "353a7443a95de7007affad9567f58e4f302fc52ce537fe09ae343a4c70060ea1"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_07.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1a582bb9df82933835376ecf82df74f31591b1d0f6e6b81909d7c7b5299e5eb1"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_08.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "9b24cc135f224d4ca0ef39e6ac7c3d4e471c17573baf41a18cb4e03f8be801d0"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_09.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "6fdb129ef6f34dd2966dd803ce0ec9add59b2f7db399383182b3b47b64a45705"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_10.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d6977036ac9134fd0d8a1db6d96b37072eb406bee7429109e3c7621acb780710"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_11.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "59e35d995edc07febbb31b2f69aa2e39d2a86da5f8e325e572895a58187309ef"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_12.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "9cb2c809a5781b3e5e2e6294eb9b1d3defd8ef1ebd984a399841991d8630d2b2"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_13.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1733201de8f16e1a2920c04451d9a69cf139241f68f0c4cdf2e406eaf3e3ed48"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_14.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "de51d6dceddfec7e7e0ee74b45c38bcf69610113b51a6a794dea18bbd75b912a"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_15.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3c744ea72e91269ae9b04601ba1c73c70953fb761c91a0776204530e2e5a889e"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_16.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "0d83302d9c7ff88dcfedf6846895284195a3a170531a81d79306751aa6ea256f"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_17.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c9baeefef2331dc2d0dd4cf2cb2a23290ef5147b3da41bc1215fc22f7df143be"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_18.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "8ed12ca92e1f02a57d435d8d9af660e40212b9d28e1fd09cc49dfebb2cc0606e"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_19.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d673176911932fa14d7d91c8974ec7ab433424e043d5ca1cbe3e6f76f087863a"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_20.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "baf880e1f16cbc22f435c98a09349d8b597baa856a7205c3f0668c83b9e05d0a"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_21.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ff6bdcb02500365f8c31fd6a27d15593146ef46c53d6623b53f9f0497a9ce7f3"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_22.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "00055f4701cfb1bd3b2a874ddde3cf2612181681ca1162cf78b412148a625803"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_23.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f30aa7c39aff5859a4e2e26c35d970d4691133a702a95bf2448036d3a19bb5a6"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_24.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "bd0bed49b4d52f9441f59be4c5f9eabef5be8b18bf5ecd1d5e5e3bcf719a1921"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_25.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "8b18817198ed54bfdfe0b608bfcdb3c44b369b3bb6caf3f152957e2f89156853"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_26.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ef93786c94db3f872154cef21ee8699ff1767a69df9124ea9124626156f18fb9"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_27.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "e93c958f348fa80b36d80f264c85c9eddc0e71b6a8e92eaf821342be16f0ebdc"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_28.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1e35e486b4f23d1a226914b4f69f4f34c57c06de3c3cc6bbc24a509a43385d32"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_29.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "27d80092c22251f4131ed68c79007b1f2cd8e35aba2dd782e3fcf4991539b757"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_30.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "0eaa60a778813bc073c6af42b3df3fadc7b67fb7be43724adb69cf033299c5d4"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_31.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "e44d75b790a84c15a5ade7293087804fb5e650090aba3a3d9127a7e9f3a56878"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_32.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "eaae5a0e048f1279ab3917f7798d4199bf7e3f5632e78b5e8fae6343ef17bd32"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/pedra/movimento_passos_pedra_step_33.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "8aef094547db8abf5e95f932ca8029c9f93d597655366e7da1b765b59144115b"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "5fc2fe1c5edbf0c77a223b3ed3b9c327ca069100b24ff9de1b4230ecfa54c1eb"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "86f838eed89dde172e53f7c58e219f81475d1a79edeb87faf1ffaaee3e72c041"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_03.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "dfa2d050c96969593836c1091bdc9edfe5ff965ee273e1c41782f9b4c540f69e"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/terra/movimento_passos_terra_step_04.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "4b8637ae15b1aaf035be482fe8e82ceedfcaddb37209173bb383e64f1dcab3be"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/_default/movimento_passos_default_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "9abcb076e138e2c20e37cc46a0dfeb878ee72b36521ec6d3ef87bf9ae757be9b"
+  },
+  {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_01.mp3",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "5bda64fbdfc1d4147138b59214b3bbe572a0d15f2662db3040e28d1f968e35b6"
+  },
+  {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "91962c0d58c4a1c084f0ee72a240c75be9bf6971df397cdf5332bfe7a69ac321"
+  },
+  {
+    "arquivo": "sfx/player/armas/soco/armas_soco_swing_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f00f6c85f8236f7083bc9df082fd3abf2cc0ee5e5514fa3d92341ddcef97f485"
+  },
+  {
+    "arquivo": "sfx/player/armas/soco/armas_soco_swing_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b19dcebcae601a586ac8d3cd77245f18650eac0a8e6db969d927becc500eee44"
+  },
+  {
+    "arquivo": "sfx/player/armas/soco/armas_soco_swing_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f3725ee2aa1f9c5f889cd2b1d183fd7ece0d1db1631b77c4843280027af91032"
+  },
+  {
+    "arquivo": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  {
+    "arquivo": "sfx/player/armas/_default/armas_default_swing_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "5f899176c84079d85500f76515ac51efd8b1c5d97eab6c686c368f1e8594221e"
+  },
+  {
+    "arquivo": "sfx/mundo/baus/baus_abrir_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "721f9fb9440f794e8ba4194f9faabb8e0bd73791da9c937c66f6a30b0f674554"
+  },
+  {
+    "arquivo": "sfx/mundo/fogueira/fogueira_acender_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a2e2f0817e8481b9485d221739fcb6c254bce22d85e1fa8169aefa2edbfe84fe"
+  },
+  {
+    "arquivo": "sfx/mundo/fogueira/fogueira_descansar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3a3004678ee914ec8d87ae663875062601914013b77f33584b4e5556fbe859e6"
+  },
+  {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_corrente_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "00d21b766bc2e535d7b4c6ae899e762e6a35274b36a59eff58c9643e54338133"
+  },
+  {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_corrente_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "eff3b30aa1c6de64e7a73eef4708ee07d98a9d3c02ad45ed94ed273e9ca54225"
+  },
+  {
+    "arquivo": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_abrir_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "64fe6431988925a65cdd9f0f6759c37fbece1b41aa8814701cae4f264adb0058"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_abrir_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "eb626159964ea823755f2f4fb35619c10035a20d5747625b22c4d0e59289f1ef"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_fechar_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d1bc1490633a13517a64b48d63fa162112fe032eae0408ed2e2ee8b5109c21ef"
+  },
+  {
+    "arquivo": "sfx/mundo/tochas/tochas_crepitar_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "3e664bd28c782c0854369b172d5454eee0cb17a5cae35639e9f0ae552a0d6869"
+  },
+  {
+    "arquivo": "sfx/materiais/osso/espada_longa/osso_espada_longa_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "80f3b4d6dc9b6b11fe6d6da8ca337fbecc6b881b5bfd78fa187a7002fcbd06cc"
+  },
+  {
+    "arquivo": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  {
+    "arquivo": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "dfd3da38b094810bfc5a44d0e98ba132889c77e769b506c0d08f61730ad145d9"
+  },
+  {
+    "arquivo": "sfx/materiais/osso/soco/osso_soco_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "88dfe480989e283fcb6a9cb3193fa5bb38e24a957190c8ff1a66dca1114b3fa1"
+  },
+  {
+    "arquivo": "sfx/materiais/osso/_default/osso_default_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c6c086c2e59c66382041e19567118359e0715a2a8ddfd594018773f6d852e791"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "dcb4341c65299ac69bdd3afc060759183dcde343352709913bf151a98f0f8899"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b26f13316a92dd567a8c6c405d735529ef9c10b9f323b2a66e32600f4c38ff9a"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d9d743b246919def57add95d803907d4d967abb550eba7a51f404840ec69face"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d71ee2e55e303acbc25c1a50f0ede1fe7008d52a80b18ac8b425233f0b702340"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "6669394fc368fa43d4d49504e34a7b4ec9c0828c1a51f5b95532a07afd1aac5a"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/espada_longa/metal_espada_longa_hit_06.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f155752a7521d7558aef3542447e0711ae8651e71ff15cdc67ab989e166b047a"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/machado_guerra/metal_machado_guerra_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "511e73b068091d4b6869c1e2fbbb43733aebd4bdde36a5ccf8ee4e00988f646d"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/_default/metal_default_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "4714eab7637cebf344bfe9abbc49d1f5286a0d45bcd6623f0b01010cf04db5f5"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/_default/metal_default_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "2ae9be251ecc2f2002c58302b05a19e4282ccdb734c9e7f53f2f02ad30a25d0c"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/_default/metal_default_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "7b5cb3f27d951103ec899079f088236d91a21776aabbc219d80c7d83b320a8b4"
+  },
+  {
+    "arquivo": "sfx/materiais/metal/_default/metal_default_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "25c6856a0b5408021f0e12c60da1a468ad612236e78e1adf5085003b4afc7a9a"
+  },
+  {
+    "arquivo": "sfx/materiais/fungo/espada_longa/fungo_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "7e07b34cfe7baa081fc52b2cc3252b72c1d14e4d8afc6058c762357a07b24316"
+  },
+  {
+    "arquivo": "sfx/materiais/fungo/machado_guerra/fungo_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "e29fcb0d572844fb69b32671f31b7d0d14315f1d4234342620caa4f87490e099"
+  },
+  {
+    "arquivo": "sfx/materiais/fungo/soco/fungo_soco_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "64f245094744ca722b8856aa755ea009df2c7ba57b77ac2f882fd5878b80934b"
+  },
+  {
+    "arquivo": "sfx/materiais/fungo/_default/fungo_default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  {
+    "arquivo": "sfx/materiais/etereo/espada_longa/etereo_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "78f68021be6ded488dfeede508efaf6fd9e6f48641df755fad2421e1f4aea71d"
+  },
+  {
+    "arquivo": "sfx/materiais/etereo/machado_guerra/etereo_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "d6a67991a2fc879b24cf313d1645aa5139dd9e7df3a8710dd2ada99cd5f3517b"
+  },
+  {
+    "arquivo": "sfx/materiais/etereo/soco/etereo_soco_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  {
+    "arquivo": "sfx/materiais/etereo/_default/etereo_default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/espada_longa/carne_espada_longa_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "0265149c900ecb5686de76b7f106bc58b44b37ac5662021b1af12fb5fad94062"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/espada_longa/carne_espada_longa_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ed3ba4be83c52c0418cee83bba3f27e95fb5edb742673506b9ba2380e77b537f"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/espada_longa/carne_espada_longa_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "39d9c925d454412f9a98c51cb3457104627cb113bfe76022985d1bc30b57132b"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/espada_longa/carne_espada_longa_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "02cbcfce8ef80f86d0acb3668d7119a1a5565764abcfbaa555f2492c300b78df"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/machado_guerra/carne_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "d4da558e1b371241abf09dad60a79587d47ba4f6cd0bce8127244961e9a7765c"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "be6f131c57f3a5613cbebb14a79609a27e0c6ae8aa4dbb652f1f3c6b793f1d41"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a97e31193b157705d4e2664ef33e34c743a684c89e7c7c18f2aaf10d007ec098"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1a9ce809e5713f40ff1ccfc2b05a547d096eff80d149aa1b2e9394b72c000f5e"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "19e582335ccda2d7fad3867bc63f49f5edc9ffede5f2a8bd370d2decaef64842"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "20fa9186ff9a42c13d6c0796a923dbd5bba63f4479d1bda4fe1982a456a6d64f"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_06.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "37df1991273ca5842c1a365f6855318d2bf1f04fb1946afd1b5f1b3c31c2a0e1"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_07.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "1de38b4bf1ba7f899d81c976bf1f3c5e1e51949a71eead329dbf779bdd0528a0"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_08.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ae3c1d71978ba30977175fbd0d7b33f09a9d343b3032901d23a3f372b9b4a67f"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/soco/carne_soco_hit_09.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "5bee152ea41703c6064c9d3005818b62bda8a786ee6ba8ac61bab72b812dfd71"
+  },
+  {
+    "arquivo": "sfx/materiais/carne/_default/carne_default_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "10e6157804851a4d357b88fe0d23570b549f292fa214a881079d1daba9f6a9c5"
+  },
+  {
+    "arquivo": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  {
+    "arquivo": "sfx/interacao/eco_profano/eco_profano_espectral_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "6705c942ec1d2bccfb2f0c18103e41cf64a66494de6a193001ccce3f7e873153"
+  },
+  {
+    "arquivo": "sfx/interacao/equipar/equipar_armadura_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "90c216ff8d5f3733797426820497f8a416b37212cf16d99f91c14775f94ca07e"
+  },
+  {
+    "arquivo": "sfx/interacao/equipar/equipar_arma_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "52533c33c092980e6ee25c128a9aff6147943c222a5119d698a5b73aedf2a3e3"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_eco_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b196029797a83c927c079c308b52e19ffad91442d5db1f0561959789636dfbca"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_item_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "70d9c708fcb40d490e967b13be297b349417f241d7208b4e448ed49f5e75644e"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_level_up_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a91f23ada0e6d2a48d2977c1f712ab735a585433949780cc20b0772344e6dce2"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/ataque/default_ataque_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "7bcef6419776e4418f9359fff6f8f0e877823665e6f63f3a13a41018344a26d4"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/morte/default_morte_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "373d2de248b959d82219da7467353cdcbb0e7d920a7af0674a7b6044d45af5c5"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "4daf0854e81a1b907acf14582b13c5ff7c8817e1508e47799c6a2c001f0d8c55"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "131eceb729dc71671039b4484a153533a2dab9743860bc3720d1b9a4df8c0a8f"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "70904b0e6e8c2219acf3932ba98bb6bde67dcc7693dba67b83a3343f19eac1cb"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d9649ef456841f00e4b7a190cf59f3c675e23c6fbe10ae80f67c961c720a2cde"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/morte/skeleton_morte_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "ce72070ebf46440e4fe208fc3ccddefeb5ecda3883c9937d634e189b64148984"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "827a07a8b59617671be4f423b55df20e5fb9f407a55153ee9263b04301de201c"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "03c06f4d66a722f2b648731114becc8f590502f722fbe1cc0a27c6e28b6c4a1c"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/passos/skeleton_passos_step_03.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "82d5e9522b432a43b00f4733cd852b853292b1fe3850cbf9497d49340b53918f"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/morte/_default/skeleton_default_morte_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "cf9cfc394d02f1cf35fff1c0fb480540ab9144d7d5759db19b4084b4aee8ff0a"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "88dfe480989e283fcb6a9cb3193fa5bb38e24a957190c8ff1a66dca1114b3fa1"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/espada_longa/skeleton_espada_longa_hit_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/machado_guerra/skeleton_machado_guerra_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "7afc71cbe260787b935560d47040112a11e82aeaa8e81dfbd6c1ddc77eb58631"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/soco/skeleton_soco_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "7fef1460074981ffa0bbd9808afbbc6eb81eced247cfd5a4004dffc46f96f0ac"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/soco/skeleton_soco_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3e31c087239e5ae52e6e823e55b7aa3ff2069b6029fa7b829f455656020995ff"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/soco/skeleton_soco_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "87f86b83f4a23e86cd9055be8da2c5e5be20a1acf05f2aa6266fa42e2a09eb52"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/soco/skeleton_soco_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3e0af2bf0313b6f827b38aa034e528b8d832f2899c250be4272456f47cecb3a5"
+  },
+  {
+    "arquivo": "sfx/inimigos/skeleton/hit/_default/skeleton_default_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c2d596671af928713ccb51b577ee2ea9be621e47d05adf28168d0edddd482224"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/ataque/mushroom_ataque_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "59d0b780efc209466ba745116a2d7b05ccbc492a4b59bd40137ccabac4adf753"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/ataque/mushroom_ataque_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "b37dfe6223f6e3969486f69678a64f67cdee842865123b977319b0a4c3117557"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/esporo/mushroom_esporo_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "059980a55a633a8dc405caae075a5a1266356b099d5de86c5cf8fe1ba57b2cb5"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/morte/mushroom_morte_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "aa8b40db71dac0ca766359fed5b7e39a195f152a0538ac1aea6ad8e80cfe476a"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/passos/mushroom_passos_step_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "925779bf8eb2939cf56591f78946c548ebbc6542895f709185e4a8e3639a47ca"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/passos/mushroom_passos_step_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "77fa3197b031763658c723433742e19a222470c21de25a78d8619ff4b83dae78"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/espada_longa/mushroom_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/machado_guerra/mushroom_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "7e07b34cfe7baa081fc52b2cc3252b72c1d14e4d8afc6058c762357a07b24316"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/soco/mushroom_soco_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a7e8c94928eebba6fcf5c5e17f4d05290719d856dc7d87f928854bfcb75803ac"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/soco/mushroom_soco_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "8b993b6bb8c66a0e8afa6aa2425774d0829bb50f256e9694b2389b460006172a"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/soco/mushroom_soco_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "02e24d1b3eca3cb79418db3592e9fd16dc92f31f64c47a6fb43cb02800418267"
+  },
+  {
+    "arquivo": "sfx/inimigos/mushroom/hit/_default/mushroom_default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "fa3103d10ff98bf1b6972bc04324468d041675090a4b179f6ac016ec1bbe2372"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/ataque/globin_ataque_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "a7e9eba14c5bfaa3279d9412170479c8aaff481b75905b50b2ffad95d1aba3a3"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/ataque/globin_ataque_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "dfa244ae2b3bd60219f56e376a4f0a6e6ec870a9a1cbb72dfbffd52ecf7ba5cd"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/ataque/globin_ataque_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "73d311c8b4c0dbd8d127be60498a1b3c63b016da7f113fc329f0d0ea2110a854"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c00041114b7988cce79ef8b2ebf04d79743554f13e29328869e2dbda7d7af0fa"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "079fb17685f32b9557d341cb3cb1daf88336922c8da84e4ef5e577ffa5265746"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "dc4cccdea1488e649268743f27a7533b29a1c3611e02f90a695c8c683eb437fb"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b35241e9897512edb074446a9af847be65df6738d822244fbf517dd2c031893a"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/hit/espada_longa/globin_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "96cd795c9a261212f79ead9738269b3ed9ac701ceda53fab7c7951b78573a080"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/hit/machado_guerra/globin_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "e77210a61a8bfc42bccef6a0d7bdd300f1c23883f3de1dcd1c6b1d84cdc029ff"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/hit/soco/globin_soco_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "d4da558e1b371241abf09dad60a79587d47ba4f6cd0bce8127244961e9a7765c"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/hit/_default/globin_default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "37503a6d141d6c95f795d6e72ec0d8bfde8c56f6f19df64dd848a59bcac85f0d"
+  },
+  {
+    "arquivo": "sfx/inimigos/flying_eye/hit/espada_longa/flying_eye_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "78f68021be6ded488dfeede508efaf6fd9e6f48641df755fad2421e1f4aea71d"
+  },
+  {
+    "arquivo": "sfx/inimigos/flying_eye/hit/machado_guerra/flying_eye_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "d6a67991a2fc879b24cf313d1645aa5139dd9e7df3a8710dd2ada99cd5f3517b"
+  },
+  {
+    "arquivo": "sfx/inimigos/flying_eye/hit/soco/flying_eye_soco_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  {
+    "arquivo": "sfx/inimigos/flying_eye/hit/soco/flying_eye_soco_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "56086b1a2faaee4d410b213ffa8eda222f75380a8533603bceb0223bb3fd03fb"
+  },
+  {
+    "arquivo": "sfx/inimigos/flying_eye/hit/_default/flying_eye_default_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "57344816ee8db835a7faa1994b34c9e772f731581e0afd0ef1e8704bb7a59554"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "e9c4f9ed6c6cc02f69ef1a1e86f2027c2844e5e627c847ca3d1a0f3e2a24945e"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/entrada/boss_carrasco_entrada_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "1fdda681ff5737d41d648b62de0556c8958f3151618a1c9a4d847042107f7a1d"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_ossos_01.wav",
+    "acao": "mantido",
+    "licenca": "CC-BY-3.0",
+    "sha256": "bf7a1c97f35b272a39f7e7df00b4af6193aea9ae912edb859c3e39d2f6568cab"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/morte/boss_carrasco_morte_vocal_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "c8d86fea3854bc91b195a788f3dc60082c87ba4bdb3df0ec1f81629c9dbd63ae"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/rugido/boss_carrasco_rugido_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "6acdb5064abcefa663494611c2617a72420c5e4a8fa42cd541f3a89b1e1a874c"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/escudo_bloqueio/boss_carrasco_escudo_bloqueio_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "4bbf808836abb7d623ef100b1b21860a55fc7ff0289cbce44ee08da1c1714a69"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/espada_longa/boss_carrasco_espada_longa_hit_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "2f69d5162018fd3d67647b954419a7132b5079be4abb5815e45b476374734ada"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/machado_guerra/boss_carrasco_machado_guerra_hit_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "dfd3da38b094810bfc5a44d0e98ba132889c77e769b506c0d08f61730ad145d9"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "fbd0b5112b99ead73e6d2a4a072f0638f35f3a82da6eac831ad4b22ea69cebd5"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/quebra_guarda/boss_carrasco_quebra_guarda_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "a65f8b218bbc3f2e15cf6837247b51b87919520a48b26fba73bd3eafbda79e6b"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "9f74ce330f7c76e2d8616e05a378fd889b6fa393fe27e79d2921b1048e9fc89e"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "109bf2c4a5881fe0cd53a95aee28e98137e38c86f85564be9e9a4b50a9110f82"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "58fd05f729031c062f8e502fb02d814b07497747917fb5087c1d0c0be1347b60"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "dda00902f4847a92bdb2a90afbc56ea2975395e68b2c41a6ae3397499f2e3445"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "65b48418daff86fd2037c28707009398f0db2f596e0ca18d1f40a17c2072240c"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_06.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "efaa0075d24a99637e1bfb60984c77218160242f29808dd363d69f3e088123f2"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_07.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b93cad69fe44fa29c1101a1a4742b6d54b3bcb8ee083f91379f675aa999820e5"
+  },
+  {
+    "arquivo": "sfx/inimigos/boss_carrasco/hit/soco/boss_carrasco_soco_hit_08.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "cc0dbdd253d23be6aecd08257fba7532bac6ee1b8fb6af3b444838055a1e2532"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_block_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "750a3d5bdfff0fb04d84eb6b97dbf4b88163c83956951fed6e584043bcd88ff4"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_block_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b28213809fc8fd286e05d4d3f02b3317d0a3e6356f7b0aa372ff377633eca6c7"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_block_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f254dfb2b42ab9b2a147e4700b43fd332c1f9044ee2bfe6bd9b9a61dd92ef14c"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_01.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c7aadb1d72f830123ed4dcaebfdc32f366ef94dfca6c2d32e1dc4979e87f8fa1"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_02.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "3ef3ab73f2cc3ca4efbb91f1acb6b9d2bfb1377b65dc445d69ac70f51034d48d"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_03.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "f772b3478d78ca9df978d780027fe37d7be7f5ca75f85a5f5c846eb0436ad842"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_04.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c866f96cf383b4209b723960f6b394af5a63de94d8cd5ea4e201a71e132f3d2e"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_05.wav",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "d61daa5328d5a50378d625cac4a663c48b52757c5a1609e26e9393d7bb477752"
+  },
+  {
+    "arquivo": "musica/boss/boss_01.mp3",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "c82a121ddd598392e7556dc8265e69ed2c39a213b71a77af5b366e2a760401c3"
+  },
+  {
+    "arquivo": "musica/descanso/descanso_01.ogg",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b7e966028e68e701df535e755114295e9664c1520cb6cb4a31167591625ae016"
+  },
+  {
+    "arquivo": "musica/exploracao/exploracao_01.mp3",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "b7efe4b4620b27457b7e870dd3e6f0b9e2144b06417f458f8bedf04c7e2e9969"
+  },
+  {
+    "arquivo": "musica/menu/menu_01.mp3",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "73208f736a38eafa332c4e5d514c35d4f9c4b929b909dcda317bc201da306a8b"
+  },
+  {
+    "arquivo": "ambiencia/arena_boss/arena_boss_sombria_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "fcb9b089eddf087f2dd2d814de353374130ec9a4b9f9a9a090d97c94aa8fde49"
+  },
+  {
+    "arquivo": "ambiencia/arena_boss/arena_boss_sombria_02.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "193cdcd0afb77de5fb120c392bd2c2e2a93e6a7a3e8ed12ed26efdb4b16d00d1"
+  },
+  {
+    "arquivo": "ambiencia/calabouco/841640__newlocknew__ambdsgn_madness-prisonambiencelaughterscreamsfootstepscell-doorsceiling-leaka-faulty-lamp(funciona como um bom som de atmosphera de fundo, vamos promover-lo a ).mp3",
+    "acao": "omitido",
+    "motivo": "licenca de redistribuicao nao comprovada",
+    "sha256": "590be0ffe28708ee88aa6198f549dd1e72727480fdc252a46bb24b0ced4c6797"
+  },
+  {
+    "arquivo": "ambiencia/sala_descanso/sala_descanso_caverna_01.wav",
+    "acao": "mantido",
+    "licenca": "CC0-1.0",
+    "sha256": "8768a1fb9cce80d2f95ef059cfe06a082e6711118801c7480cfb026dfe1f2974"
+  },
+  {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/armas/espada_longa/armas_espada_longa_swing_01.mp3",
+    "fonte": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  {
+    "arquivo": "sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/armas/espada_longa/armas_espada_longa_swing_02.wav",
+    "fonte": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  {
+    "arquivo": "sfx/player/dano/dano_hurt_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/dano/dano_hurt_01.wav",
+    "fonte": "sfx/inimigos/globin/hit/_default/globin_default_hit_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/goblins-sound-pack",
+    "sha256": "37503a6d141d6c95f795d6e72ec0d8bfde8c56f6f19df64dd848a59bcac85f0d"
+  },
+  {
+    "arquivo": "sfx/player/morte/morte_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/morte/morte_01.ogg",
+    "fonte": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "spookymodem",
+    "url": "https://freesound.org/people/spookymodem/sounds/249813/",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  {
+    "arquivo": "sfx/player/movimento/dash/movimento_dash_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/movimento/dash/movimento_dash_01.wav",
+    "fonte": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_01.wav",
+    "fonte": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "licenca": "CC-BY-3.0",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_02.wav",
+    "fonte": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "licenca": "CC-BY-3.0",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_03.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/movimento/passos/madeira/movimento_passos_madeira_step_03.wav",
+    "fonte": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "licenca": "CC-BY-3.0",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/player/movimento/pouso/madeira/movimento_pouso_madeira_land_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/movimento/pouso/madeira/movimento_pouso_madeira_land_01.wav",
+    "fonte": "sfx/player/movimento/pouso/_default/movimento_pouso_default_land_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "MentalSanityOff (publicado por qubodup)",
+    "url": "https://opengameart.org/content/jump-landing-sound",
+    "sha256": "66389ef0839a31f59c4d577b70f12724beb6f502becaba12feeaf2bfdd2cf458"
+  },
+  {
+    "arquivo": "sfx/player/pocao/pocao_abrir_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/pocao/pocao_abrir_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/player/pocao/pocao_beber_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/player/pocao/pocao_beber_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/combate/generico/generico_hit_01.wav",
+    "fonte": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_02.wav",
+    "acao": "substituto",
+    "substitui": "sfx/combate/generico/generico_hit_02.wav",
+    "fonte": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_hit_03.wav",
+    "acao": "substituto",
+    "substitui": "sfx/combate/generico/generico_hit_03.wav",
+    "fonte": "sfx/inimigos/_default/hit/_default/default_hit_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "Iwan 'qubodup' Gabovitch",
+    "url": "https://opengameart.org/content/impact",
+    "sha256": "482319e1a410265a194db55e747c41cb6d8cbdc17a5044cb9623f98e4c3c800e"
+  },
+  {
+    "arquivo": "sfx/combate/generico/generico_block_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/combate/generico/generico_block_01.wav",
+    "fonte": "sfx/materiais/osso/machado_guerra/osso_machado_guerra_hit_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "Independent.nu (publicado por qubodup)",
+    "url": "https://opengameart.org/content/5-break-crunch-impacts",
+    "sha256": "b34421849f165233e72f0b289097443878653aac10d824ec24bd0f3323b21730"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/ataque/default_ataque_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/inimigos/_default/ataque/default_ataque_01.wav",
+    "fonte": "sfx/player/armas/_default/armas_default_swing_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "artisticdude",
+    "url": "https://opengameart.org/content/rpg-sound-pack",
+    "sha256": "00a3f04ba0d1234d2f660867949281c3d1ed9e2738a61dab7bd2c9fbfa191311"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/morte/default_morte_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/inimigos/_default/morte/default_morte_01.wav",
+    "fonte": "sfx/inimigos/globin/morte/globin_morte_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "spookymodem",
+    "url": "https://freesound.org/people/spookymodem/sounds/249813/",
+    "sha256": "389bc783f06d4e8685abaca00c8558b7350b095920f67e293d83242d9beb3b75"
+  },
+  {
+    "arquivo": "sfx/projeteis/bomba/impacto/bomba_impacto_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/projeteis/bomba/impacto/bomba_impacto_01.wav",
+    "fonte": "sfx/projeteis/boss/impacto/boss_impacto_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "44f68fa998ee878ba92c360e9dbd9457d0992232e374b78e1effcf2c4707dae9"
+  },
+  {
+    "arquivo": "sfx/mundo/baus/baus_abrir_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/mundo/baus/baus_abrir_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_eco_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/interacao/itens/itens_eco_01.wav",
+    "fonte": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_item_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/interacao/itens/itens_item_01.wav",
+    "fonte": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  {
+    "arquivo": "sfx/interacao/equipar/equipar_arma_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/interacao/equipar/equipar_arma_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/interacao/equipar/equipar_armadura_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/interacao/equipar/equipar_armadura_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/mundo/fogueira/fogueira_acender_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/mundo/fogueira/fogueira_acender_01.wav",
+    "fonte": "sfx/mundo/tochas/tochas_crepitar_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "AntumDeluge",
+    "url": "https://opengameart.org/content/fire-crackling",
+    "sha256": "3e664bd28c782c0854369b172d5454eee0cb17a5cae35639e9f0ae552a0d6869"
+  },
+  {
+    "arquivo": "sfx/mundo/fogueira/fogueira_descansar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/mundo/fogueira/fogueira_descansar_01.wav",
+    "fonte": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_abrir_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/mundo/portas/portas_abrir_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_fechar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/mundo/portas/portas_fechar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/interacao/itens/itens_level_up_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/interacao/itens/itens_level_up_01.wav",
+    "fonte": "sfx/interacao/eco_profano/eco_profano_coleta_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "69f136f4ff86fd14175a40880efb879ae3f6552532f50c7e5b37b0fd6f512644"
+  },
+  {
+    "arquivo": "sfx/ui/inventario/inventario_abrir_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/inventario/inventario_abrir_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/inventario/inventario_fechar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/inventario/inventario_fechar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/confirmar/confirmar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/confirmar/confirmar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/erro/erro_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/erro/erro_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/navegar/navegar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/navegar/navegar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/voltar/voltar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/voltar/voltar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/pausa/pausa_abrir_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/pausa/pausa_abrir_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/pausa/pausa_fechar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/pausa/pausa_fechar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "sfx/ui/salvar/salvar_01.wav",
+    "acao": "substituto",
+    "substitui": "sfx/ui/salvar/salvar_01.wav",
+    "fonte": "sfx/mundo/mecanismos/mecanismos_trava_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  },
+  {
+    "arquivo": "musica/menu/menu_cc0.ogg",
+    "acao": "substituto musical",
+    "fonte": "Troubadeck 16 Cloak of Darkness.ogg",
+    "licenca": "CC0-1.0",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "sha256": "b046d73fe11fbd89fb6f7f26191e98d00a7d58ed8f0bb76a2bc511bf4f929d2e"
+  },
+  {
+    "arquivo": "musica/exploracao/exploracao_cc0.ogg",
+    "acao": "substituto musical",
+    "fonte": "Troubadeck 20 Long Lonely Road.ogg",
+    "licenca": "CC0-1.0",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "sha256": "cfea33662d3281c5d4c4248f063b4d2bbbf2722cc45300de7da77b3b93d3761c"
+  },
+  {
+    "arquivo": "musica/descanso/descanso_cc0.ogg",
+    "acao": "substituto musical",
+    "fonte": "Troubadeck 40 In My Shell.ogg",
+    "licenca": "CC0-1.0",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "sha256": "a1d8fe0ef0a8a9aeea3fe4e394e24651c5cf738aaf05fa96ea513facb23cf1cd"
+  },
+  {
+    "arquivo": "musica/boss/boss_cc0.ogg",
+    "acao": "substituto musical",
+    "fonte": "Troubadeck 38 Lionheart.ogg",
+    "licenca": "CC0-1.0",
+    "autor": "Abstraction / Tallbeard Studios",
+    "url": "https://tallbeard.itch.io/music-loop-bundle",
+    "sha256": "d70850469a5929490823bd1a153bfe4c584c670a4eb285dfcb1119c503d12e88"
+  },
+  {
+    "arquivo": "sfx/inimigos/_default/passos/default_passos_step_01.wav",
+    "acao": "substituto",
+    "fonte": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "licenca": "CC-BY-3.0",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/inimigos/globin/passos/globin_passos_step_01.wav",
+    "acao": "substituto",
+    "fonte": "sfx/player/movimento/passos/_default/movimento_passos_default_step_01.wav",
+    "licenca": "CC-BY-3.0",
+    "autor": "congusbongus e autores por material",
+    "url": "https://opengameart.org/content/footsteps-on-different-surfaces",
+    "sha256": "b9690279d32cbd534bf3e8e03119aae125379b830d633b9397821afdfeb85f99"
+  },
+  {
+    "arquivo": "sfx/mundo/portas/portas_abrir_02.wav",
+    "acao": "substituto",
+    "fonte": "sfx/mundo/portas/portas_abrir_01.wav",
+    "licenca": "CC0-1.0",
+    "autor": "rubberduck",
+    "url": "https://opengameart.org/content/80-cc0-rpg-sfx",
+    "sha256": "112a7e30a810fd31b4c29b072129d3dc0b955378c625cd61100fb616e6f638e1"
+  }
+]

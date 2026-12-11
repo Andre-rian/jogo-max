@@ -1,127 +1,149 @@
-# Profane Echo — entrega final v1.0
+# Profane Echo — entrega final v1.0.1
 
-Preparação: **10/12/2026**. Avaliação escolar: **11/12/2026**.
+Preparação: **11/12/2026**. Avaliação escolar: **12/12/2026**.
 
-A RC1 local foi concluída com as três Relíquias do Recomeço. **462 testes
-passaram**, mantendo os 444 anteriores. Campanha principal, expansão e rota
-das relíquias terminaram com o chefe derrotado e a tela **Fim da Beta**.
-O ZIP Windows foi construído e auditado.
+As correções do mouse e a revalidação do Ecofoco estão concluídas. As três
+Relíquias do Recomeço foram mantidas com a autorização dos autores confirmada
+pelo responsável. O áudio distribuído foi revisado. **504 testes passaram**;
+campanha principal, expansão e relíquias chegaram ao chefe e à tela Fim da Beta.
 
-**A publicação permanece pendente das autorizações de assets.** O Windows
-também bloqueou a abertura deste novo EXE; seu teste GUI não foi concluído.
+O pacote Windows foi reconstruído e auditado. Sua abertura nesta máquina
+continua bloqueada pelo **Controle de Aplicativo do Windows (WinError 4551)**.
+O funcionamento deste EXE em outra máquina autorizada permanece sem confirmação.
 
-## Pacote local
+## Mouse: causa e correção
 
-| Campo | Resultado |
+A pausa desenhava botões num painel central com altura e espaçamento dependentes
+da fonte, mas calculava cliques em retângulos antigos de texto, em `y=320+i*50`.
+Isso fazia o ponteiro atingir uma opção diferente da opção desenhada. No Ecofoco,
+o desenho usava largura 320, início `y+124` e intervalo `altura+12`; a interação
+usava largura 300, início `y+120`, outra altura e intervalo `altura+10`.
+O erro variava conforme a escala; não era um deslocamento constante do cursor.
+
+`layout_pausa` e `_rects_menu_principal` agora fornecem os mesmos retângulos ao
+desenho, ao destaque e ao clique. O estilo e as posições desenhadas foram
+preservados. Menus, slots, inventário e Ecofoco usam `event.pos` para cada clique,
+evitando que a posição global posterior do mouse altere um evento já enfileirado.
+O SDL já converte coordenadas com `pygame.SCALED`; não foi aplicada uma segunda
+conversão. Opções também passou a atualizar o destaque por movimento.
+
+Os 21 casos de regressão em `tests/test_mouse_menus.py` cobrem 100%, 125% e 150%:
+centros e bordas de botões desenhados, pausa, Ecofoco, menu principal, slots,
+opções/áudio/visuais, inventário/ações, tela final e clique seguido de movimento.
+
+## Ecofoco e balanceamento
+
+Os helpers geométricos de evolução já existentes resolveram o crash anterior;
+nenhum novo crash foi reproduzido. A entrada em Evoluir agora passa pelo mouse
+nos testes. **27 casos** verificam os quatro atributos nas três escalas,
+desconto de Ecos, nível, HP/stamina, cancelamento, múltiplos pontos,
+insuficiência de Ecos, persistência e morte/respawn. Nenhuma exceção genérica
+foi adicionada para ocultar falhas. Custos, atributos e saves não mudaram.
+
+A espada causou 25 de dano normal com os atributos básicos; o combo produziu
+dois impactos previstos de 40 contra o chefe. O ataque normal produziu um único
+impacto por alvo, sem duplicação de bônus. Os danos-base atuais dos inimigos são:
+
+| Inimigo | Ataques |
 |---|---|
-| Arquivo | `ProfaneEcho_Beta_Final_v1.0_Windows.zip` |
-| Pasta | `%USERPROFILE%\Documents\ProfaneEcho\releases` |
-| Tamanho | 69.400.800 bytes |
-| SHA-256 | `bb7ea968c756094db4044a0f0f751d985fe90a93ae71ed648fe8b49c7cfa3003` |
-| Integridade | CRC aprovado; 731 arquivos; sem nomes duplicados |
-| Execução | `ProfaneEcho_Beta_Final_v1.0_Windows/ProfaneEcho/ProfaneEcho.exe` |
-| Auditoria | 577 assets, 21 referências TMX/TSX e 75 módulos Python conferidos |
-| Dados pessoais | Saves, preferências e logs ausentes |
+| Esqueleto | 15 |
+| Goblin | normal 10; investida 15; bomba 20 |
+| Cogumelo | normal 12; forte 20; esporo 8 |
+| Olho voador | mordida 15; investida 12; projétil 15 |
+| Carrasco | normal 25; varrido 30; projétil 20 |
 
-O `.zip.sha256` acompanha o ZIP. Os testes usam extrações separadas.
-A auditoria compara `itens.json`, os recursos e o bytecode ao fonte e confere
-créditos, fontes de fallback e glifos portugueses.
+Não foi identificado erro que justificasse alterar a dificuldade. A percepção
+de facilidade fica registrada para uma atualização futura, após mais partidas.
 
-Foram excluídos do ZIP 271 arquivos da entrada de áudio, 5.082 da entrada de
-arte e um arquivo compactado de desenvolvimento. Permanecem os recursos de
-execução, incluindo os três ícones, o teclado CC0 e as três imagens de interface
-lygame usadas no jogo. O pack original lygame não é redistribuído.
-Essa seleção técnica **não resolve as autorizações pendentes**.
+## Artes e áudio distribuídos
 
-## RC1 consolidada
+Os IDs **11, 12 e 13** permanecem colecionáveis únicos na aba Chaves, sem bônus,
+consumo ou equipamento. A autorização para adaptação e publicação dos ícones foi
+confirmada expressamente pelo responsável em 11/12/2026. Origem e limites estão
+em [AUTORIZACAO_ONE_MORE_TRY.md](AUTORIZACAO_ONE_MORE_TRY.md) e
+[CREDITOS.md](CREDITOS.md). As imagens-fonte permanecem locais.
 
-- Quatro fases, depósito do Arsenal, galeria inferior e alcova dos Corredores.
-- Evolução no Ecofoco por mouse/teclado, consumo de Ecos e atributos persistentes.
-- Atmosfera configurável, cache de tiles e correção da ordem da HUD e dos menus.
-- Recursos compatíveis com PyInstaller; dados pessoais ao lado do EXE.
-- Três relíquias únicas, sem bônus e sem mudança no formato de saves.
-- Nomes e descrições completos no inventário, inclusive a 150%.
+Os 158 áudios pendentes (42 sem registro e 116 com rótulo genérico) foram
+arquivados fora de `assets` em `Documents/ProfaneEcho/backups/Audios_NaoDistribuidos_20261211`.
+O conjunto final possui **134 arquivos**: 90 mantidos, 40 substituições de efeitos
+com recursos licenciados e quatro músicas CC0 de Abstraction / Tallbeard Studios.
+Os contextos menu, exploração, descanso e chefe continuam com música.
+Os 37 efeitos canônicos existem; variantes opcionais ausentes usam os fallbacks
+existentes ou permanecem silenciosas, sem derrubar o jogo.
 
-A `main` local inclui a RC1 completa: `core/runtime.py`, `ui/atmosfera.py`,
-evolução, mapas expandidos, scripts e testes. Não se limita aos três itens novos.
-Detalhes: [relatório do easter egg](RELATORIO_EASTER_EGG_ONE_MORE_TRY.md).
+Os 134 arquivos foram decodificados pelo mixer e conferidos por SHA-256.
+Os testes de ausência de áudio continuam passando. Isso verifica integridade e
+reprodução técnica, sem substituir uma avaliação auditiva humana da seleção.
+O empacotador recusa áudio sem registro, licença aprovada ou hash correspondente.
+
+O [registro da curadoria](audio/DISTRIBUICAO_FINAL_20261211.json) distingue
+originais omitidos de substitutos, inclusive quando conservam o mesmo caminho.
+As [licenças finais](../assets/sons/_config/LICENCAS.csv) e o
+[manifesto de hashes](../assets/sons/_config/distribuicao.json) descrevem o conteúdo
+distribuído. `AUDITORIA_LICENCAS.csv` é um registro histórico anterior à curadoria.
+Nenhuma faixa de AlkaKrab integra o pacote final.
 
 ## Validação
 
-Ambiente: Windows, Python 3.14.7, pygame-ce 2.5.7, NumPy 2.5.4,
-pytest 9.2.0 e PyInstaller 6.22.3.
-
 | Verificação | Resultado |
 |---|---|
-| `python -m pytest -q --tb=short` | 462 aprovados: 444 anteriores + 18 novos; nenhuma perda |
-| Cópia isolada da árvore selecionada para Git | 461 aprovados e 1 pulado (pack opcional lygame ausente); 462 coletados; percurso das três relíquias aprovado |
-| `python scripts/validar_beta_final.py` | Campanha e chefe concluídos; 7.649 frames |
-| `python scripts/validar_expansao.py` | Desvios e chefe concluídos; 10.048 frames |
-| `python scripts/validar_one_more_try.py --capturas` | Três relíquias e chefe; 11.909 frames |
-| Mapas atuais | Celas, Arsenal, Corredores e Arena sem problemas |
-| Mapas legados | Quatro avisos de camadas opcionais ausentes; nenhum erro novo |
-| `git diff --check` | Aprovado |
-| Build Windows | Concluído em 24,99 s |
-| Recursos extraídos do ZIP | Campanha concluída, três ícones carregados e três relíquias coletadas |
-| EXE real | WinError 4551; abertura bloqueada pelo Controle de Aplicativo |
+| `python -m pytest -q --tb=short` | 504 aprovados no ambiente local |
+| Árvore selecionada para Git, em pasta isolada | 503 aprovados, 1 pulado; campanha das relíquias concluída |
+| Mouse / Ecofoco | 21 / 27 casos nas três escalas |
+| `validar_beta_final.py` | quatro fases, inventário, poções, save/load, chefe e final |
+| `validar_expansao.py` | depósito, galeria/alcova, baús, encontros e retorno à rota |
+| `validar_one_more_try.py` | três relíquias coletadas; campanha concluída |
+| `validar_mouse_win32.py` | seis combinações: janela/tela cheia × três escalas |
+| Integridade dos áudios | 134 decodificados; 37 efeitos canônicos; quatro contextos musicais |
+| `git diff --check` | aprovado |
 
-Os percursos usam teclado simulado e física, IA e combate reais. Testes cobrem
-coleta, save/load, revisita e morte/respawn sem duplicação, além de textos em
-100% e 150%. [Evidência compacta](beta/one_more_try/validacao.json).
-JUnit, logs e capturas completos permanecem localmente em
-`docs/beta/easter_egg_20261210/`.
+O teste Win32 criou uma **janela SDL real oculta**, usando mensagens nativas de
+mouse, sem mover o cursor global. Desenhou a pausa e o Ecofoco, evoluiu os quatro
+atributos, confirmou insuficiência de Ecos e save/load em SQLite temporário.
+Usou `SCALED` em janela e com `FULLSCREEN`, resolução lógica 1280×720. A janela
+oculta reportou 1280×720 nos dois modos; não simula todas as combinações de DPI,
+resolução física e monitores. **Não houve partida manual nem inspeção visual
+humana do EXE.** Os percursos usam teclado simulado e física, IA e combate reais.
 
-## Limitação do executável
+Na árvore pública, a moldura lygame é opcional e usa fallback; seu teste de
+composição foi o único pulado, pois o pack restrito está ausente. Os 504 testes
+continuaram coletados. Após essa validação foram excluídas do índice quatro
+imagens de metadados de packs de áudio, preservadas localmente, e atualizados
+somente `.gitignore` e documentos. O código e os recursos de execução testados
+permaneceram iguais.
 
-Na extração descartável `_rc1_auditada_one_more_try_20261210`, iniciar o EXE
-retornou **WinError 4551: uma política de Controle de Aplicativo bloqueou este
-arquivo**. Nenhuma política foi alterada ou contornada.
+## Pacote Windows
 
-O bytecode e os recursos foram conferidos, mas **save/load, ícones e renderização
-dentro deste EXE não foram comprovados**. Testes da entrega anterior não são
-usados como prova do novo binário. Falta iniciar esta versão em um Windows
-autorizado e realizar avaliação manual, incluindo áudio e fluidez.
-
-## Preservação
-
-O backup `backups/ProfaneEcho_PreOneMoreTry_20261210.zip` contém 7.043 arquivos,
-com CRC e hashes verificados. SHA-256:
-`bfbebf13448a61ce3cf922b61d8acc1230ae746e7668cdfed6c98be547a6267e`.
-O relatório anterior, os originais das artes e os dados pessoais ficam locais.
-As cópias organizadas em `_entrada/easter_egg_one_more_try/` são idênticas aos
-originais. Nenhum backup ou release anterior foi sobrescrito.
-
-| Release preservada | SHA-256 |
+| Campo | Resultado |
 |---|---|
-| `ProfaneEcho_Beta_Final_Windows.zip` | `319693b3e6411d96b6b0dcf824d21469b93d0851b79a7a0db11aa8951b3d2f50` |
-| `ProfaneEcho_Expansao_RC1_Auditada_Windows.zip` | `4ad5b55c3b124216e752e3699886bfa703cbb240e83a4b0cdd04a353b4f17c08` |
-| `ProfaneEcho_Expansao_RC1_Windows.zip` | `5f52da9af9ff5f428fc9b07edd80dd6efd7739f72359c53462c397c93af5c980` |
-| `ProfaneEcho_Beta_Windows.zip` | `dfefdcb7de5f43667d6f606ea9ec7f74df9c56b808a58cd591111b14adc7ade9` |
+| Arquivo | `ProfaneEcho_Beta_Final_v1.0.1_Windows.zip` |
+| Pasta local | `%USERPROFILE%\Documents\ProfaneEcho\releases` |
+| Tamanho | 55.790.275 bytes |
+| SHA-256 | `317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7` |
+| Integridade | CRC aprovado; 621 arquivos; sem nomes duplicados |
+| Auditoria | 465 recursos, 21 referências TMX/TSX, 75 módulos comparados ao fonte |
+| Conteúdo | EXE, dependências, mapas, sprites, fontes, áudio, instruções e licenças |
+| Dados pessoais | nenhum save, preferência ou log pessoal no ZIP |
+| Execução | `ProfaneEcho_Beta_Final_v1.0.1_Windows/ProfaneEcho/ProfaneEcho.exe` |
+| Teste do EXE | bloqueado antes da abertura por WinError 4551 |
 
-## GitHub e pendências
+O bloqueio é da política do Windows no início do processo; não foi modificado
+nem contornado. A campanha com recursos extraídos passou separadamente
+usando Python e o fonte, com `_MEIPASS` simulado, em 12.010 frames, com as três
+relíquias e sem avisos de recursos faltantes. Não equivale a executar o EXE.
+O README fornece também instruções para execução pelo código-fonte.
 
-Repositório confirmado: `Andre-rian/jogo-max`. A `origin/main` consultada segue
-em `cc7f40c67faf40393bcba0fd1ee1ffc422849acc`, anterior à entrega completa.
-O usuário autorizou add/commit/push. O impedimento é a condição explícita de
-não publicar assets sem licença de redistribuição:
+A beta estável, as duas RC1 e os pacotes anteriores foram preservados. O backup
+`ProfaneEcho_PreCorrecoesFinais_20261211.zip` guarda o estado anterior às correções.
+O pacote v1.0 anterior à curadoria de áudio não é o pacote desta publicação.
 
-1. Falta confirmar autorização das três artes e da representação de PeLezin para GitHub e ZIP.
-2. Há 42 áudios `SEM_REGISTRO` e 116 `LICENCA_GENERICA` na [auditoria](audio/AUDITORIA_LICENCAS.csv).
-3. Falta a autorização exigida por AlkaKrab para jogo de código aberto, conforme o registro local do pacote musical.
+## Publicação
 
-Não foram presumidas permissões ou inventados créditos. Substituir ou omitir
-áudios pendentes muda a distribuição e precisa ser definido antes de publicar.
-Commits, integração local e SHA remoto: [PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).
-**Não há push ou GitHub Release concluídos desta versão.** O CLI `gh` não foi
-encontrado; [passos de publicação](distribuicao/PUBLICAR_BETA_FINAL.md).
+Repositório: [Andre-rian/jogo-max](https://github.com/Andre-rian/jogo-max), branch
+`main`. O push autorizado será feito sem force após a revisão da árvore final.
+O SHA confirmado e a URL real da Release serão registrados em
+[PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).
 
-## Avaliação escolar
-
-Extraia o ZIP inteiro, abra `ProfaneEcho/ProfaneEcho.exe` e selecione um slot
-vazio. Confira espada, poções, inventário, Ecofoco, save/load em área segura,
-desvios e Fim da Beta. As relíquias são opcionais e ficam na aba Chaves.
-O [README](../README.md) reúne controles e execução pelo código-fonte.
-
-Commit de implementa??o na `main` local: `a97f098a122ab6dae4eb2102bdab8d50add9a55d`.
-O registro documental posterior ? identificado em `PUBLICACAO.json`; nenhum
-SHA desta entrega foi publicado no remoto.
+Pendências técnicas remanescentes: teste do novo EXE em Windows que permita sua
+execução, avaliação visual/auditiva humana e cobertura de outras configurações
+de DPI/monitor. As autorizações e a seleção de áudio desta entrega estão resolvidas.

@@ -1,0 +1,610 @@
+{
+  "data": "2026-12-11",
+  "testes": {
+    "local_aprovados": 504,
+    "mouse": 21,
+    "ecofoco": 27,
+    "git_aprovados": 503,
+    "git_pulados": 1,
+    "motivo_skip": "pack opcional lygame ausente"
+  },
+  "danos": {
+    "alvos": {
+      "skeleton": {
+        "hp": 150,
+        "normal": 25
+      },
+      "globin": {
+        "hp": 85,
+        "normal": 25
+      },
+      "mushroom": {
+        "hp": 145,
+        "normal": 25
+      },
+      "flying_eye": {
+        "hp": 80,
+        "normal": 25
+      },
+      "boss_carrasco": {
+        "hp": 495,
+        "normal": 25
+      },
+      "combo_chefe": [
+        40,
+        40
+      ]
+    },
+    "progressao": [
+      {
+        "forca": 10,
+        "destreza": 10,
+        "normal": 25,
+        "combo": 40
+      },
+      {
+        "forca": 15,
+        "destreza": 10,
+        "normal": 27,
+        "combo": 43
+      },
+      {
+        "forca": 10,
+        "destreza": 15,
+        "normal": 27,
+        "combo": 43
+      },
+      {
+        "forca": 15,
+        "destreza": 15,
+        "normal": 29,
+        "combo": 46
+      },
+      {
+        "forca": 20,
+        "destreza": 20,
+        "normal": 33,
+        "combo": 52
+      }
+    ],
+    "hp_max_jogador": 200,
+    "dano_inimigos": {
+      "skeleton": {
+        "Dano": 15
+      },
+      "globin": {
+        "Dano_bomba": 20,
+        "Dano_dash": 15,
+        "Dano_normal": 10
+      },
+      "mushroom": {
+        "Dano_esporo": 8,
+        "Dano_forte": 20,
+        "Dano_normal": 12
+      },
+      "flying_eye": {
+        "Dano_dash": 12,
+        "Dano_mordida": 15,
+        "Dano_projetil": 15
+      },
+      "boss_carrasco": {
+        "Dano_normal": 25,
+        "Dano_projetil": 20,
+        "Dano_varrido": 30
+      }
+    }
+  },
+  "mouse_win32": {
+    "metodo": "janela SDL oculta, mensagens Win32 reais; sem avaliacao humana",
+    "resultados": [
+      {
+        "tela_cheia": false,
+        "escala": 1,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      },
+      {
+        "tela_cheia": false,
+        "escala": 1.25,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      },
+      {
+        "tela_cheia": false,
+        "escala": 1.5,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      },
+      {
+        "tela_cheia": true,
+        "escala": 1,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      },
+      {
+        "tela_cheia": true,
+        "escala": 1.25,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      },
+      {
+        "tela_cheia": true,
+        "escala": 1.5,
+        "resolucao_logica": [
+          1280,
+          720
+        ],
+        "janela": [
+          1280,
+          720
+        ],
+        "botoes_pausa": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "atributos": 4,
+        "ecos_insuficientes": true,
+        "save_load": true,
+        "driver": "windows"
+      }
+    ]
+  },
+  "audio": {
+    "arquivos": 134,
+    "mantidos": 90,
+    "efeitos_substitutos": 40,
+    "musicas_cc0": 4,
+    "originais_arquivados": 158,
+    "canonicos": 37,
+    "decodificacao": "134/134"
+  },
+  "campanhas": {
+    "principal": {
+      "frames": 7649,
+      "combates": [
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 94,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 176,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 222,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 344,
+          "impactos": 5,
+          "dano_recebido": 36,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 80,
+          "impactos": 2,
+          "dano_recebido": 15,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "EsqueletoBoss",
+          "hp": 495,
+          "frames": 1918,
+          "impactos": 15,
+          "dano_recebido": 120,
+          "frascos_usados": 1
+        }
+      ],
+      "metodo": "Teclado simulado, física/IA/combate reais; morte induzida em cena separada; SQLite temporário.",
+      "concluida": true
+    },
+    "expansao": {
+      "frames": 10048,
+      "combates": [
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 94,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 176,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 344,
+          "impactos": 3,
+          "dano_recebido": 30,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 280,
+          "impactos": 4,
+          "dano_recebido": 24,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 312,
+          "impactos": 4,
+          "dano_recebido": 24,
+          "frascos_usados": 1
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 80,
+          "impactos": 2,
+          "dano_recebido": 15,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "EsqueletoBoss",
+          "hp": 495,
+          "frames": 1904,
+          "impactos": 15,
+          "dano_recebido": 100,
+          "frascos_usados": 1
+        }
+      ],
+      "metodo": "Teclado simulado, física/IA/combate reais; morte induzida em cena separada; SQLite temporário.",
+      "concluida": true
+    },
+    "reliquias": {
+      "frames": 11909,
+      "combates": [
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 94,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 176,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 344,
+          "impactos": 3,
+          "dano_recebido": 30,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 280,
+          "impactos": 4,
+          "dano_recebido": 24,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 248,
+          "impactos": 4,
+          "dano_recebido": 24,
+          "frascos_usados": 1
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 80,
+          "impactos": 2,
+          "dano_recebido": 15,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "EsqueletoBoss",
+          "hp": 495,
+          "frames": 2384,
+          "impactos": 15,
+          "dano_recebido": 245,
+          "frascos_usados": 2
+        }
+      ],
+      "metodo": "Teclado simulado, física/IA/combate reais; morte induzida em cena separada; SQLite temporário.",
+      "reliquias": {
+        "11": 1,
+        "12": 1,
+        "13": 1
+      },
+      "concluida": true
+    },
+    "recursos_pacote": {
+      "frames": 12010,
+      "combates": [
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 94,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 217,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Globin",
+          "hp": 85,
+          "frames": 176,
+          "impactos": 3,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Skeleton",
+          "hp": 150,
+          "frames": 222,
+          "impactos": 5,
+          "dano_recebido": 0,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 344,
+          "impactos": 3,
+          "dano_recebido": 30,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 280,
+          "impactos": 4,
+          "dano_recebido": 24,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "Mushroom",
+          "hp": 145,
+          "frames": 248,
+          "impactos": 4,
+          "dano_recebido": 36,
+          "frascos_usados": 1
+        },
+        {
+          "inimigo": "FlyingEye",
+          "hp": 80,
+          "frames": 80,
+          "impactos": 2,
+          "dano_recebido": 15,
+          "frascos_usados": 0
+        },
+        {
+          "inimigo": "EsqueletoBoss",
+          "hp": 495,
+          "frames": 2480,
+          "impactos": 16,
+          "dano_recebido": 265,
+          "frascos_usados": 3
+        }
+      ],
+      "metodo": "Teclado simulado, física/IA/combate reais; morte induzida em cena separada; SQLite temporário.",
+      "reliquias": {
+        "11": 1,
+        "12": 1,
+        "13": 1
+      },
+      "avisos": [],
+      "concluida": true
+    },
+    "git": {
+      "concluida": true,
+      "reliquias": {
+        "11": 1,
+        "12": 1,
+        "13": 1
+      }
+    }
+  },
+  "pacote": {
+    "bytes": 55790275,
+    "sha256": "317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7",
+    "arquivos_zip": 621,
+    "assets_verificados": 465,
+    "referencias_tmx_tsx": 21,
+    "dados_pessoais": "ausentes",
+    "crc": "ok",
+    "arquivo": "ProfaneEcho_Beta_Final_v1.0.1_Windows.zip",
+    "modulos_conferidos": 75
+  },
+  "exe": {
+    "executado": false,
+    "bloqueio": "WinError 4551 - Controle de Aplicativo"
+  },
+  "dados_pessoais": "hashes preservados"
+}

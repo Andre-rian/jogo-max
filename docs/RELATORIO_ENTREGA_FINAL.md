@@ -1,4 +1,4 @@
-# Profane Echo — entrega final v1.0.1
+﻿# Profane Echo — entrega final v1.0.1
 
 Preparação: **11/12/2026**. Avaliação escolar: **12/12/2026**.
 
@@ -140,8 +140,8 @@ O pacote v1.0 anterior à curadoria de áudio não é o pacote desta publicaçã
 ## Publicação
 
 Repositório: [Andre-rian/jogo-max](https://github.com/Andre-rian/jogo-max), branch
-`main`. O push autorizado será feito sem force após a revisão da árvore final.
-O SHA confirmado e a URL real da Release serão registrados em
+`main`. Push concluído em `origin/main` sem force.
+SHA publicado: `e78e7034b22001379009e36eccdc44e71a9a21e6`. Release pública: https://github.com/Andre-rian/jogo-max/releases/tag/v1.0.1. Detalhes também em
 [PUBLICACAO.json](beta/one_more_try/PUBLICACAO.json).
 
 Pendências técnicas remanescentes: teste do novo EXE em Windows que permita sua

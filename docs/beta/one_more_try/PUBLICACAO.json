@@ -2,21 +2,34 @@
   "repositorio": "Andre-rian/jogo-max",
   "branch_inicial": "the_last_dance",
   "head_inicial": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
-  "estado": "v1.0.1 validada; publicacao em andamento",
+  "estado": "v1.0.1 publicada na main e na GitHub Release",
   "commits_criados": [
     {
       "sha": "a97f098a122ab6dae4eb2102bdab8d50add9a55d",
       "mensagem": "feat: finalize Profane Echo beta with One More Try easter egg"
     }
   ],
-  "integracao_main": "concluida localmente; main e branch inicial tinham o mesmo commit-base",
-  "push_realizado": false,
-  "sha_remoto_verificado": "cc7f40c67faf40393bcba0fd1ee1ffc422849acc",
-  "release_url": null,
+  "integracao_main": "concluida; commit local publicado em origin/main sem force",
+  "push_realizado": true,
+  "sha_remoto_verificado": "e78e7034b22001379009e36eccdc44e71a9a21e6",
+  "release_url": "https://github.com/Andre-rian/jogo-max/releases/tag/v1.0.1",
   "zip": "ProfaneEcho_Beta_Final_v1.0.1_Windows.zip",
   "branch_atual": "main",
   "commit_deste_registro": "Identificavel por git log -1 --format=%H -- docs/beta/one_more_try/PUBLICACAO.json",
-  "sha_publicado_desta_entrega": null,
+  "sha_publicado_desta_entrega": "e78e7034b22001379009e36eccdc44e71a9a21e6",
   "licencas": "resolvidas em 2026-12-11",
-  "sha256": "317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7"
+  "sha256": "317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7",
+  "release_assets": [
+    {
+      "nome": "ProfaneEcho_Beta_Final_v1.0.1_Windows.zip",
+      "bytes": 55790275,
+      "sha256": "317974a7eea0ea0d4f519f3fd18522ace30064197e5b16d5d5c9dd7839f135c7"
+    },
+    {
+      "nome": "ProfaneEcho_Beta_Final_v1.0.1_Windows.zip.sha256",
+      "bytes": 109,
+      "sha256": "51ea151afbdd68779ece549152b43f08bd3ebd513a7bc42f544be6aaf4bd0d03"
+    }
+  ],
+  "data_publicacao": "2026-12-11"
 }
